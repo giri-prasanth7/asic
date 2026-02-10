@@ -1,0 +1,425 @@
+Information: current_design won't return any data before link (DES-071)
+Loading verilog file '/home/userdata/25mvd0154/asic/lab4_pt/netlist_cpu8080.v'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_RVT/liberty/nldm/base/saed14rvt_base_tt0p8v25c.db'
+Information: tri converted to a wire with no special attributes
+	at line 3299 in /home/userdata/25mvd0154/asic/lab4_pt/netlist_cpu8080.v (SVR-21)
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_RVT/liberty/nldm/base/saed14rvt_base_ss0p72v125c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_RVT/liberty/nldm/base/saed14rvt_base_ff0p88vm40c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_HVT/liberty/nldm/base/saed14hvt_base_tt0p8v25c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_HVT/liberty/nldm/base/saed14hvt_base_ss0p72v125c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_HVT/liberty/nldm/base/saed14hvt_base_ff0p88vm40c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_LVT/liberty/nldm/base/saed14lvt_base_tt0p8v25c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_LVT/liberty/nldm/base/saed14lvt_base_ss0p72v125c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_LVT/liberty/nldm/base/saed14lvt_base_ff0p88vm40c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_HVT/liberty/nldm/cg/saed14hvt_cg_tt0p8v25c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_HVT/liberty/nldm/cg/saed14hvt_cg_ss0p72v125c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_HVT/liberty/nldm/cg/saed14hvt_cg_ff0p88vm40c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_RVT/liberty/nldm/cg/saed14rvt_cg_tt0p8v25c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_RVT/liberty/nldm/cg/saed14rvt_cg_ss0p72v125c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_RVT/liberty/nldm/cg/saed14rvt_cg_ff0p88vm40c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_LVT/liberty/nldm/cg/saed14lvt_cg_tt0p8v25c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_LVT/liberty/nldm/cg/saed14lvt_cg_ss0p72v125c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_LVT/liberty/nldm/cg/saed14lvt_cg_ff0p88vm40c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_SRAM/liberty/nldm/saed14sram_tt0p8v25c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_SRAM/liberty/nldm/saed14sram_ss0p72v125c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_SRAM/liberty/nldm/saed14sram_ff0p88vm40c.db'
+Linking design cpu8080...
+Warning: Unable to resolve reference to '**TSGEN**' in 'cpu8080'. (LNK-005)
+Information: Creating black box for data_tri_0_/**TSGEN**... (LNK-043)
+Information: Creating black box for data_tri_1_/**TSGEN**... (LNK-043)
+Information: Creating black box for data_tri_2_/**TSGEN**... (LNK-043)
+Information: Creating black box for data_tri_3_/**TSGEN**... (LNK-043)
+Information: Creating black box for data_tri_4_/**TSGEN**... (LNK-043)
+Information: Creating black box for data_tri_5_/**TSGEN**... (LNK-043)
+Information: Creating black box for data_tri_6_/**TSGEN**... (LNK-043)
+Information: Creating black box for data_tri_7_/**TSGEN**... (LNK-043)
+Information: Removing 42 unneeded designs..... (LNK-034)
+Information: 661 (84.64%) library cells are unused in library saed14rvt_base_tt0p8v25c..... (LNK-045)
+Information: 781 (100.00%) library cells are unused in library saed14rvt_base_ss0p72v125c..... (LNK-045)
+Information: 781 (100.00%) library cells are unused in library saed14rvt_base_ff0p88vm40c..... (LNK-045)
+Information: 629 (80.54%) library cells are unused in library saed14hvt_base_tt0p8v25c..... (LNK-045)
+Information: 781 (100.00%) library cells are unused in library saed14hvt_base_ss0p72v125c..... (LNK-045)
+Information: 781 (100.00%) library cells are unused in library saed14hvt_base_ff0p88vm40c..... (LNK-045)
+Information: 572 (73.24%) library cells are unused in library saed14lvt_base_tt0p8v25c..... (LNK-045)
+Information: 781 (100.00%) library cells are unused in library saed14lvt_base_ss0p72v125c..... (LNK-045)
+Information: 781 (100.00%) library cells are unused in library saed14lvt_base_ff0p88vm40c..... (LNK-045)
+Information: 26 (96.30%) library cells are unused in library saed14hvt_cg_tt0p8v25c..... (LNK-045)
+Information: 27 (100.00%) library cells are unused in library saed14hvt_cg_ss0p72v125c..... (LNK-045)
+Information: 27 (100.00%) library cells are unused in library saed14hvt_cg_ff0p88vm40c..... (LNK-045)
+Information: 27 (100.00%) library cells are unused in library saed14rvt_cg_tt0p8v25c..... (LNK-045)
+Information: 27 (100.00%) library cells are unused in library saed14rvt_cg_ss0p72v125c..... (LNK-045)
+Information: 27 (100.00%) library cells are unused in library saed14rvt_cg_ff0p88vm40c..... (LNK-045)
+Information: 27 (100.00%) library cells are unused in library saed14lvt_cg_tt0p8v25c..... (LNK-045)
+Information: 27 (100.00%) library cells are unused in library saed14lvt_cg_ss0p72v125c..... (LNK-045)
+Information: 27 (100.00%) library cells are unused in library saed14lvt_cg_ff0p88vm40c..... (LNK-045)
+Information: 52 (100.00%) library cells are unused in library saed14sram_tt0p8v25c..... (LNK-045)
+Information: 52 (100.00%) library cells are unused in library saed14sram_ss0p72v125c..... (LNK-045)
+Information: 52 (100.00%) library cells are unused in library saed14sram_ff0p88vm40c..... (LNK-045)
+Information: total 6946 library cells are unused (LNK-046)
+Design 'cpu8080' was successfully linked.
+Information: There are 5975 leaf cells, ports, hiers and 6730 nets in the design (LNK-047)
+Information: Setting sdc_version outside of an SDC file has no effect (SDC-1)
+Information: Loading library 'saed14rvt_base_tt0p8v25c' data due to accessing lib cells not linked in the current design. (LNK-041)
+Information: Using automatic min wire load selection group 'predcaps'. (ENV-003)
+Information: Using automatic max wire load selection group 'predcaps'. (ENV-003)
+Information: Using automatic min wire load selection group 'predcaps'. (ENV-003)
+Information: Building multi voltage information for entire design. (MV-022)
+Warning: Some timing arcs have been disabled for breaking timing loops or because of constant propagation. Use the 'report_disable_timing' command to get the list of these disabled timing arcs. (PTE-003)
+Information: Checking 'no_input_delay'.
+Information: Checking 'no_driving_cell'.
+Information: Checking 'unconstrained_endpoints'.
+Information: Checking 'unexpandable_clocks'.
+Information: Checking 'latch_fanout'.
+Information: Checking 'no_clock'.
+Information: Checking 'partial_input_delay'.
+Information: Checking 'generic'.
+Information: Checking 'loops'.
+Information: Checking 'generated_clocks'.
+Information: Checking 'pulse_clock_non_pulse_clock_merge'.
+Information: Checking 'pll_configuration'.
+Information: Checking 'voltage_level'.
+check_timing succeeded.
+Information: Invalidating logical update. (PTE-139)
+Information: Abandoning fast timing updates. Forced full update. (PTE-018)
+Information: Using automatic min wire load selection group 'predcaps'. (ENV-003)
+Information: Using automatic max wire load selection group 'predcaps'. (ENV-003)
+Information: Using automatic min wire load selection group 'predcaps'. (ENV-003)
+Information: Building multi voltage information for entire design. (MV-022)
+Warning: Some timing arcs have been disabled for breaking timing loops or because of constant propagation. Use the 'report_disable_timing' command to get the list of these disabled timing arcs. (PTE-003)
+****************************************
+Report : timing
+	-path_type full
+	-delay_type min
+	-max_paths 1
+	-sort_by slack
+Design : cpu8080
+Version: V-2023.12-SP4
+Date   : Tue Jan 20 11:43:04 2026
+****************************************
+
+
+  Startpoint: data[6] (input port clocked by clock)
+  Endpoint: rdatahold_reg_6_
+               (rising edge-triggered flip-flop clocked by clock)
+  Path Group: INPUTS
+  Path Type: min
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock clock (rise edge)                             0.000000   0.000000
+  clock network delay (ideal)                         0.080000   0.080000
+  input external delay                                0.040000   0.120000 f
+  data[6] (inout)                                     0.012043   0.132043 f
+  U2606/X (SAEDHVT14_BUF_12)                          0.023949   0.155992 f
+  rdatahold_reg_6_/D (SAEDHVT14_FDP_V2LP_2)           0.000266   0.156258 f
+  data arrival time                                              0.156258
+
+  clock clock (rise edge)                             0.000000   0.000000
+  clock network delay (ideal)                         0.080000   0.080000
+  clock reconvergence pessimism                       0.000000   0.080000
+  clock uncertainty                                   0.300000   0.380000
+  rdatahold_reg_6_/CK (SAEDHVT14_FDP_V2LP_2)                     0.380000 r
+  library hold time                                   0.063340   0.443340
+  data required time                                             0.443340
+  ------------------------------------------------------------------------------
+  data required time                                             0.443340
+  data arrival time                                              -0.156258
+  ------------------------------------------------------------------------------
+  slack (VIOLATED)                                               -0.287082
+
+
+****************************************
+Report : constraint
+	-verbose
+Design : cpu8080
+Version: V-2023.12-SP4
+Date   : Tue Jan 20 11:43:04 2026
+****************************************
+
+
+  Startpoint: regfil_reg_6__1_
+               (rising edge-triggered flip-flop clocked by clock)
+  Endpoint: regfil_reg_5__1_
+               (rising edge-triggered flip-flop clocked by clock)
+  Path Group: CLOCK
+  Path Type: max
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock clock (rise edge)                             0.000000   0.000000
+  clock network delay (ideal)                         0.080000   0.080000
+  regfil_reg_6__1_/CK (SAEDHVT14_FDP_V2LP_2)          0.000000   0.080000 r
+  regfil_reg_6__1_/Q (SAEDHVT14_FDP_V2LP_2)           0.143298   0.223298 f
+  U4971/X (SAEDHVT14_AOI22_1P5)                       0.060227   0.283525 r
+  U5319/X (SAEDHVT14_ND2_5)                           0.020085   0.303610 f
+  U4807/X (SAEDLVT14_MUX2_MM_4)                       0.018769   0.322379 f
+  U4806/CKOUT (SAEDLVT14_CLKSPLT_8)                   0.013204   0.335582 f
+  U3330/X (SAEDLVT14_BUF_20)                          0.014113   0.349695 f
+  U3520/X (SAEDLVT14_OA2BB2_V1_4)                     0.017148   0.366844 r
+  U1930/X (SAEDLVT14_ND2_8)                           0.008535   0.375379 f
+  U4785/X (SAEDLVT14_OR4_2)                           0.022590   0.397968 f
+  regfil_reg_5__1_/D (SAEDHVT14_FDPQ_V2_8)            0.000173   0.398142 f
+  data arrival time                                              0.398142
+
+  clock clock (rise edge)                             0.500000   0.500000
+  clock network delay (ideal)                         0.080000   0.580000
+  clock reconvergence pessimism                       0.000000   0.580000
+  clock uncertainty                                   -0.300000  0.280000
+  regfil_reg_5__1_/CK (SAEDHVT14_FDPQ_V2_8)                      0.280000 r
+  library setup time                                  0.020885   0.300885
+  data required time                                             0.300885
+  ------------------------------------------------------------------------------
+  data required time                                             0.300885
+  data arrival time                                              -0.398142
+  ------------------------------------------------------------------------------
+  slack (VIOLATED)                                               -0.097257
+
+
+  Startpoint: reset (input port clocked by clock)
+  Endpoint: clk_gate_wdatahold_reg/latch
+               (rising clock gating-check end-point clocked by clock)
+  Path Group: INPUTS
+  Path Type: max
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock clock (rise edge)                             0.000000   0.000000
+  clock network delay (ideal)                         0.080000   0.080000
+  input external delay                                0.150000   0.230000 f
+  reset (in)                                          0.006569   0.236569 f
+  U2462/X (SAEDLVT14_BUF_20)                          0.017644   0.254214 f
+  U4208/X (SAEDLVT14_BUF_20)                          0.014805   0.269018 f
+  U3899/X (SAEDLVT14_OR2_MM_20)                       0.015863   0.284881 f
+  U1926/X (SAEDLVT14_BUF_20)                          0.011825   0.296707 f
+  U4195/X (SAEDLVT14_OAI32_4)                         0.023621   0.320328 r
+  U4213/X (SAEDLVT14_OR4_2)                           0.020248   0.340576 r
+  clk_gate_wdatahold_reg/latch/EN (SAEDHVT14_CKGTPLT_V5_1)
+                                                      0.000173   0.340749 r
+  data arrival time                                              0.340749
+
+  clock clock (rise edge)                             0.500000   0.500000
+  clock network delay (ideal)                         0.080000   0.580000
+  clock reconvergence pessimism                       0.000000   0.580000
+  clock uncertainty                                   -0.300000  0.280000
+  clk_gate_wdatahold_reg/latch/CK (SAEDHVT14_CKGTPLT_V5_1)       0.280000 r
+  clock gating setup time                             0.000099   0.280098
+  data required time                                             0.280098
+  ------------------------------------------------------------------------------
+  data required time                                             0.280098
+  data arrival time                                              -0.340749
+  ------------------------------------------------------------------------------
+  slack (VIOLATED)                                               -0.060651
+
+
+  Startpoint: readmem_reg
+               (rising edge-triggered flip-flop clocked by clock)
+  Endpoint: readmem (output port clocked by clock)
+  Path Group: OUTPUTS
+  Path Type: max
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock clock (rise edge)                             0.000000   0.000000
+  clock network delay (ideal)                         0.080000   0.080000
+  readmem_reg/CK (SAEDLVT14_FDPQB_V3_4)               0.000000   0.080000 r
+  readmem_reg/QN (SAEDLVT14_FDPQB_V3_4)               0.070092   0.150092 f
+  U3624/X (SAEDLVT14_INV_12)                          0.009569   0.159661 r
+  readmem (out)                                       0.000485   0.160146 r
+  data arrival time                                              0.160146
+
+  clock clock (rise edge)                             0.500000   0.500000
+  clock network delay (ideal)                         0.080000   0.580000
+  clock reconvergence pessimism                       0.000000   0.580000
+  clock uncertainty                                   -0.300000  0.280000
+  output external delay                               -0.150000  0.130000
+  data required time                                             0.130000
+  ------------------------------------------------------------------------------
+  data required time                                             0.130000
+  data arrival time                                              -0.160146
+  ------------------------------------------------------------------------------
+  slack (VIOLATED)                                               -0.030146
+
+
+  Startpoint: opcode_reg_7_
+               (rising edge-triggered flip-flop clocked by clock)
+  Endpoint: wdatahold2_reg_7_
+               (rising edge-triggered flip-flop clocked by clock)
+  Path Group: CLOCK
+  Path Type: min
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock clock (rise edge)                             0.000000   0.000000
+  clock network delay (ideal)                         0.080000   0.080000
+  opcode_reg_7_/CK (SAEDLVT14_FDPQ_V2_6)              0.000000   0.080000 r
+  opcode_reg_7_/Q (SAEDLVT14_FDPQ_V2_6)               0.046425   0.126425 f
+  U3259/X (SAEDLVT14_INV_S_20)                        0.013185   0.139610 r
+  U3258/X (SAEDLVT14_INV_S_20)                        0.007700   0.147309 f
+  U3423/X (SAEDLVT14_ND2_MM_16)                       0.016689   0.163998 r
+  U3114/X (SAEDLVT14_AOI21_V1_8)                      0.014407   0.178405 f
+  U2542/X (SAEDLVT14_OR2_4)                           0.013833   0.192238 f
+  wdatahold2_reg_7_/D (SAEDHVT14_FDP_V2LP_2)          0.000173   0.192411 f
+  data arrival time                                              0.192411
+
+  clock clock (rise edge)                             0.000000   0.000000
+  clock network delay (ideal)                         0.080000   0.080000
+  clock reconvergence pessimism                       0.000000   0.080000
+  clock uncertainty                                   0.300000   0.380000
+  wdatahold2_reg_7_/CK (SAEDHVT14_FDP_V2LP_2)                    0.380000 r
+  library hold time                                   0.065191   0.445191
+  data required time                                             0.445191
+  ------------------------------------------------------------------------------
+  data required time                                             0.445191
+  data arrival time                                              -0.192411
+  ------------------------------------------------------------------------------
+  slack (VIOLATED)                                               -0.252779
+
+
+  Startpoint: data[6] (input port clocked by clock)
+  Endpoint: rdatahold_reg_6_
+               (rising edge-triggered flip-flop clocked by clock)
+  Path Group: INPUTS
+  Path Type: min
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock clock (rise edge)                             0.000000   0.000000
+  clock network delay (ideal)                         0.080000   0.080000
+  input external delay                                0.040000   0.120000 f
+  data[6] (inout)                                     0.012043   0.132043 f
+  U2606/X (SAEDHVT14_BUF_12)                          0.023949   0.155992 f
+  rdatahold_reg_6_/D (SAEDHVT14_FDP_V2LP_2)           0.000266   0.156258 f
+  data arrival time                                              0.156258
+
+  clock clock (rise edge)                             0.000000   0.000000
+  clock network delay (ideal)                         0.080000   0.080000
+  clock reconvergence pessimism                       0.000000   0.080000
+  clock uncertainty                                   0.300000   0.380000
+  rdatahold_reg_6_/CK (SAEDHVT14_FDP_V2LP_2)                     0.380000 r
+  library hold time                                   0.063340   0.443340
+  data required time                                             0.443340
+  ------------------------------------------------------------------------------
+  data required time                                             0.443340
+  data arrival time                                              -0.156258
+  ------------------------------------------------------------------------------
+  slack (VIOLATED)                                               -0.287082
+
+
+  Startpoint: addr_reg_11_
+               (rising edge-triggered flip-flop clocked by clock)
+  Endpoint: addr[11] (output port clocked by clock)
+  Path Group: OUTPUTS
+  Path Type: min
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock clock (rise edge)                             0.000000   0.000000
+  clock network delay (ideal)                         0.080000   0.080000
+  addr_reg_11_/CK (SAEDRVT14_FDPQ_V2_6)               0.000000   0.080000 r
+  addr_reg_11_/Q (SAEDRVT14_FDPQ_V2_6)                0.060629   0.140629 r
+  addr[11] (out)                                      0.000399   0.141028 r
+  data arrival time                                              0.141028
+
+  clock clock (rise edge)                             0.000000   0.000000
+  clock network delay (ideal)                         0.080000   0.080000
+  clock reconvergence pessimism                       0.000000   0.080000
+  clock uncertainty                                   0.300000   0.380000
+  output external delay                               -0.040000  0.340000
+  data required time                                             0.340000
+  ------------------------------------------------------------------------------
+  data required time                                             0.340000
+  data arrival time                                              -0.141028
+  ------------------------------------------------------------------------------
+  slack (VIOLATED)                                               -0.198972
+
+
+  Pin: addr_reg_0_/CK
+  Related clock: clock
+  Check: sequential_clock_pulse_width
+
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clock (rise edge)                             0.000000   0.000000
+  clock network delay (ideal)                         0.080000   0.080000 r
+  addr_reg_0_/CK                                      0.000000   0.080000 r
+  open edge clock latency                                        0.080000
+
+  clock clock (fall edge)                             0.250000   0.250000
+  clock network delay (ideal)                         0.080000   0.330000 f
+  addr_reg_0_/CK                                      0.000000   0.330000 f
+  clock reconvergence pessimism                       0.000000   0.330000
+  clock uncertainty                                   -0.30000   0.030000
+  close edge clock latency                                       0.030000
+  ------------------------------------------------------------------------------
+  open edge clock latency                                        0.080000
+  close edge clock latency                                       0.030000
+  ------------------------------------------------------------------------------
+  actual pulse width                                             -0.050000
+  ------------------------------------------------------------------------------
+  required pulse width (high)                                    0.619374
+  actual pulse width                                             -0.050000
+  ------------------------------------------------------------------------------
+  slack (VIOLATED)                                               -0.669374
+
+  Pin: clk_gate_addr_reg/latch/CK
+  Related clock: clock
+  Check: clock_tree_pulse_width
+
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clock (fall edge)                             0.250000   0.250000
+  clock network delay (ideal)                         0.040000   0.290000 f
+  clk_gate_addr_reg/latch/CK                          0.000000   0.290000 f
+  open edge clock latency                                        0.290000
+
+  clock clock (rise edge)                             0.500000   0.500000
+  clock network delay (ideal)                         0.040000   0.540000 r
+  clk_gate_addr_reg/latch/CK                          0.000000   0.540000 r
+  clock reconvergence pessimism                       0.000000   0.540000
+  clock uncertainty                                   -0.30000   0.240000
+  close edge clock latency                                       0.240000
+  ------------------------------------------------------------------------------
+  open edge clock latency                                        0.290000
+  close edge clock latency                                       0.240000
+  ------------------------------------------------------------------------------
+  actual pulse width                                             -0.050000
+  ------------------------------------------------------------------------------
+  required pulse width (low)                                     0.540825
+  actual pulse width                                             -0.050000
+  ------------------------------------------------------------------------------
+  slack (VIOLATED)                                               -0.590825
+
+
+    Pin: U2033/X
+
+    max_capacitance          0.193500
+  - Capacitance              0.009217
+  ------------------------------
+    Slack                    0.184283  (MET)
+
+
+    Pin: U3989/X
+
+    Capacitance              0.000000
+  - min_capacitance          0.001000
+  ------------------------------
+    Slack                    -0.001000 (VIOLATED)
+
+
+    Pin: U2126/X
+
+    max_transition           0.050000
+  - Transition Time          0.049850
+  ------------------------------
+    Slack                    0.000150  (MET)
+
+
+    Pin: U4525/X
+
+    max_fanout               55.000000
+  - Fanout                   13.000000
+  ------------------------------
+    Slack                    42.000000 (MET)
+

@@ -1,0 +1,278 @@
+#@ # 
+#@ # Running fm_shell Version V-2023.12-SP4 for linux64 -- May 28, 2024
+#@ # Date:   Tue Jan 20 13:06:53 2026
+#@ # Run by: 25mvd0154@synopsys.vit.ac.in
+#@ 
+
+source /home/synopsys/installs/fm/V-2023.12-SP4/admin/setup/.synopsys_fm.setup
+#@ # -- Starting source /home/synopsys/installs/fm/V-2023.12-SP4/admin/setup/.synopsys_fm.setup
+
+#@ #
+#@ # .synopsys_fm.setup: Initialization File for Formality
+#@ #
+#@ 
+#@ 
+#@ #
+#@ # Enable stack trace output on fatal.  Not available for all architectures.
+#@ #
+#@ if { $sh_arch == "sparc" || $sh_arch == "sparcOS5" || \
+#@      $sh_arch == "hp700" || $sh_arch == "hpux10" } {
+#@   set_unix_variable SYNOPSYS_TRACE ""
+#@ }
+#@ 
+#@ #
+#@ # Variable settings
+#@ #
+#@ set sh_new_variable_message true
+#@ 
+#@ #
+#@ # Synopsys strongly recommends that you uncomment the following command
+#@ # in order to set sh_command_abbrev_mode to the value "Command-Line-Only".
+#@ # Command abbreviation is intended as an interactive convenience.  Using
+#@ # abbreviations in scripts can cause commands to fail in subsequent releases.
+#@ # 
+#@ #set sh_command_abbrev_mode "Command-Line-Only"
+#@ 
+#@ #
+#@ # Some useful aliases
+#@ #
+#@ alias list_commands		help
+#@ 
+#@ #
+#@ # The alias of q to quit is commented out.  Remove the comment 
+#@ # character if you want this alias.  Some users find that having 
+#@ # this particular alias causes problems when mixed with page-mode
+#@ # for reports - an accidental repeated 'q' not only cancels the
+#@ # output but exits the tool.
+#@ #
+#@ #alias q quit
+#@ # -- End source /home/synopsys/installs/fm/V-2023.12-SP4/admin/setup/.synopsys_fm.setup
+
+source formality.tcl 
+#@ # -- Starting source formality.tcl
+
+#@ #set_host_options -max_cores 4  
+#@ 
+#@ set synopsys_auto_setup true
+#@ set_svf cpu8080.svf
+#@ 
+#@ file mkdir log 
+#@ #file mkdir report/timing report/analysis_coverage report/threshold
+#@ 
+#@ set PERIOD_S "1"
+#@ set time_ext ""
+#@ 
+#@ set DESIGN_REF_PATH "/home/synopsys/installs/LIBRARIES/SAED14_EDK"
+#@ 
+#@ set TARGET_LIBRARY_FILES   "\
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_RVT/liberty/nldm/base/saed14rvt_base_tt0p8v25c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_RVT/liberty/nldm/base/saed14rvt_base_ss0p72v125c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_RVT/liberty/nldm/base/saed14rvt_base_ff0p88vm40c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_HVT/liberty/nldm/base/saed14hvt_base_tt0p8v25c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_HVT/liberty/nldm/base/saed14hvt_base_ss0p72v125c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_HVT/liberty/nldm/base/saed14hvt_base_ff0p88vm40c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_LVT/liberty/nldm/base/saed14lvt_base_tt0p8v25c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_LVT/liberty/nldm/base/saed14lvt_base_ss0p72v125c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_LVT/liberty/nldm/base/saed14lvt_base_ff0p88vm40c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_HVT/liberty/nldm/cg/saed14hvt_cg_tt0p8v25c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_HVT/liberty/nldm/cg/saed14hvt_cg_ss0p72v125c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_HVT/liberty/nldm/cg/saed14hvt_cg_ff0p88vm40c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_RVT/liberty/nldm/cg/saed14rvt_cg_tt0p8v25c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_RVT/liberty/nldm/cg/saed14rvt_cg_ss0p72v125c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_RVT/liberty/nldm/cg/saed14rvt_cg_ff0p88vm40c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_LVT/liberty/nldm/cg/saed14lvt_cg_tt0p8v25c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_LVT/liberty/nldm/cg/saed14lvt_cg_ss0p72v125c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_LVT/liberty/nldm/cg/saed14lvt_cg_ff0p88vm40c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_SRAM/liberty/nldm/saed14sram_tt0p8v25c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_SRAM/liberty/nldm/saed14sram_ss0p72v125c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_SRAM/liberty/nldm/saed14sram_ff0p88vm40c.db "
+#@ 
+#@ set LINK_LIBRARY_FILES "* $TARGET_LIBRARY_FILES"
+#@ 
+#@ set link_library  $LINK_LIBRARY_FILES 
+#@ set target_library $TARGET_LIBRARY_FILES
+#@ 
+#@ read_verilog -r ./rtl/cpu8080.v
+#@ set_top cpu8080
+#@ 
+#@ #netlist from logical synthesys
+#@ read_verilog -i ./netlist_cpu8080.v
+#@ current_design cpu8080
+#@ link 
+#@ 
+#@ match
+#@ verify
+#@ 
+#@ report_guidance -summary
+#@ 
+#@ #update_timing -full
+#@ #
+#@ #set_app_var report_default_significant_digits 6
+#@ ###########################/REPORTS\##########################
+#@ #
+#@ #set timing_path [file join "report/timing" "timing_${PERIOD_S}${time_ext}.rpt"]
+#@ #set threshold_path [file join "report/threshold" "threshold_${PERIOD_S}${time_ext}.rpt"]
+#@ #set analysis_coverage_path [file join "report/analysis_coverage" "analysis_coverage_${PERIOD_S}${time_ext}.rpt"]
+#@ #
+#@ #report_timing > $timing_path
+#@ #report_timing -delay_type min
+#@ #report_constraint -verbose
+#@ #report_analysis_coverage > $analysis_coverage_path
+#@ #report_threshold > $threshold_path
+#@ 
+#@ 
+#@ # -- End source formality.tcl
+
+source formality.tcl
+#@ # -- Starting source formality.tcl
+
+#@ set synopsys_auto_setup true
+#@ set_svf cpu8080.svf
+#@ 
+#@ set DESIGN_REF_PATH "/home/synopsys/installs/LIBRARIES/SAED14_EDK"
+#@ 
+#@ set TARGET_LIBRARY_FILES   "\
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_RVT/liberty/nldm/base/saed14rvt_base_tt0p8v25c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_RVT/liberty/nldm/base/saed14rvt_base_ss0p72v125c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_RVT/liberty/nldm/base/saed14rvt_base_ff0p88vm40c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_HVT/liberty/nldm/base/saed14hvt_base_tt0p8v25c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_HVT/liberty/nldm/base/saed14hvt_base_ss0p72v125c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_HVT/liberty/nldm/base/saed14hvt_base_ff0p88vm40c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_LVT/liberty/nldm/base/saed14lvt_base_tt0p8v25c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_LVT/liberty/nldm/base/saed14lvt_base_ss0p72v125c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_LVT/liberty/nldm/base/saed14lvt_base_ff0p88vm40c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_HVT/liberty/nldm/cg/saed14hvt_cg_tt0p8v25c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_HVT/liberty/nldm/cg/saed14hvt_cg_ss0p72v125c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_HVT/liberty/nldm/cg/saed14hvt_cg_ff0p88vm40c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_RVT/liberty/nldm/cg/saed14rvt_cg_tt0p8v25c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_RVT/liberty/nldm/cg/saed14rvt_cg_ss0p72v125c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_RVT/liberty/nldm/cg/saed14rvt_cg_ff0p88vm40c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_LVT/liberty/nldm/cg/saed14lvt_cg_tt0p8v25c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_LVT/liberty/nldm/cg/saed14lvt_cg_ss0p72v125c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_LVT/liberty/nldm/cg/saed14lvt_cg_ff0p88vm40c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_SRAM/liberty/nldm/saed14sram_tt0p8v25c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_SRAM/liberty/nldm/saed14sram_ss0p72v125c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_SRAM/liberty/nldm/saed14sram_ff0p88vm40c.db "
+#@ 
+#@ set LINK_LIBRARY_FILES "* $TARGET_LIBRARY_FILES"
+#@ 
+#@ set link_library  $LINK_LIBRARY_FILES 
+#@ set target_library $TARGET_LIBRARY_FILES
+#@ 
+#@ read_verilog -r ./rtl/cpu8080.v
+#@ set_top cpu8080
+#@ 
+#@ #netlist from logical synthesys
+#@ read_verilog -i ./netlist_cpu8080.v
+#@ set_top cpu8080
+#@ 
+#@ match
+#@ verify
+#@ 
+#@ report_guidance -summary
+#@ 
+#@ 
+#@ # -- End source formality.tcl
+
+source formality.tcl
+#@ # -- Starting source formality.tcl
+
+#@ set synopsys_auto_setup true
+#@ set_svf cpu8080.svf
+#@ 
+#@ set DESIGN_REF_PATH "/home/synopsys/installs/LIBRARIES/SAED14_EDK"
+#@ 
+#@ set TARGET_LIBRARY_FILES   "\
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_RVT/liberty/nldm/base/saed14rvt_base_tt0p8v25c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_RVT/liberty/nldm/base/saed14rvt_base_ss0p72v125c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_RVT/liberty/nldm/base/saed14rvt_base_ff0p88vm40c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_HVT/liberty/nldm/base/saed14hvt_base_tt0p8v25c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_HVT/liberty/nldm/base/saed14hvt_base_ss0p72v125c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_HVT/liberty/nldm/base/saed14hvt_base_ff0p88vm40c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_LVT/liberty/nldm/base/saed14lvt_base_tt0p8v25c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_LVT/liberty/nldm/base/saed14lvt_base_ss0p72v125c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_LVT/liberty/nldm/base/saed14lvt_base_ff0p88vm40c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_HVT/liberty/nldm/cg/saed14hvt_cg_tt0p8v25c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_HVT/liberty/nldm/cg/saed14hvt_cg_ss0p72v125c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_HVT/liberty/nldm/cg/saed14hvt_cg_ff0p88vm40c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_RVT/liberty/nldm/cg/saed14rvt_cg_tt0p8v25c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_RVT/liberty/nldm/cg/saed14rvt_cg_ss0p72v125c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_RVT/liberty/nldm/cg/saed14rvt_cg_ff0p88vm40c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_LVT/liberty/nldm/cg/saed14lvt_cg_tt0p8v25c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_LVT/liberty/nldm/cg/saed14lvt_cg_ss0p72v125c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_LVT/liberty/nldm/cg/saed14lvt_cg_ff0p88vm40c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_SRAM/liberty/nldm/saed14sram_tt0p8v25c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_SRAM/liberty/nldm/saed14sram_ss0p72v125c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_SRAM/liberty/nldm/saed14sram_ff0p88vm40c.db "
+#@ 
+#@ set LINK_LIBRARY_FILES "* $TARGET_LIBRARY_FILES"
+#@ 
+#@ set link_library  $LINK_LIBRARY_FILES 
+#@ set target_library $TARGET_LIBRARY_FILES
+#@ 
+#@ read_verilog -r ./rtl/cpu8080.v
+#@ set_top cpu8080
+#@ 
+#@ #netlist from logical synthesys
+#@ read_verilog -i ./netlist_cpu8080.v
+#@ set_top cpu8080
+#@ 
+#@ link
+#@ 
+#@ match
+#@ verify
+#@ 
+#@ report_guidance -summary
+#@ 
+#@ 
+#@ # -- End source formality.tcl
+
+source formality.tcl
+#@ # -- Starting source formality.tcl
+
+#@ set synopsys_auto_setup true
+#@ set_svf cpu8080.svf
+#@ 
+#@ set DESIGN_REF_PATH "/home/synopsys/installs/LIBRARIES/SAED14_EDK"
+#@ 
+#@ read_db -tech " \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_RVT/liberty/nldm/base/saed14rvt_base_tt0p8v25c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_RVT/liberty/nldm/base/saed14rvt_base_ss0p72v125c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_RVT/liberty/nldm/base/saed14rvt_base_ff0p88vm40c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_HVT/liberty/nldm/base/saed14hvt_base_tt0p8v25c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_HVT/liberty/nldm/base/saed14hvt_base_ss0p72v125c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_HVT/liberty/nldm/base/saed14hvt_base_ff0p88vm40c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_LVT/liberty/nldm/base/saed14lvt_base_tt0p8v25c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_LVT/liberty/nldm/base/saed14lvt_base_ss0p72v125c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_LVT/liberty/nldm/base/saed14lvt_base_ff0p88vm40c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_HVT/liberty/nldm/cg/saed14hvt_cg_tt0p8v25c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_HVT/liberty/nldm/cg/saed14hvt_cg_ss0p72v125c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_HVT/liberty/nldm/cg/saed14hvt_cg_ff0p88vm40c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_RVT/liberty/nldm/cg/saed14rvt_cg_tt0p8v25c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_RVT/liberty/nldm/cg/saed14rvt_cg_ss0p72v125c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_RVT/liberty/nldm/cg/saed14rvt_cg_ff0p88vm40c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_LVT/liberty/nldm/cg/saed14lvt_cg_tt0p8v25c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_LVT/liberty/nldm/cg/saed14lvt_cg_ss0p72v125c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_STD_LVT/liberty/nldm/cg/saed14lvt_cg_ff0p88vm40c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_SRAM/liberty/nldm/saed14sram_tt0p8v25c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_SRAM/liberty/nldm/saed14sram_ss0p72v125c.db \
+#@ $DESIGN_REF_PATH/SAED14nm_EDK_SRAM/liberty/nldm/saed14sram_ff0p88vm40c.db "
+#@ 
+#@ read_verilog -r ./rtl/cpu8080.v
+#@ set_top cpu8080
+#@ 
+#@ #netlist from logical synthesys
+#@ read_verilog -i ./netlist_cpu8080.v
+#@ set_top cpu8080
+#@ 
+#@ link
+#@ 
+#@ match
+#@ verify
+#@ 
+#@ report_guidance -summary
+#@ 
+#@ 
+#@ # -- End source formality.tcl
+
+exit

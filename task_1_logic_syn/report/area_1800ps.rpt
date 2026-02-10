@@ -1,0 +1,36 @@
+ 
+****************************************
+Report : area
+Design : cpu8080
+Version: V-2023.12-SP4
+Date   : Sat Jan 10 09:08:47 2026
+****************************************
+
+Information: Updating design information... (UID-85)
+Library(s) Used:
+
+    saed14hvt_base_tt0p8v25c (File: /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_HVT/liberty/nldm/base/saed14hvt_base_tt0p8v25c.db)
+    saed14rvt_base_tt0p8v25c (File: /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_RVT/liberty/nldm/base/saed14rvt_base_tt0p8v25c.db)
+    saed14lvt_base_tt0p8v25c (File: /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_LVT/liberty/nldm/base/saed14lvt_base_tt0p8v25c.db)
+    saed14hvt_cg_tt0p8v25c (File: /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_HVT/liberty/nldm/cg/saed14hvt_cg_tt0p8v25c.db)
+
+Number of ports:                          745
+Number of nets:                          4171
+Number of cells:                         3241
+Number of combinational cells:           2921
+Number of sequential cells:               276
+Number of macros/black boxes:               0
+Number of buf/inv:                        698
+Number of references:                     227
+
+Combinational area:               1183.304395
+Buf/Inv area:                      218.003998
+Noncombinational area:             263.425195
+Macro/Black Box area:                0.000000
+Net Interconnect area:            1723.977403
+
+Total cell area:                  1446.729590
+Total area:                       3170.706993
+
+Information: This design contains unmapped logic. (RPT-7)
+1

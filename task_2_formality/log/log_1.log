@@ -1,0 +1,28 @@
+No target library specified, default is WORK
+Loading verilog file '/home/userdata/25mvd0154/asic/lab4_formality/rtl/cpu8080.v'
+Current container set to 'r'
+Setting top design to 'r:/WORK/cpu8080'
+Status:   Elaborating design cpu8080   ...  
+Warning: Redundant case item, deleted. (File: /home/userdata/25mvd0154/asic/lab4_formality/rtl/cpu8080.v Line: 717)  (FMR_ELAB-035)
+Status:   Elaborating design alu   ...  
+Status:  Implementing inferred operators...
+Top design set to 'r:/WORK/cpu8080' with warnings
+Reference design set to 'r:/WORK/cpu8080'
+No target library specified, default is WORK
+Information: tri converted to a wire with no special attributes
+	at line 3299 in /home/userdata/25mvd0154/asic/lab4_formality/netlist_cpu8080.v (SVR-21)
+Loading verilog file '/home/userdata/25mvd0154/asic/lab4_formality/netlist_cpu8080.v'
+Current container set to 'i'
+Error: Implementation design not set (FM-046)
+Error: Implementation design not set (FM-046)
+**************************************************
+Report         : guidance
+                 -summary 
+
+Reference      : r:/WORK/cpu8080
+Implementation : <None>
+Version        : V-2023.12-SP4
+Date           : Tue Jan 20 11:43:35 2026
+**************************************************
+SVF hasn't been set.
+1

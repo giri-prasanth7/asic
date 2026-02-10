@@ -1,0 +1,112 @@
+ 
+****************************************
+Report : qor
+Design : cpu8080
+Version: V-2023.12-SP4
+Date   : Sun Jan 11 00:26:01 2026
+****************************************
+
+
+  Timing Path Group 'CLOCK'
+  -----------------------------------
+  Levels of Logic:              15.00
+  Critical Path Length:          0.68
+  Critical Path Slack:           0.00
+  Critical Path Clk Period:      0.70
+  Total Negative Slack:          0.00
+  No. of Violating Paths:        0.00
+  Worst Hold Violation:          0.00
+  Total Hold Violation:          0.00
+  No. of Hold Violations:        0.00
+  -----------------------------------
+
+  Timing Path Group 'INPUTS'
+  -----------------------------------
+  Levels of Logic:              10.00
+  Critical Path Length:          0.43
+  Critical Path Slack:           0.03
+  Critical Path Clk Period:      0.70
+  Total Negative Slack:          0.00
+  No. of Violating Paths:        0.00
+  Worst Hold Violation:          0.00
+  Total Hold Violation:          0.00
+  No. of Hold Violations:        0.00
+  -----------------------------------
+
+  Timing Path Group 'OUTPUTS'
+  -----------------------------------
+  Levels of Logic:               3.00
+  Critical Path Length:          0.32
+  Critical Path Slack:           0.16
+  Critical Path Clk Period:      0.70
+  Total Negative Slack:          0.00
+  No. of Violating Paths:        0.00
+  Worst Hold Violation:          0.00
+  Total Hold Violation:          0.00
+  No. of Hold Violations:        0.00
+  -----------------------------------
+
+
+  Cell Count
+  -----------------------------------
+  Hierarchical Cell Count:         38
+  Hierarchical Port Count:        152
+  Leaf Cell Count:               3913
+  Buf/Inv Cell Count:            1254
+  Buf Cell Count:                 620
+  Inv Cell Count:                 634
+  CT Buf/Inv Cell Count:            0
+  Combinational Cell Count:      3632
+  Sequential Cell Count:          281
+  Macro Count:                      0
+  -----------------------------------
+
+
+  Area
+  -----------------------------------
+  Combinational Area:     1884.913195
+  Noncombinational Area:   285.580795
+  Buf/Inv Area:            586.346402
+  Total Buffer Area:           401.69
+  Total Inverter Area:         184.66
+  Macro/Black Box Area:      0.000000
+  Net Area:                  0.000000
+  Net XLength        :      261860.42
+  Net YLength        :      263832.88
+  -----------------------------------
+  Cell Area:              2170.493990
+  Design Area:            2170.493990
+  Net Length        :       525693.31
+
+
+  Design Rules
+  -----------------------------------
+  Total Number of Nets:          3953
+  Nets With Violations:            16
+  Max Trans Violations:            15
+  Max Cap Violations:               5
+  -----------------------------------
+
+
+  Hostname: synopsys.vit.ac.in
+
+  Compile CPU Statistics
+  -----------------------------------------
+  Resource Sharing:                    3.12
+  Logic Optimization:                  9.00
+  Mapping Optimization:              262.15
+  -----------------------------------------
+  Overall Compile Time:              427.54
+  Overall Compile Wall Clock Time:   272.24
+
+  --------------------------------------------------------------------
+
+  Design  WNS: 0.00  TNS: 0.00  Number of Violating Paths: 0
+
+
+  Design (Hold)  WNS: 0.00  TNS: 0.00  Number of Violating Paths: 0
+
+  --------------------------------------------------------------------
+
+
+1

@@ -1,0 +1,33 @@
+ 
+****************************************
+Report : area
+Design : cpu8080
+Version: V-2023.12-SP4
+Date   : Sun Jan 11 16:49:47 2026
+****************************************
+
+Information: Updating design information... (UID-85)
+Library(s) Used:
+
+    saed14rvt_tt0p6v125c (File: /home/synopsys/installs/LIBRARIES/SAED14nm_EDK/stdcell_rvt/db_nldm/saed14rvt_tt0p6v125c.db)
+
+Number of ports:                          218
+Number of nets:                          4527
+Number of cells:                         4352
+Number of combinational cells:           4024
+Number of sequential cells:               289
+Number of macros/black boxes:               0
+Number of buf/inv:                       1391
+Number of references:                     235
+
+Combinational area:               2310.309597
+Buf/Inv area:                      739.748404
+Noncombinational area:             295.881596
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (No wire load specified)
+
+Total cell area:                  2606.191192
+Total area:                 undefined
+
+Information: This design contains unmapped logic. (RPT-7)
+1

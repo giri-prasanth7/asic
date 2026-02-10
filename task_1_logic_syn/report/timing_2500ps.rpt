@@ -1,0 +1,138 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : cpu8080
+Version: V-2023.12-SP4
+Date   : Sat Jan 10 08:05:48 2026
+****************************************
+
+Operating Conditions: ss0p72v125c   Library: saed14hvt_cg_ss0p72v125c
+Wire Load Model Mode: top
+
+  Startpoint: sp_reg[0] (rising edge-triggered flip-flop clocked by clock)
+  Endpoint: sp_reg[15] (rising edge-triggered flip-flop clocked by clock)
+  Path Group: CLOCK
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  cpu8080            16000                 saed14rvt_base_tt0p8v25c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clock (rise edge)                                 0.00       0.00
+  clock network delay (ideal)                             0.40       0.40
+  sp_reg[0]/CK (SAEDHVT14_FDP_V2LP_2)                     0.00       0.40 r
+  sp_reg[0]/Q (SAEDHVT14_FDP_V2LP_2)                      0.13       0.53 r
+  U1620/X (SAEDHVT14_BUF_3)                               0.15       0.68 r
+  sub_613/A[0] (cpu8080_DW01_dec_0)                       0.00       0.68 r
+  sub_613/U1/X (SAEDRVT14_OR2_MM_16)                      0.06       0.74 r
+  sub_613/U2/X (SAEDHVT14_OR2_4)                          0.04       0.77 r
+  sub_613/U9/X (SAEDHVT14_OR2_MM_0P75)                    0.13       0.91 r
+  sub_613/U8/X (SAEDHVT14_OR2_MM_0P75)                    0.16       1.06 r
+  sub_613/U12/X (SAEDHVT14_OR2_MM_0P75)                   0.16       1.22 r
+  sub_613/U13/X (SAEDHVT14_OR2_MM_0P75)                   0.16       1.37 r
+  sub_613/U14/X (SAEDHVT14_OR2_MM_0P75)                   0.16       1.53 r
+  sub_613/U6/X (SAEDHVT14_OR2_MM_0P75)                    0.16       1.69 r
+  sub_613/U7/X (SAEDHVT14_NR2_1P5)                        0.18       1.87 f
+  sub_613/U10/X (SAEDHVT14_ND2_MM_0P5)                    0.12       1.99 r
+  sub_613/U15/X (SAEDHVT14_OR2_MM_0P75)                   0.15       2.14 r
+  sub_613/U5/X (SAEDHVT14_OR2_MM_1P5)                     0.11       2.25 r
+  sub_613/U4/X (SAEDRVT14_NR2_5)                          0.05       2.29 f
+  sub_613/U3/X (SAEDHVT14_INV_S_1)                        0.04       2.33 r
+  sub_613/U27/X (SAEDHVT14_NR2_1)                         0.06       2.39 f
+  sub_613/U26/X (SAEDHVT14_EO2_0P5)                       0.10       2.48 r
+  sub_613/SUM[15] (cpu8080_DW01_dec_0)                    0.00       2.48 r
+  U1982/X (SAEDHVT14_AO222_U_0P5)                         0.07       2.55 r
+  U1983/X (SAEDHVT14_OR2_MM_0P75)                         0.06       2.61 r
+  sp_reg[15]/D (SAEDHVT14_FDP_V2LP_2)                     0.00       2.61 r
+  data arrival time                                                  2.61
+
+  clock clock (rise edge)                                 2.50       2.50
+  clock network delay (ideal)                             0.40       2.90
+  clock uncertainty                                      -0.30       2.60
+  sp_reg[15]/CK (SAEDHVT14_FDP_V2LP_2)                    0.00       2.60 r
+  library setup time                                      0.01       2.61
+  data required time                                                 2.61
+  --------------------------------------------------------------------------
+  data required time                                                 2.61
+  data arrival time                                                 -2.61
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: reset (input port clocked by clock)
+  Endpoint: pc_reg[4] (rising edge-triggered flip-flop clocked by clock)
+  Path Group: INPUTS
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  cpu8080            16000                 saed14rvt_base_tt0p8v25c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clock (rise edge)                  0.00       0.00
+  clock network delay (ideal)              0.40       0.40
+  input external delay                     0.75       1.15 f
+  reset (in)                               0.09       1.24 f
+  U1752/X (SAEDHVT14_INV_S_20)             0.22       1.46 r
+  U1728/X (SAEDHVT14_INV_S_0P75)           0.25       1.71 f
+  U1642/X (SAEDHVT14_NR2_MM_3)             0.15       1.87 r
+  U1874/X (SAEDHVT14_AOI21_0P75)           0.16       2.03 f
+  U1726/X (SAEDHVT14_INV_4)                0.15       2.18 r
+  U1848/X (SAEDHVT14_BUF_1)                0.19       2.37 r
+  U1931/X (SAEDHVT14_AOI21_0P75)           0.13       2.50 f
+  U3279/X (SAEDHVT14_ND2_MM_0P5)           0.09       2.59 r
+  pc_reg[4]/D (SAEDHVT14_FDP_V2LP_2)       0.00       2.59 r
+  data arrival time                                   2.59
+
+  clock clock (rise edge)                  2.50       2.50
+  clock network delay (ideal)              0.40       2.90
+  clock uncertainty                       -0.30       2.60
+  pc_reg[4]/CK (SAEDHVT14_FDP_V2LP_2)      0.00       2.60 r
+  library setup time                       0.00       2.60
+  data required time                                  2.60
+  -----------------------------------------------------------
+  data required time                                  2.60
+  data arrival time                                  -2.59
+  -----------------------------------------------------------
+  slack (MET)                                         0.01
+
+
+  Startpoint: dataeno_reg
+              (rising edge-triggered flip-flop clocked by clock)
+  Endpoint: data[0] (output port clocked by clock)
+  Path Group: OUTPUTS
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  cpu8080            16000                 saed14rvt_base_tt0p8v25c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clock (rise edge)                                 0.00       0.00
+  clock network delay (ideal)                             0.40       0.40
+  dataeno_reg/CK (SAEDHVT14_FDP_V2LP_2)                   0.00       0.40 r
+  dataeno_reg/QN (SAEDHVT14_FDP_V2LP_2)                   0.27       0.67 r
+  data_tri[0]/output (**TSGEN**)                          0.00       0.67 r
+  data[0] (inout)                                         0.00       0.67 r
+  data arrival time                                                  0.67
+
+  clock clock (rise edge)                                 2.50       2.50
+  clock network delay (ideal)                             0.40       2.90
+  clock uncertainty                                      -0.30       2.60
+  output external delay                                  -0.75       1.85
+  data required time                                                 1.85
+  --------------------------------------------------------------------------
+  data required time                                                 1.85
+  data arrival time                                                 -0.67
+  --------------------------------------------------------------------------
+  slack (MET)                                                        1.18
+
+
+1

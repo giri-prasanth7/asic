@@ -1,0 +1,66 @@
+Phase: set_top - reference
+  Begin   : Tue Jan 20 13:07:02 2026
+  End     : Tue Jan 20 13:07:02 2026
+  Duration: 0.00 hours
+  Memory  : 0.0 -> 0.0 GB (0.0 GB max, 787.7 GB free)
+
+Phase: match
+  Begin   : Tue Jan 20 13:07:03 2026
+  End     : Tue Jan 20 13:07:03 2026
+  Duration: 0.00 hours
+  Memory  : 0.0 -> 0.0 GB (0.0 GB max, 787.7 GB free)
+
+Phase: set_top - implementation
+  Begin   : Tue Jan 20 13:08:40 2026
+  End     : Tue Jan 20 13:08:40 2026
+  Duration: 0.00 hours
+  Memory  : 0.0 -> 0.0 GB (0.0 GB max, 780.1 GB free)
+
+Phase: set_top - implementation
+  Begin   : Tue Jan 20 13:08:40 2026
+  End     : Tue Jan 20 13:08:40 2026
+  Duration: 0.00 hours
+  Memory  : 0.0 -> 0.0 GB (0.0 GB max, 780.0 GB free)
+
+Phase: match
+  Begin   : Tue Jan 20 13:08:40 2026
+  End     : Tue Jan 20 13:08:40 2026
+  Duration: 0.00 hours
+  Memory  : 0.0 -> 0.0 GB (0.0 GB max, 780.0 GB free)
+
+Phase: set_top - implementation
+  Begin   : Tue Jan 20 13:09:21 2026
+  End     : Tue Jan 20 13:09:21 2026
+  Duration: 0.00 hours
+  Memory  : 0.0 -> 0.0 GB (0.0 GB max, 774.6 GB free)
+
+Phase: set_top - implementation
+  Begin   : Tue Jan 20 13:09:21 2026
+  End     : Tue Jan 20 13:09:21 2026
+  Duration: 0.00 hours
+  Memory  : 0.0 -> 0.0 GB (0.0 GB max, 774.6 GB free)
+
+Phase: match
+  Begin   : Tue Jan 20 13:09:21 2026
+  End     : Tue Jan 20 13:09:21 2026
+  Duration: 0.00 hours
+  Memory  : 0.0 -> 0.0 GB (0.0 GB max, 774.6 GB free)
+
+Phase: set_top - implementation
+  Begin   : Tue Jan 20 13:10:03 2026
+  End     : Tue Jan 20 13:10:03 2026
+  Duration: 0.00 hours
+  Memory  : 0.0 -> 0.0 GB (0.0 GB max, 780.6 GB free)
+
+Phase: set_top - implementation
+  Begin   : Tue Jan 20 13:10:03 2026
+  End     : Tue Jan 20 13:10:03 2026
+  Duration: 0.00 hours
+  Memory  : 0.0 -> 0.0 GB (0.0 GB max, 780.6 GB free)
+
+Phase: match
+  Begin   : Tue Jan 20 13:10:03 2026
+  End     : Tue Jan 20 13:10:03 2026
+  Duration: 0.00 hours
+  Memory  : 0.0 -> 0.0 GB (0.0 GB max, 780.5 GB free)
+

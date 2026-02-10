@@ -1,0 +1,1941 @@
+[SCL] SCL trace is enabled.
+[SCL] 02/09/2026 21:09:26 PID:597072 Client:synopsys.vit.ac.in Authorization failed Synopsys 2023.12
+[SCL] 02/09/2026 21:09:27 PID:597072 Client:synopsys.vit.ac.in Authorization failed Synopsys-Release 2023.12
+[SCL] 02/09/2026 21:09:27 PID:597072 Client:synopsys.vit.ac.in Authorization failed Galaxy-Internal-Debug 2023.12
+[icc2-lic Mon Feb  9 21:09:27 2026] Sending authorization request for 'ICCompilerII'
+[SCL] 02/09/2026 21:09:27 PID:597072 Client:synopsys.vit.ac.in Authorization failed ICCompilerII 2023.12
+[icc2-lic Mon Feb  9 21:09:27 2026] Authorization request for 'ICCompilerII' failed (-5)
+[icc2-lic Mon Feb  9 21:09:27 2026] Sending authorization request for 'ICCompilerII-NX'
+[SCL] 02/09/2026 21:09:28 PID:597072 Client:synopsys.vit.ac.in Server:27021@14.139.1.126 Authorization succeeded ICCompilerII-NX 2023.12
+[icc2-lic Mon Feb  9 21:09:28 2026] Authorization request for 'ICCompilerII-NX' succeeded
+
+
+
+                              IC Compiler II (TM)
+
+                Version V-2023.12-SP4 for linux64 - Jun 03, 2024
+                           Base build date 2024/05/13
+
+                    Copyright (c) 1988 - 2024 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+ 
+Information: Term was not able to be set up using xterm-256color . Using "xterm" by default instead. (CLE-10)
+####### Setting Up Target & Link Libraries #############
+source ./common_setup.tcl
+RM-Info: Running script /home/userdata/25mvd0161/icc_task/pd_students/common_setup.tcl
+
+RM-Info: Completed script /home/userdata/25mvd0161/icc_task/pd_students/common_setup.tcl
+
+####### Creating library of the block ########
+set target_library $TARGET_LIBRARY_FILES
+ /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_RVT/liberty/nldm/base/saed14rvt_base_tt0p8v25c.db  /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_RVT/liberty/nldm/base/saed14rvt_base_ss0p72v125c.db  /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_RVT/liberty/nldm/base/saed14rvt_base_ff0p88vm40c.db  /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_HVT/liberty/nldm/base/saed14hvt_base_tt0p8v25c.db  /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_HVT/liberty/nldm/base/saed14hvt_base_ss0p72v125c.db  /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_HVT/liberty/nldm/base/saed14hvt_base_ff0p88vm40c.db  /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_LVT/liberty/nldm/base/saed14lvt_base_tt0p8v25c.db  /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_LVT/liberty/nldm/base/saed14lvt_base_ss0p72v125c.db  /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_LVT/liberty/nldm/base/saed14lvt_base_ff0p88vm40c.db  /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_HVT/liberty/nldm/cg/saed14hvt_cg_tt0p8v25c.db  /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_HVT/liberty/nldm/cg/saed14hvt_cg_ss0p72v125c.db  /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_HVT/liberty/nldm/cg/saed14hvt_cg_ff0p88vm40c.db  /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_RVT/liberty/nldm/cg/saed14rvt_cg_tt0p8v25c.db  /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_RVT/liberty/nldm/cg/saed14rvt_cg_ss0p72v125c.db  /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_RVT/liberty/nldm/cg/saed14rvt_cg_ff0p88vm40c.db  /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_LVT/liberty/nldm/cg/saed14lvt_cg_tt0p8v25c.db  /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_LVT/liberty/nldm/cg/saed14lvt_cg_ss0p72v125c.db  /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_LVT/liberty/nldm/cg/saed14lvt_cg_ff0p88vm40c.db  /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_SRAM/liberty/nldm/saed14sram_tt0p8v25c.db  /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_SRAM/liberty/nldm/saed14sram_ss0p72v125c.db  /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_SRAM/liberty/nldm/saed14sram_ff0p88vm40c.db 
+set link_library  $LINK_LIBRARY_FILES
+*  /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_RVT/liberty/nldm/base/saed14rvt_base_tt0p8v25c.db  /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_RVT/liberty/nldm/base/saed14rvt_base_ss0p72v125c.db  /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_RVT/liberty/nldm/base/saed14rvt_base_ff0p88vm40c.db  /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_HVT/liberty/nldm/base/saed14hvt_base_tt0p8v25c.db  /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_HVT/liberty/nldm/base/saed14hvt_base_ss0p72v125c.db  /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_HVT/liberty/nldm/base/saed14hvt_base_ff0p88vm40c.db  /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_LVT/liberty/nldm/base/saed14lvt_base_tt0p8v25c.db  /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_LVT/liberty/nldm/base/saed14lvt_base_ss0p72v125c.db  /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_LVT/liberty/nldm/base/saed14lvt_base_ff0p88vm40c.db  /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_HVT/liberty/nldm/cg/saed14hvt_cg_tt0p8v25c.db  /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_HVT/liberty/nldm/cg/saed14hvt_cg_ss0p72v125c.db  /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_HVT/liberty/nldm/cg/saed14hvt_cg_ff0p88vm40c.db  /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_RVT/liberty/nldm/cg/saed14rvt_cg_tt0p8v25c.db  /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_RVT/liberty/nldm/cg/saed14rvt_cg_ss0p72v125c.db  /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_RVT/liberty/nldm/cg/saed14rvt_cg_ff0p88vm40c.db  /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_LVT/liberty/nldm/cg/saed14lvt_cg_tt0p8v25c.db  /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_LVT/liberty/nldm/cg/saed14lvt_cg_ss0p72v125c.db  /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_LVT/liberty/nldm/cg/saed14lvt_cg_ff0p88vm40c.db  /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_SRAM/liberty/nldm/saed14sram_tt0p8v25c.db  /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_SRAM/liberty/nldm/saed14sram_ss0p72v125c.db  /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_SRAM/liberty/nldm/saed14sram_ff0p88vm40c.db 
+create_lib -ref_libs $NDM_REFERENCE_LIB_DIRS_CLG -technology $TECH_FILE ./lib
+Information: Loading technology file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_TECH_DATA/tf/saed14nm_1p9m.tf' (FILE-007)
+Information: db files specified in link_library already covered by full NDM reference libraries, the auto reference library creation will be disabled. (LIB-097)
+{lib}
+#read netlist
+read_verilog ./1_alu_netlist_lp.v
+Loading verilog file '/home/userdata/25mvd0161/icc_task/pd_students/1_alu_netlist_lp.v'
+Information: tri converted to a wire with no special attributes
+            	at line 1567 in /home/userdata/25mvd0161/icc_task/pd_students/1_alu_netlist_lp.v (SVR-21)
+Information: Reading Verilog into new design 'cpu8080' in library 'lib'. (VR-012)
+Number of modules read: 59
+Top level ports: 33
+Total ports in all modules: 814
+Total nets in all modules: 4323
+Total instances in all modules: 3260
+Elapsed = 00:00:00.03, CPU = 00:00:00.03
+1
+#set current design -top level module name
+current_design cpu8080
+{lib:cpu8080.design}
+#linking library + netlist
+link
+Using libraries: lib saed14hvt_base_frame_timing saed14hvt_cg_frame_timing saed14rvt_cg_frame_timing saed14rvt_base_frame_timing saed14lvt_base_frame_timing saed14lvt_cg_frame_timing saed14sram_frame_timing
+Linking block lib:cpu8080.design
+Information: User units loaded from library 'saed14hvt_base_frame_timing' (LNK-040)
+Design 'cpu8080' was successfully linked.
+1
+save_lib -as post_import_design
+Saving library 'lib' as 'post_import_design'
+1
+#defining attributes for metal layers -- HVH (preferable) or VHV 
+define_user_attribute -type string -name routing_direction -classes routing_rule
+Warning: All user-defined attributes are persistent by default from 2018.06 release. Please use the '-non_persistent' if non-persistent user attribute is preferred. (NDMUI-669)
+1
+#for horizontal 
+set_attribute -objects [get_layers {M1 M3 M5 M7 M9}] -name routing_direction -value horizontal
+Information: The design specific attribute override for layer 'M1' is set in the current block 'cpu8080', because the actual library setting may not be overwritten. (ATTR-12)
+Information: The design specific attribute override for layer 'M3' is set in the current block 'cpu8080', because the actual library setting may not be overwritten. (ATTR-12)
+Information: The design specific attribute override for layer 'M5' is set in the current block 'cpu8080', because the actual library setting may not be overwritten. (ATTR-12)
+Information: The design specific attribute override for layer 'M7' is set in the current block 'cpu8080', because the actual library setting may not be overwritten. (ATTR-12)
+Information: The design specific attribute override for layer 'M9' is set in the current block 'cpu8080', because the actual library setting may not be overwritten. (ATTR-12)
+{M1 M3 M5 M7 M9}
+#for vertical
+set_attribute -objects [get_layers {M2 M4 M6 M8 MRDL}] -name routing_direction -value vertical
+Information: The design specific attribute override for layer 'M2' is set in the current block 'cpu8080', because the actual library setting may not be overwritten. (ATTR-12)
+Information: The design specific attribute override for layer 'M4' is set in the current block 'cpu8080', because the actual library setting may not be overwritten. (ATTR-12)
+Information: The design specific attribute override for layer 'M6' is set in the current block 'cpu8080', because the actual library setting may not be overwritten. (ATTR-12)
+Information: The design specific attribute override for layer 'M8' is set in the current block 'cpu8080', because the actual library setting may not be overwritten. (ATTR-12)
+Information: The design specific attribute override for layer 'MRDL' is set in the current block 'cpu8080', because the actual library setting may not be overwritten. (ATTR-12)
+{M2 M4 M6 M8 MRDL}
+#reading TLU+ file ---max file
+read_parasitic_tech -tlup $TLUPLUS_MAX_FILE -layermap $MAP_FILE -name worst_para
+Information: The command 'read_parasitic_tech' cleared the undo history. (UNDO-016)
+WARNING: Layer mapping file warning. Tech layer 'M1_3' mapped in layer mapping file cannot be found in technology section.
+WARNING: Layer mapping file warning. Tech layer 'M2_3' mapped in layer mapping file cannot be found in technology section.
+WARNING: Layer mapping file warning. Tech layer 'M3_3' mapped in layer mapping file cannot be found in technology section.
+1
+#min file
+read_parasitic_tech -tlup $TLUPLUS_MIN_FILE -layermap $MAP_FILE -name best_para
+WARNING: Layer mapping file warning. Tech layer 'M1_3' mapped in layer mapping file cannot be found in technology section.
+WARNING: Layer mapping file warning. Tech layer 'M2_3' mapped in layer mapping file cannot be found in technology section.
+WARNING: Layer mapping file warning. Tech layer 'M3_3' mapped in layer mapping file cannot be found in technology section.
+1
+#reading the .sdc file 
+source -e -v ./mcmm.tcl
+set Constraints_file "./alu_lp.sdc"
+./alu_lp.sdc
+remove_corners -all
+1
+remove_modes -all
+1
+remove_scenarios -all
+1
+#remove_propagated_clocks [all_clocks]
+#remove_propagated_clocks [get_ports]
+#remove_propagated_clocks [get_pins -hierarchical]
+create_corner slow
+1
+create_corner fast
+1
+read_parasitic_tech \
+	-tlup $TLUPLUS_MIN_FILE \
+	-layermap $MAP_FILE \
+	-name tlup_min
+WARNING: Layer mapping file warning. Tech layer 'M1_3' mapped in layer mapping file cannot be found in technology section.
+WARNING: Layer mapping file warning. Tech layer 'M2_3' mapped in layer mapping file cannot be found in technology section.
+WARNING: Layer mapping file warning. Tech layer 'M3_3' mapped in layer mapping file cannot be found in technology section.
+NEX(WARNING): parasitic_tech file: /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_TECH_DATA/tlup/saed14nm_1p9m_Cmin.tlup already read in, mandatory 1-to-1 map between tluplus file and paraTech
+1
+read_parasitic_tech \
+	-tlup $TLUPLUS_MAX_FILE \
+	-layermap $MAP_FILE \
+	-name tlup_max
+WARNING: Layer mapping file warning. Tech layer 'M1_3' mapped in layer mapping file cannot be found in technology section.
+WARNING: Layer mapping file warning. Tech layer 'M2_3' mapped in layer mapping file cannot be found in technology section.
+WARNING: Layer mapping file warning. Tech layer 'M3_3' mapped in layer mapping file cannot be found in technology section.
+NEX(WARNING): parasitic_tech file: /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_TECH_DATA/tlup/saed14nm_1p9m_Cmax.tlup already read in, mandatory 1-to-1 map between tluplus file and paraTech
+1
+set_parasitics_parameters \
+	-early_spec tlup_max \
+	-late_spec tlup_max \
+	-early_temperature 125 \
+	-late_temperature 125 \
+	-corners {slow}
+1
+set_parasitics_parameters \
+	-early_spec tlup_min \
+	-late_spec tlup_min \
+	-early_temperature -40 \
+	-late_temperature -40 \
+	-corners {fast}
+1
+create_mode func
+1
+current_mode func
+{func}
+create_scenario -mode func -corner fast -name func_fast
+Created scenario func_fast for mode func and corner fast
+All analysis types are activated.
+{func_fast}
+create_scenario -mode func -corner slow -name func_slow
+Created scenario func_slow for mode func and corner slow
+All analysis types are activated.
+{func_slow}
+current_scenario func_slow
+{func_slow}
+read_sdc $Constraints_file
+Information: Loading SDC version 2.1 file '/home/userdata/25mvd0161/icc_task/pd_students/alu_lp.sdc' (FILE-007)
+Warning: Constraint 'set_wire_load_mode' is not supported by icc2. (SDC-3)
+Warning: Constraint 'set_wire_load_model' is not supported by icc2. (SDC-3)
+Warning: The 'set_max_fanout' command is not supported in this program.  The command will be ignored. (CSTR-011)
+Warning: The -library option of set_driving_cell is not supported. (CSTR-022)
+Warning: The -library option of set_driving_cell is not supported. (CSTR-022)
+Warning: The -library option of set_driving_cell is not supported. (CSTR-022)
+Warning: The -library option of set_driving_cell is not supported. (CSTR-022)
+Warning: The -library option of set_driving_cell is not supported. (CSTR-022)
+Warning: The -library option of set_driving_cell is not supported. (CSTR-022)
+Warning: The -library option of set_driving_cell is not supported. (CSTR-022)
+Warning: The -library option of set_driving_cell is not supported. (CSTR-022)
+Warning: The -library option of set_driving_cell is not supported. (CSTR-022)
+Warning: The -library option of set_driving_cell is not supported. (CSTR-022)
+Warning: The -library option of set_driving_cell is not supported. (CSTR-022)
+Information: Timer using 4 threads
+
+
+Summary of unsupported constraints:
+Information: Ignored 1 unsupported 'set_wire_load_mode' constraint. (SDC-4)
+Information: Ignored 1 unsupported 'set_wire_load_model' constraint. (SDC-4)
+1
+current_scenario func_fast
+{func_fast}
+read_sdc $Constraints_file
+Information: Loading SDC version 2.1 file '/home/userdata/25mvd0161/icc_task/pd_students/alu_lp.sdc' (FILE-007)
+Warning: Constraint 'set_wire_load_mode' is not supported by icc2. (SDC-3)
+Warning: Constraint 'set_wire_load_model' is not supported by icc2. (SDC-3)
+Warning: The -library option of set_driving_cell is not supported. (CSTR-022)
+Warning: The -library option of set_driving_cell is not supported. (CSTR-022)
+Warning: The -library option of set_driving_cell is not supported. (CSTR-022)
+Warning: The -library option of set_driving_cell is not supported. (CSTR-022)
+Warning: The -library option of set_driving_cell is not supported. (CSTR-022)
+Warning: The -library option of set_driving_cell is not supported. (CSTR-022)
+Warning: The -library option of set_driving_cell is not supported. (CSTR-022)
+Warning: The -library option of set_driving_cell is not supported. (CSTR-022)
+Warning: The -library option of set_driving_cell is not supported. (CSTR-022)
+Warning: The -library option of set_driving_cell is not supported. (CSTR-022)
+Warning: The -library option of set_driving_cell is not supported. (CSTR-022)
+Warning: Redefining clock 'clock'.  
+        Previously defined at: /home/userdata/25mvd0161/icc_task/pd_students/alu_lp.sdc, line 69; /home/userdata/25mvd0161/icc_task/pd_students/alu_lp.sdc, line 70; /home/userdata/25mvd0161/icc_task/pd_students/alu_lp.sdc, line 71 (UIC-034)
+
+
+Summary of unsupported constraints:
+Information: Ignored 1 unsupported 'set_wire_load_mode' constraint. (SDC-4)
+Information: Ignored 1 unsupported 'set_wire_load_model' constraint. (SDC-4)
+1
+set_scenario_status func_slow -none -setup true -hold false -leakage_power true -dynamic_power true -max_transition true -max_capacitance true -min_capacitance false -active true
+Scenario func_slow (mode func corner slow) is active for setup/leakage_power/dynamic_power/max_transition/max_capacitance analysis.
+1
+set_scenario_status func_fast -none -setup false -hold true -leakage_power true -dynamic_power false -max_transition true -max_capacitance false -min_capacitance true -active true
+Scenario func_fast (mode func corner fast) is active for hold/leakage_power/max_transition/min_capacitance analysis.
+1
+## To remove duplicate modes, corners, scenarios, and to improve runtime and capacity without loss of constraints :
+remove_duplicate_timing_contexts
+Information: No Scenario reduction opportunities were found
+Information: No Mode reduction opportunities were found
+Information: No Corner reduction opportunities were found
+Information: No Mode, Corner or Scenario reduction was possible
+1
+# Grouping paths ---
+group_path -name MACRO2REG -from [get_cells -physical_context -filter design_type==macro] -to [all_registers ]
+0
+group_path -name REG2MACRO -from [all_registers ] -to [get_cells -physical_context -filter design_type==macro]
+0
+group_path -name INPUTS -from [all_inputs ]
+1
+group_path -name OUTPUTS -to [all_outputs ]
+1
+group_path -name REG2REG -from [all_registers ] -to [all_registers ]
+1
+1
+#icc2
+#save_block -as minsoc_data1
+save_block -as import_done
+Information: Saving 'lib:cpu8080.design' to 'lib:import_done.design'. (DES-028)
+1
+save_lib
+Saving library 'lib'
+1
+#close_blocks -force
+#close_lib
+icc2_shell> ###############################################################################
+icc2_shell> # SANITY CHECKS [22G[1@ C[1@eC[1@nC[1@sC[1@uC[1@rC[1@eC[1@ C[1@DCC[1@CH[1@ C[1@ D[1@ID[1@CD[1@CD[1@2D[1@ D[1@cD[1@oD[1@nD[1@sD[1@iD[1@sD[1@tD[1@eD[1@nD[1@cD[1@yD[1@ D[1@bD[1@eD[1@fD[1@oD[1@rD[1@eD[1@ D[1@pD[1@hD[1@yD[1@sD[1@iD[1@cD[1@aD[1@lD[1@ D[1@sD[1@tD[1@eD[1@pD[1@sD
+icc2_shell> ###############################################################################
+icc2_shell> check_netlist
+****************************************
+Report : check_netlist
+        -cells
+        -nets
+        -ports
+Design : cpu8080
+Version: V-2023.12-SP4
+Date   : Mon Feb  9 21:10:08 2026
+****************************************
+Warning: In design 'cpu8080', the output pin 'add_0_root_add_522_2/CO' of hierarchical cell 'add_0_root_add_522_2' has internal drivers, but has no loads. (DCHK-045)
+Warning: In design 'cpu8080', the output pin 'add_0_root_add_500_3/CO' of hierarchical cell 'add_0_root_add_500_3' has internal drivers, but has no loads. (DCHK-045)
+Warning: In design 'cpu8080', the output pin 'add_0_root_add_489_3/CO' of hierarchical cell 'add_0_root_add_489_3' has internal drivers, but has no loads. (DCHK-045)
+Warning: In design 'alu', the output pin 'alu/sub_1_root_sub_1649_2/CO' of hierarchical cell 'alu/sub_1_root_sub_1649_2' has internal drivers, but has no loads. (DCHK-045)
+Warning: In design 'alu', the output pin 'alu/sub_1642/CO' of hierarchical cell 'alu/sub_1642' has internal drivers, but has no loads. (DCHK-045)
+Warning: In design 'alu', the output pin 'alu/add_1_root_add_1637_2/CO' of hierarchical cell 'alu/add_1_root_add_1637_2' has internal drivers, but has no loads. (DCHK-045)
+Warning: In design 'alu', the output pin 'alu/add_1_root_add_1635_2/CO' of hierarchical cell 'alu/add_1_root_add_1635_2' has internal drivers, but has no loads. (DCHK-045)
+Warning: In design 'alu', the output pin 'alu/add_1628/CO' of hierarchical cell 'alu/add_1628' has internal drivers, but has no loads. (DCHK-045)
+Warning: In design 'alu/sub_1_root_sub_1649_2', input port 'alu/sub_1_root_sub_1649_2/A[8]' is unloaded. (DCHK-017)
+Warning: In design 'alu/sub_1_root_sub_1649_2', input port 'alu/sub_1_root_sub_1649_2/B[8]' is unloaded. (DCHK-017)
+Warning: In design 'alu/sub_1_root_sub_1649_2', net connected to output port 'alu/sub_1_root_sub_1649_2/CO' is not driven. (DCHK-021)
+Warning: In design 'alu/sub_1642', input port 'alu/sub_1642/A[8]' is unloaded. (DCHK-017)
+Warning: In design 'alu/sub_1642', input port 'alu/sub_1642/B[8]' is unloaded. (DCHK-017)
+Warning: In design 'alu/sub_1642', input port 'alu/sub_1642/CI' is unloaded. (DCHK-017)
+Warning: In design 'alu/sub_1642', net connected to output port 'alu/sub_1642/CO' is not driven. (DCHK-021)
+Warning: In design 'alu/add_1_root_add_1637_2', input port 'alu/add_1_root_add_1637_2/A[4]' is unloaded. (DCHK-017)
+Warning: In design 'alu/add_1_root_add_1637_2', input port 'alu/add_1_root_add_1637_2/B[4]' is unloaded. (DCHK-017)
+Warning: In design 'alu/add_1_root_add_1637_2', net connected to output port 'alu/add_1_root_add_1637_2/SUM[3]' is not driven. (DCHK-021)
+Warning: In design 'alu/add_1_root_add_1637_2', net connected to output port 'alu/add_1_root_add_1637_2/SUM[2]' is not driven. (DCHK-021)
+Warning: In design 'alu/add_1_root_add_1637_2', net connected to output port 'alu/add_1_root_add_1637_2/SUM[1]' is not driven. (DCHK-021)
+Warning: In design 'alu/add_1_root_add_1637_2', net connected to output port 'alu/add_1_root_add_1637_2/SUM[0]' is not driven. (DCHK-021)
+Warning: In design 'alu/add_1_root_add_1637_2', net connected to output port 'alu/add_1_root_add_1637_2/CO' is not driven. (DCHK-021)
+Warning: In design 'alu/add_1_root_add_1635_2', input port 'alu/add_1_root_add_1635_2/A[8]' is unloaded. (DCHK-017)
+Warning: In design 'alu/add_1_root_add_1635_2', input port 'alu/add_1_root_add_1635_2/B[8]' is unloaded. (DCHK-017)
+Warning: In design 'alu/add_1_root_add_1635_2', net connected to output port 'alu/add_1_root_add_1635_2/CO' is not driven. (DCHK-021)
+Warning: In design 'alu/add_1628', input port 'alu/add_1628/A[8]' is unloaded. (DCHK-017)
+Warning: In design 'alu/add_1628', input port 'alu/add_1628/B[8]' is unloaded. (DCHK-017)
+Warning: In design 'alu/add_1628', input port 'alu/add_1628/CI' is unloaded. (DCHK-017)
+Warning: In design 'alu/add_1628', net connected to output port 'alu/add_1628/CO' is not driven. (DCHK-021)
+Warning: In design 'add_558_2', net connected to output port 'add_558_2/SUM[0]' is not driven. (DCHK-021)
+Warning: In design 'add_556_2', net connected to output port 'add_556_2/SUM[7]' is not driven. (DCHK-021)
+Warning: In design 'add_556_2', net connected to output port 'add_556_2/SUM[6]' is not driven. (DCHK-021)
+Warning: In design 'add_556_2', net connected to output port 'add_556_2/SUM[5]' is not driven. (DCHK-021)
+Warning: In design 'add_556_2', net connected to output port 'add_556_2/SUM[4]' is not driven. (DCHK-021)
+Warning: In design 'add_556_2', net connected to output port 'add_556_2/SUM[3]' is not driven. (DCHK-021)
+Warning: In design 'add_556_2', net connected to output port 'add_556_2/SUM[2]' is not driven. (DCHK-021)
+Warning: In design 'add_556_2', net connected to output port 'add_556_2/SUM[1]' is not driven. (DCHK-021)
+Warning: In design 'add_556_2', net connected to output port 'add_556_2/SUM[0]' is not driven. (DCHK-021)
+Warning: In design 'add_544_2', net connected to output port 'add_544_2/SUM[7]' is not driven. (DCHK-021)
+Warning: In design 'add_544_2', net connected to output port 'add_544_2/SUM[6]' is not driven. (DCHK-021)
+Warning: In design 'add_544_2', net connected to output port 'add_544_2/SUM[5]' is not driven. (DCHK-021)
+Warning: In design 'add_544_2', net connected to output port 'add_544_2/SUM[4]' is not driven. (DCHK-021)
+Warning: In design 'add_544_2', net connected to output port 'add_544_2/SUM[3]' is not driven. (DCHK-021)
+Warning: In design 'add_544_2', net connected to output port 'add_544_2/SUM[2]' is not driven. (DCHK-021)
+Warning: In design 'add_544_2', net connected to output port 'add_544_2/SUM[1]' is not driven. (DCHK-021)
+Warning: In design 'add_544_2', net connected to output port 'add_544_2/SUM[0]' is not driven. (DCHK-021)
+Warning: In design 'add_532_2', net connected to output port 'add_532_2/SUM[7]' is not driven. (DCHK-021)
+Warning: In design 'add_532_2', net connected to output port 'add_532_2/SUM[6]' is not driven. (DCHK-021)
+Warning: In design 'add_532_2', net connected to output port 'add_532_2/SUM[5]' is not driven. (DCHK-021)
+Warning: In design 'add_532_2', net connected to output port 'add_532_2/SUM[4]' is not driven. (DCHK-021)
+Warning: In design 'add_532_2', net connected to output port 'add_532_2/SUM[3]' is not driven. (DCHK-021)
+Warning: In design 'add_532_2', net connected to output port 'add_532_2/SUM[2]' is not driven. (DCHK-021)
+Warning: In design 'add_532_2', net connected to output port 'add_532_2/SUM[1]' is not driven. (DCHK-021)
+Warning: In design 'add_532_2', net connected to output port 'add_532_2/SUM[0]' is not driven. (DCHK-021)
+Warning: In design 'add_0_root_add_522_2', input port 'add_0_root_add_522_2/A[16]' is unloaded. (DCHK-017)
+Warning: In design 'add_0_root_add_522_2', input port 'add_0_root_add_522_2/B[16]' is unloaded. (DCHK-017)
+Warning: In design 'add_0_root_add_522_2', input port 'add_0_root_add_522_2/CI' is unloaded. (DCHK-017)
+Warning: In design 'add_0_root_add_522_2', net connected to output port 'add_0_root_add_522_2/CO' is not driven. (DCHK-021)
+Warning: In design 'add_0_root_add_500_3', input port 'add_0_root_add_500_3/A[16]' is unloaded. (DCHK-017)
+Warning: In design 'add_0_root_add_500_3', input port 'add_0_root_add_500_3/B[16]' is unloaded. (DCHK-017)
+Warning: In design 'add_0_root_add_500_3', input port 'add_0_root_add_500_3/CI' is unloaded. (DCHK-017)
+Warning: In design 'add_0_root_add_500_3', net connected to output port 'add_0_root_add_500_3/CO' is not driven. (DCHK-021)
+Warning: In design 'add_0_root_add_489_3', input port 'add_0_root_add_489_3/A[16]' is unloaded. (DCHK-017)
+Warning: In design 'add_0_root_add_489_3', input port 'add_0_root_add_489_3/B[16]' is unloaded. (DCHK-017)
+Warning: In design 'add_0_root_add_489_3', input port 'add_0_root_add_489_3/CI' is unloaded. (DCHK-017)
+Warning: In design 'add_0_root_add_489_3', net connected to output port 'add_0_root_add_489_3/CO' is not driven. (DCHK-021)
+Warning: In design 'cpu8080', 'flat' net 'data[7]' has a single tri-state driver 'data[7]'. (DCHK-014)
+Warning: In design 'cpu8080', three-state 'flat' net 'data[7]' has non three-state driver 'U1384/X'. (DCHK-015)
+Warning: In design 'cpu8080', 'flat' net 'data[6]' has a single tri-state driver 'data[6]'. (DCHK-014)
+Warning: In design 'cpu8080', three-state 'flat' net 'data[6]' has non three-state driver 'U1385/X'. (DCHK-015)
+Warning: In design 'cpu8080', 'flat' net 'data[5]' has a single tri-state driver 'data[5]'. (DCHK-014)
+Warning: In design 'cpu8080', three-state 'flat' net 'data[5]' has non three-state driver 'U1386/X'. (DCHK-015)
+Warning: In design 'cpu8080', 'flat' net 'data[4]' has a single tri-state driver 'data[4]'. (DCHK-014)
+Warning: In design 'cpu8080', three-state 'flat' net 'data[4]' has non three-state driver 'U1387/X'. (DCHK-015)
+Warning: In design 'cpu8080', 'flat' net 'data[3]' has a single tri-state driver 'data[3]'. (DCHK-014)
+Warning: In design 'cpu8080', three-state 'flat' net 'data[3]' has non three-state driver 'U1388/X'. (DCHK-015)
+Warning: In design 'cpu8080', 'flat' net 'data[2]' has a single tri-state driver 'data[2]'. (DCHK-014)
+Warning: In design 'cpu8080', three-state 'flat' net 'data[2]' has non three-state driver 'U1389/X'. (DCHK-015)
+Warning: In design 'cpu8080', 'flat' net 'data[1]' has a single tri-state driver 'data[1]'. (DCHK-014)
+Warning: In design 'cpu8080', three-state 'flat' net 'data[1]' has non three-state driver 'U1390/X'. (DCHK-015)
+Warning: In design 'cpu8080', 'flat' net 'data[0]' has a single tri-state driver 'data[0]'. (DCHK-014)
+Warning: In design 'cpu8080', three-state 'flat' net 'data[0]' has non three-state driver 'U1391/X'. (DCHK-015)
+Warning: In design 'add_0_root_add_489_3', 'hierarchical' net 'add_0_root_add_489_3/CI' driven by inside hier pin 'add_0_root_add_489_3/CI' has no loads. (DCHK-009)
+Warning: In design 'add_0_root_add_489_3', 'hierarchical' net 'add_0_root_add_489_3/B[16]' driven by inside hier pin 'add_0_root_add_489_3/B[16]' has no loads. (DCHK-009)
+Warning: In design 'add_0_root_add_489_3', 'hierarchical' net 'add_0_root_add_489_3/A[16]' driven by inside hier pin 'add_0_root_add_489_3/A[16]' has no loads. (DCHK-009)
+Warning: In design 'add_0_root_add_500_3', 'hierarchical' net 'add_0_root_add_500_3/CI' driven by inside hier pin 'add_0_root_add_500_3/CI' has no loads. (DCHK-009)
+Warning: In design 'add_0_root_add_500_3', 'hierarchical' net 'add_0_root_add_500_3/B[16]' driven by inside hier pin 'add_0_root_add_500_3/B[16]' has no loads. (DCHK-009)
+Warning: In design 'add_0_root_add_500_3', 'hierarchical' net 'add_0_root_add_500_3/A[16]' driven by inside hier pin 'add_0_root_add_500_3/A[16]' has no loads. (DCHK-009)
+Warning: In design 'add_0_root_add_522_2', 'hierarchical' net 'add_0_root_add_522_2/CI' driven by inside hier pin 'add_0_root_add_522_2/CI' has no loads. (DCHK-009)
+Warning: In design 'add_0_root_add_522_2', 'hierarchical' net 'add_0_root_add_522_2/B[16]' driven by inside hier pin 'add_0_root_add_522_2/B[16]' has no loads. (DCHK-009)
+Warning: In design 'add_0_root_add_522_2', 'hierarchical' net 'add_0_root_add_522_2/A[16]' driven by inside hier pin 'add_0_root_add_522_2/A[16]' has no loads. (DCHK-009)
+Warning: In design 'cpu8080', 'hierarchical' net 'SYNOPSYS_UNCONNECTED_1' driven by outside hier pin 'add_558_2/SUM[0]' has no loads. (DCHK-009)
+Warning: In design 'add_558_2', 'hierarchical' net 'add_558_2/SUM[0]' has no drivers. (DCHK-010)
+Warning: In design 'cpu8080', 'hierarchical' net 'SYNOPSYS_UNCONNECTED_2' driven by outside hier pin 'add_556_2/SUM[7]' has no loads. (DCHK-009)
+Warning: In design 'add_556_2', 'hierarchical' net 'add_556_2/SUM[7]' has no drivers. (DCHK-010)
+Warning: In design 'cpu8080', 'hierarchical' net 'SYNOPSYS_UNCONNECTED_3' driven by outside hier pin 'add_556_2/SUM[6]' has no loads. (DCHK-009)
+Warning: In design 'add_556_2', 'hierarchical' net 'add_556_2/SUM[6]' has no drivers. (DCHK-010)
+Warning: In design 'cpu8080', 'hierarchical' net 'SYNOPSYS_UNCONNECTED_4' driven by outside hier pin 'add_556_2/SUM[5]' has no loads. (DCHK-009)
+Warning: In design 'add_556_2', 'hierarchical' net 'add_556_2/SUM[5]' has no drivers. (DCHK-010)
+Warning: In design 'cpu8080', 'hierarchical' net 'SYNOPSYS_UNCONNECTED_5' driven by outside hier pin 'add_556_2/SUM[4]' has no loads. (DCHK-009)
+Warning: In design 'add_556_2', 'hierarchical' net 'add_556_2/SUM[4]' has no drivers. (DCHK-010)
+Warning: In design 'cpu8080', 'hierarchical' net 'SYNOPSYS_UNCONNECTED_6' driven by outside hier pin 'add_556_2/SUM[3]' has no loads. (DCHK-009)
+Warning: In design 'add_556_2', 'hierarchical' net 'add_556_2/SUM[3]' has no drivers. (DCHK-010)
+Warning: In design 'cpu8080', 'hierarchical' net 'SYNOPSYS_UNCONNECTED_7' driven by outside hier pin 'add_556_2/SUM[2]' has no loads. (DCHK-009)
+Warning: In design 'add_556_2', 'hierarchical' net 'add_556_2/SUM[2]' has no drivers. (DCHK-010)
+Warning: In design 'cpu8080', 'hierarchical' net 'SYNOPSYS_UNCONNECTED_8' driven by outside hier pin 'add_556_2/SUM[1]' has no loads. (DCHK-009)
+Warning: In design 'add_556_2', 'hierarchical' net 'add_556_2/SUM[1]' has no drivers. (DCHK-010)
+Warning: In design 'cpu8080', 'hierarchical' net 'SYNOPSYS_UNCONNECTED_9' driven by outside hier pin 'add_556_2/SUM[0]' has no loads. (DCHK-009)
+Warning: In design 'add_556_2', 'hierarchical' net 'add_556_2/SUM[0]' has no drivers. (DCHK-010)
+Warning: In design 'cpu8080', 'hierarchical' net 'SYNOPSYS_UNCONNECTED_10' driven by outside hier pin 'add_544_2/SUM[7]' has no loads. (DCHK-009)
+Warning: In design 'add_544_2', 'hierarchical' net 'add_544_2/SUM[7]' has no drivers. (DCHK-010)
+Warning: In design 'cpu8080', 'hierarchical' net 'SYNOPSYS_UNCONNECTED_11' driven by outside hier pin 'add_544_2/SUM[6]' has no loads. (DCHK-009)
+Warning: In design 'add_544_2', 'hierarchical' net 'add_544_2/SUM[6]' has no drivers. (DCHK-010)
+Warning: In design 'cpu8080', 'hierarchical' net 'SYNOPSYS_UNCONNECTED_12' driven by outside hier pin 'add_544_2/SUM[5]' has no loads. (DCHK-009)
+Warning: In design 'add_544_2', 'hierarchical' net 'add_544_2/SUM[5]' has no drivers. (DCHK-010)
+Warning: In design 'cpu8080', 'hierarchical' net 'SYNOPSYS_UNCONNECTED_13' driven by outside hier pin 'add_544_2/SUM[4]' has no loads. (DCHK-009)
+Warning: In design 'add_544_2', 'hierarchical' net 'add_544_2/SUM[4]' has no drivers. (DCHK-010)
+Warning: In design 'cpu8080', 'hierarchical' net 'SYNOPSYS_UNCONNECTED_14' driven by outside hier pin 'add_544_2/SUM[3]' has no loads. (DCHK-009)
+Warning: In design 'add_544_2', 'hierarchical' net 'add_544_2/SUM[3]' has no drivers. (DCHK-010)
+Warning: In design 'cpu8080', 'hierarchical' net 'SYNOPSYS_UNCONNECTED_15' driven by outside hier pin 'add_544_2/SUM[2]' has no loads. (DCHK-009)
+Warning: In design 'add_544_2', 'hierarchical' net 'add_544_2/SUM[2]' has no drivers. (DCHK-010)
+Warning: In design 'cpu8080', 'hierarchical' net 'SYNOPSYS_UNCONNECTED_16' driven by outside hier pin 'add_544_2/SUM[1]' has no loads. (DCHK-009)
+Warning: In design 'add_544_2', 'hierarchical' net 'add_544_2/SUM[1]' has no drivers. (DCHK-010)
+Warning: In design 'cpu8080', 'hierarchical' net 'SYNOPSYS_UNCONNECTED_17' driven by outside hier pin 'add_544_2/SUM[0]' has no loads. (DCHK-009)
+Warning: In design 'add_544_2', 'hierarchical' net 'add_544_2/SUM[0]' has no drivers. (DCHK-010)
+Warning: In design 'cpu8080', 'hierarchical' net 'SYNOPSYS_UNCONNECTED_18' driven by outside hier pin 'add_532_2/SUM[7]' has no loads. (DCHK-009)
+Warning: In design 'add_532_2', 'hierarchical' net 'add_532_2/SUM[7]' has no drivers. (DCHK-010)
+Warning: In design 'cpu8080', 'hierarchical' net 'SYNOPSYS_UNCONNECTED_19' driven by outside hier pin 'add_532_2/SUM[6]' has no loads. (DCHK-009)
+Warning: In design 'add_532_2', 'hierarchical' net 'add_532_2/SUM[6]' has no drivers. (DCHK-010)
+Warning: In design 'cpu8080', 'hierarchical' net 'SYNOPSYS_UNCONNECTED_20' driven by outside hier pin 'add_532_2/SUM[5]' has no loads. (DCHK-009)
+Warning: In design 'add_532_2', 'hierarchical' net 'add_532_2/SUM[5]' has no drivers. (DCHK-010)
+Warning: In design 'cpu8080', 'hierarchical' net 'SYNOPSYS_UNCONNECTED_21' driven by outside hier pin 'add_532_2/SUM[4]' has no loads. (DCHK-009)
+Warning: In design 'add_532_2', 'hierarchical' net 'add_532_2/SUM[4]' has no drivers. (DCHK-010)
+Warning: In design 'cpu8080', 'hierarchical' net 'SYNOPSYS_UNCONNECTED_22' driven by outside hier pin 'add_532_2/SUM[3]' has no loads. (DCHK-009)
+Warning: In design 'add_532_2', 'hierarchical' net 'add_532_2/SUM[3]' has no drivers. (DCHK-010)
+Warning: In design 'cpu8080', 'hierarchical' net 'SYNOPSYS_UNCONNECTED_23' driven by outside hier pin 'add_532_2/SUM[2]' has no loads. (DCHK-009)
+Warning: In design 'add_532_2', 'hierarchical' net 'add_532_2/SUM[2]' has no drivers. (DCHK-010)
+Warning: In design 'cpu8080', 'hierarchical' net 'SYNOPSYS_UNCONNECTED_24' driven by outside hier pin 'add_532_2/SUM[1]' has no loads. (DCHK-009)
+Warning: In design 'add_532_2', 'hierarchical' net 'add_532_2/SUM[1]' has no drivers. (DCHK-010)
+Warning: In design 'cpu8080', 'hierarchical' net 'SYNOPSYS_UNCONNECTED_25' driven by outside hier pin 'add_532_2/SUM[0]' has no loads. (DCHK-009)
+Warning: In design 'add_532_2', 'hierarchical' net 'add_532_2/SUM[0]' has no drivers. (DCHK-010)
+Warning: In design 'cpu8080', 'hierarchical' net 'statesel[4]' has no drivers. (DCHK-010)
+Warning: In design 'alu/add_1628', 'hierarchical' net 'alu/add_1628/CI' driven by inside hier pin 'alu/add_1628/CI' has no loads. (DCHK-009)
+Warning: In design 'alu/add_1628', 'hierarchical' net 'alu/add_1628/B[8]' driven by inside hier pin 'alu/add_1628/B[8]' has no loads. (DCHK-009)
+Warning: In design 'alu/add_1628', 'hierarchical' net 'alu/add_1628/A[8]' driven by inside hier pin 'alu/add_1628/A[8]' has no loads. (DCHK-009)
+Warning: In design 'alu/add_1_root_add_1635_2', 'hierarchical' net 'alu/add_1_root_add_1635_2/B[8]' driven by inside hier pin 'alu/add_1_root_add_1635_2/B[8]' has no loads. (DCHK-009)
+Warning: In design 'alu/add_1_root_add_1635_2', 'hierarchical' net 'alu/add_1_root_add_1635_2/A[8]' driven by inside hier pin 'alu/add_1_root_add_1635_2/A[8]' has no loads. (DCHK-009)
+Warning: In design 'alu/add_1_root_add_1637_2', 'hierarchical' net 'alu/add_1_root_add_1637_2/B[4]' driven by inside hier pin 'alu/add_1_root_add_1637_2/B[4]' has no loads. (DCHK-009)
+Warning: In design 'alu/add_1_root_add_1637_2', 'hierarchical' net 'alu/add_1_root_add_1637_2/A[4]' driven by inside hier pin 'alu/add_1_root_add_1637_2/A[4]' has no loads. (DCHK-009)
+Warning: In design 'alu/sub_1642', 'hierarchical' net 'alu/sub_1642/CI' driven by inside hier pin 'alu/sub_1642/CI' has no loads. (DCHK-009)
+Warning: In design 'alu/sub_1642', 'hierarchical' net 'alu/sub_1642/B[8]' driven by inside hier pin 'alu/sub_1642/B[8]' has no loads. (DCHK-009)
+Warning: In design 'alu/sub_1642', 'hierarchical' net 'alu/sub_1642/A[8]' driven by inside hier pin 'alu/sub_1642/A[8]' has no loads. (DCHK-009)
+Warning: In design 'alu/sub_1_root_sub_1649_2', 'hierarchical' net 'alu/sub_1_root_sub_1649_2/B[8]' driven by inside hier pin 'alu/sub_1_root_sub_1649_2/B[8]' has no loads. (DCHK-009)
+Warning: In design 'alu/sub_1_root_sub_1649_2', 'hierarchical' net 'alu/sub_1_root_sub_1649_2/A[8]' driven by inside hier pin 'alu/sub_1_root_sub_1649_2/A[8]' has no loads. (DCHK-009)
+Warning: In design 'alu', 'hierarchical' net 'alu/SYNOPSYS_UNCONNECTED_1' driven by outside hier pin 'alu/add_1_root_add_1637_2/SUM[3]' has no loads. (DCHK-009)
+Warning: In design 'alu/add_1_root_add_1637_2', 'hierarchical' net 'alu/add_1_root_add_1637_2/SUM[3]' has no drivers. (DCHK-010)
+Warning: In design 'alu', 'hierarchical' net 'alu/SYNOPSYS_UNCONNECTED_2' driven by outside hier pin 'alu/add_1_root_add_1637_2/SUM[2]' has no loads. (DCHK-009)
+Warning: In design 'alu/add_1_root_add_1637_2', 'hierarchical' net 'alu/add_1_root_add_1637_2/SUM[2]' has no drivers. (DCHK-010)
+Warning: In design 'alu', 'hierarchical' net 'alu/SYNOPSYS_UNCONNECTED_3' driven by outside hier pin 'alu/add_1_root_add_1637_2/SUM[1]' has no loads. (DCHK-009)
+Warning: In design 'alu/add_1_root_add_1637_2', 'hierarchical' net 'alu/add_1_root_add_1637_2/SUM[1]' has no drivers. (DCHK-010)
+Warning: In design 'alu', 'hierarchical' net 'alu/SYNOPSYS_UNCONNECTED_4' driven by outside hier pin 'alu/add_1_root_add_1637_2/SUM[0]' has no loads. (DCHK-009)
+Warning: In design 'alu/add_1_root_add_1637_2', 'hierarchical' net 'alu/add_1_root_add_1637_2/SUM[0]' has no drivers. (DCHK-010)
+Warning: In design 'alu/sub_1_root_sub_1649_2', 'hierarchical' net 'alu/sub_1_root_sub_1649_2/CO' has no drivers. (DCHK-010)
+Warning: In design 'alu/sub_1642', 'hierarchical' net 'alu/sub_1642/CO' has no drivers. (DCHK-010)
+Warning: In design 'alu/add_1_root_add_1637_2', 'hierarchical' net 'alu/add_1_root_add_1637_2/CO' has no drivers. (DCHK-010)
+Warning: In design 'alu/add_1_root_add_1635_2', 'hierarchical' net 'alu/add_1_root_add_1635_2/CO' has no drivers. (DCHK-010)
+Warning: In design 'alu/add_1628', 'hierarchical' net 'alu/add_1628/CO' has no drivers. (DCHK-010)
+Warning: In design 'add_0_root_add_522_2', 'hierarchical' net 'add_0_root_add_522_2/CO' has no drivers. (DCHK-010)
+Warning: In design 'add_0_root_add_500_3', 'hierarchical' net 'add_0_root_add_500_3/CO' has no drivers. (DCHK-010)
+Warning: In design 'add_0_root_add_489_3', 'hierarchical' net 'add_0_root_add_489_3/CO' has no drivers. (DCHK-010)
+1
+icc2_shell> check_timing
+  ----------------------------------------------------------------------------------------------------
+  Rule         Type   Count      Message
+  ----------------------------------------------------------------------------------------------------
+  TCK-001      Warn   38         The reported endpoint '%endpoint' is unconstrained. Reason: '%re...
+  ----------------------------------------------------------------------------------------------------
+Total messages: 38, Errors: 0, Warnings: 38, Info: 0, SevereError: 0, Fatal: 0
+
+
+Messages
+--------
+Warning: The reported endpoint 'clk_gate_parity_reg/latch/SE' is unconstrained. Reason: 'case constant'. Mode:'func'. (TCK-001)
+Warning: The reported endpoint 'clk_gate_regfil_reg_0_/latch/SE' is unconstrained. Reason: 'case constant'. Mode:'func'. (TCK-001)
+Warning: The reported endpoint 'clk_gate_regfil_reg_1_/latch/SE' is unconstrained. Reason: 'case constant'. Mode:'func'. (TCK-001)
+Warning: The reported endpoint 'clk_gate_regfil_reg_2_/latch/SE' is unconstrained. Reason: 'case constant'. Mode:'func'. (TCK-001)
+Warning: The reported endpoint 'clk_gate_regfil_reg_3_/latch/SE' is unconstrained. Reason: 'case constant'. Mode:'func'. (TCK-001)
+Warning: The reported endpoint 'clk_gate_regfil_reg_4_/latch/SE' is unconstrained. Reason: 'case constant'. Mode:'func'. (TCK-001)
+Warning: The reported endpoint 'clk_gate_regfil_reg_5_/latch/SE' is unconstrained. Reason: 'case constant'. Mode:'func'. (TCK-001)
+Warning: The reported endpoint 'clk_gate_regfil_reg_6_/latch/SE' is unconstrained. Reason: 'case constant'. Mode:'func'. (TCK-001)
+Warning: The reported endpoint 'clk_gate_regfil_reg_7_/latch/SE' is unconstrained. Reason: 'case constant'. Mode:'func'. (TCK-001)
+Warning: The reported endpoint 'clk_gate_pc_reg/latch/SE' is unconstrained. Reason: 'case constant'. Mode:'func'. (TCK-001)
+Warning: The reported endpoint 'clk_gate_addr_reg/latch/SE' is unconstrained. Reason: 'case constant'. Mode:'func'. (TCK-001)
+Warning: The reported endpoint 'clk_gate_opcode_reg/latch/SE' is unconstrained. Reason: 'case constant'. Mode:'func'. (TCK-001)
+Warning: The reported endpoint 'clk_gate_state_reg/latch/SE' is unconstrained. Reason: 'case constant'. Mode:'func'. (TCK-001)
+Warning: The reported endpoint 'clk_gate_raddrhold_reg/latch/SE' is unconstrained. Reason: 'case constant'. Mode:'func'. (TCK-001)
+Warning: The reported endpoint 'clk_gate_alusel_reg/latch/SE' is unconstrained. Reason: 'case constant'. Mode:'func'. (TCK-001)
+Warning: The reported endpoint 'clk_gate_datao_reg/latch/SE' is unconstrained. Reason: 'case constant'. Mode:'func'. (TCK-001)
+Warning: The reported endpoint 'clk_gate_rdatahold2_reg/latch/SE' is unconstrained. Reason: 'case constant'. Mode:'func'. (TCK-001)
+Warning: The reported endpoint 'clk_gate_aluoprb_reg/latch/SE' is unconstrained. Reason: 'case constant'. Mode:'func'. (TCK-001)
+Warning: The reported endpoint 'clk_gate_statesel_reg/latch/SE' is unconstrained. Reason: 'case constant'. Mode:'func'. (TCK-001)
+Warning: The reported endpoint 'clk_gate_waddrhold_reg/latch/SE' is unconstrained. Reason: 'case constant'. Mode:'func'. (TCK-001)
+Warning: The reported endpoint 'clk_gate_regd_reg/latch/SE' is unconstrained. Reason: 'case constant'. Mode:'func'. (TCK-001)
+Warning: The reported endpoint 'clk_gate_wdatahold2_reg/latch/SE' is unconstrained. Reason: 'case constant'. Mode:'func'. (TCK-001)
+Warning: The reported endpoint 'clk_gate_wdatahold_reg/latch/SE' is unconstrained. Reason: 'case constant'. Mode:'func'. (TCK-001)
+Warning: The reported endpoint 'clk_gate_aluopra_reg/latch/SE' is unconstrained. Reason: 'case constant'. Mode:'func'. (TCK-001)
+Warning: The reported endpoint 'clk_gate_sp_reg/latch/SE' is unconstrained. Reason: 'case constant'. Mode:'func'. (TCK-001)
+Warning: The reported endpoint 'clk_gate_writeio_reg/latch/SE' is unconstrained. Reason: 'case constant'. Mode:'func'. (TCK-001)
+Warning: The reported endpoint 'clk_gate_ei_reg/latch/SE' is unconstrained. Reason: 'case constant'. Mode:'func'. (TCK-001)
+Warning: The reported endpoint 'clk_gate_dataeno_reg/latch/SE' is unconstrained. Reason: 'case constant'. Mode:'func'. (TCK-001)
+Warning: The reported endpoint 'clk_gate_inta_reg/latch/SE' is unconstrained. Reason: 'case constant'. Mode:'func'. (TCK-001)
+Warning: The reported endpoint 'clk_gate_intcyc_reg/latch/SE' is unconstrained. Reason: 'case constant'. Mode:'func'. (TCK-001)
+Warning: The reported endpoint 'clk_gate_readmem_reg/latch/SE' is unconstrained. Reason: 'case constant'. Mode:'func'. (TCK-001)
+Warning: The reported endpoint 'clk_gate_readio_reg/latch/SE' is unconstrained. Reason: 'case constant'. Mode:'func'. (TCK-001)
+Warning: The reported endpoint 'clk_gate_alucin_reg/latch/SE' is unconstrained. Reason: 'case constant'. Mode:'func'. (TCK-001)
+Warning: The reported endpoint 'clk_gate_popdes_reg/latch/SE' is unconstrained. Reason: 'case constant'. Mode:'func'. (TCK-001)
+Warning: The reported endpoint 'clk_gate_auxcar_reg/latch/SE' is unconstrained. Reason: 'case constant'. Mode:'func'. (TCK-001)
+Warning: The reported endpoint 'clk_gate_carry_reg/latch/SE' is unconstrained. Reason: 'case constant'. Mode:'func'. (TCK-001)
+Warning: The reported endpoint 'clk_gate_eienb_reg/latch/SE' is unconstrained. Reason: 'case constant'. Mode:'func'. (TCK-001)
+Warning: The reported endpoint 'clk_gate_writemem_reg/latch/SE' is unconstrained. Reason: 'case constant'. Mode:'func'. (TCK-001)
+1
+1
+1
+icc2_shell> report_design_mismatch -verbose
+****************************************
+Report : Data Mismatches
+Version: V-2023.12-SP4
+Date   : Mon Feb  9 21:10:09 2026
+****************************************
+No mismatches exist on the design.
+1
+icc2_shell> 
+icc2_shell> 
+icc2_shell> ###############################################################################
+icc2_shell> # FLOORPLAN INITIALIZATION
+icc2_shell> # Conservative utilization for early-stage block-level PD
+icc2_shell> ###############################################################################
+icc2_shell> initialize_floorplan  -core_utilization 0.65   -side_ratio {1 1}  -core_offset {5}
+[icc2-lic Mon Feb  9 21:10:09 2026] Command 'initialize_floorplan' requires licenses
+[icc2-lic Mon Feb  9 21:10:09 2026] Sending authorization request for 'ICCompilerII'
+[SCL] 02/09/2026 21:10:09 PID:597072 Client:synopsys.vit.ac.in Authorization failed ICCompilerII 2023.12
+[icc2-lic Mon Feb  9 21:10:09 2026] Authorization request for 'ICCompilerII' failed (-5)
+[icc2-lic Mon Feb  9 21:10:09 2026] Sending authorization request for 'ICCompilerII-4'
+[SCL] 02/09/2026 21:10:09 PID:597072 Client:synopsys.vit.ac.in Authorization failed ICCompilerII-4 2023.12
+[icc2-lic Mon Feb  9 21:10:09 2026] Authorization request for 'ICCompilerII-4' failed (-5)
+[icc2-lic Mon Feb  9 21:10:09 2026] Sending authorization request for 'ICCompilerII-4-AdvGeo'
+[SCL] 02/09/2026 21:10:09 PID:597072 Client:synopsys.vit.ac.in Authorization failed ICCompilerII-4-AdvGeo 2023.12
+[icc2-lic Mon Feb  9 21:10:09 2026] Authorization request for 'ICCompilerII-4-AdvGeo' failed (-5)
+[icc2-lic Mon Feb  9 21:10:09 2026] Sending authorization request for 'ICCompilerII-AdvGeo'
+[SCL] 02/09/2026 21:10:09 PID:597072 Client:synopsys.vit.ac.in Authorization failed ICCompilerII-AdvGeo 2023.12
+[icc2-lic Mon Feb  9 21:10:09 2026] Authorization request for 'ICCompilerII-AdvGeo' failed (-5)
+[icc2-lic Mon Feb  9 21:10:09 2026] Sending authorization request for 'ICCompilerII-8'
+[SCL] 02/09/2026 21:10:10 PID:597072 Client:synopsys.vit.ac.in Server:27021@14.139.1.126 Authorization succeeded ICCompilerII-8 2023.12
+[icc2-lic Mon Feb  9 21:10:10 2026] Authorization request for 'ICCompilerII-8' succeeded
+[icc2-lic Mon Feb  9 21:10:10 2026] Sending authorization request for 'ICCompilerII-8-AdvGeo'
+[SCL] 02/09/2026 21:10:10 PID:597072 Client:synopsys.vit.ac.in Server:27021@14.139.1.126 Authorization succeeded ICCompilerII-8-AdvGeo 2023.12
+[icc2-lic Mon Feb  9 21:10:10 2026] Authorization request for 'ICCompilerII-8-AdvGeo' succeeded
+[icc2-lic Mon Feb  9 21:10:10 2026] Sending authorization request for 'ICCompilerII-NX'
+[SCL] 02/09/2026 21:10:10 PID:597072 Client:synopsys.vit.ac.in Server:27021@14.139.1.126 Authorization succeeded ICCompilerII-NX 2023.12
+[icc2-lic Mon Feb  9 21:10:10 2026] Authorization request for 'ICCompilerII-NX' succeeded
+[icc2-lic Mon Feb  9 21:10:10 2026] Sending authorization request for 'ICCompilerII-NX-AdvGeo'
+[SCL] 02/09/2026 21:10:10 PID:597072 Client:synopsys.vit.ac.in Server:27021@14.139.1.126 Authorization succeeded ICCompilerII-NX-AdvGeo 2023.12
+[icc2-lic Mon Feb  9 21:10:10 2026] Authorization request for 'ICCompilerII-NX-AdvGeo' succeeded
+[icc2-lic Mon Feb  9 21:10:10 2026] Attempting to check-out alternate set of keys directly with queueing
+[icc2-lic Mon Feb  9 21:10:10 2026] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Mon Feb  9 21:10:10 2026] Count request for 'ICCompilerII-8' returned 0 
+[icc2-lic Mon Feb  9 21:10:10 2026] Sending check-out request for 'ICCompilerII-8' (1) with wait option
+[SCL] 02/09/2026 21:10:11 Checking status for feature ICCompilerII-8
+[SCL] 02/09/2026 21:10:11 PID:597072 Client:synopsys.vit.ac.in Server:27021@14.139.1.126 Checkout succeeded ICCompilerII-8 2023.12
+[icc2-lic Mon Feb  9 21:10:11 2026] Check-out request for 'ICCompilerII-8' with wait option succeeded
+[icc2-lic Mon Feb  9 21:10:11 2026] Sending checkout check request for 'ICCompilerII-8' 
+[icc2-lic Mon Feb  9 21:10:11 2026] Checkout check request for 'ICCompilerII-8' returned 0 
+[icc2-lic Mon Feb  9 21:10:11 2026] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Mon Feb  9 21:10:11 2026] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Mon Feb  9 21:10:11 2026] Sending count request for 'ICCompilerII-8-AdvGeo' 
+[icc2-lic Mon Feb  9 21:10:11 2026] Count request for 'ICCompilerII-8-AdvGeo' returned 0 
+[icc2-lic Mon Feb  9 21:10:11 2026] Sending check-out request for 'ICCompilerII-8-AdvGeo' (1) with wait option
+[SCL] 02/09/2026 21:10:11 Checking status for feature ICCompilerII-8-AdvGeo
+[SCL] 02/09/2026 21:10:11 PID:597072 Client:synopsys.vit.ac.in Server:27021@14.139.1.126 Checkout succeeded ICCompilerII-8-AdvGeo 2023.12
+[icc2-lic Mon Feb  9 21:10:11 2026] Check-out request for 'ICCompilerII-8-AdvGeo' with wait option succeeded
+[icc2-lic Mon Feb  9 21:10:11 2026] Sending checkout check request for 'ICCompilerII-8-AdvGeo' 
+[icc2-lic Mon Feb  9 21:10:11 2026] Checkout check request for 'ICCompilerII-8-AdvGeo' returned 0 
+[icc2-lic Mon Feb  9 21:10:11 2026] Sending count request for 'ICCompilerII-8-AdvGeo' 
+[icc2-lic Mon Feb  9 21:10:11 2026] Count request for 'ICCompilerII-8-AdvGeo' returned 1 
+[icc2-lic Mon Feb  9 21:10:11 2026] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Mon Feb  9 21:10:11 2026] Count request for 'ICCompilerII-NX' returned 0 
+[icc2-lic Mon Feb  9 21:10:11 2026] Sending check-out request for 'ICCompilerII-NX' (1) with wait option
+[SCL] 02/09/2026 21:10:12 Checking status for feature ICCompilerII-NX
+[SCL] 02/09/2026 21:10:12 PID:597072 Client:synopsys.vit.ac.in Server:27021@14.139.1.126 Checkout succeeded ICCompilerII-NX 2023.12
+[icc2-lic Mon Feb  9 21:10:12 2026] Check-out request for 'ICCompilerII-NX' with wait option succeeded
+[icc2-lic Mon Feb  9 21:10:12 2026] Sending checkout check request for 'ICCompilerII-NX' 
+[icc2-lic Mon Feb  9 21:10:12 2026] Checkout check request for 'ICCompilerII-NX' returned 0 
+[icc2-lic Mon Feb  9 21:10:12 2026] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Mon Feb  9 21:10:12 2026] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Mon Feb  9 21:10:12 2026] Sending count request for 'ICCompilerII-NX-AdvGeo' 
+[icc2-lic Mon Feb  9 21:10:12 2026] Count request for 'ICCompilerII-NX-AdvGeo' returned 0 
+[icc2-lic Mon Feb  9 21:10:12 2026] Sending check-out request for 'ICCompilerII-NX-AdvGeo' (1) with wait option
+[SCL] 02/09/2026 21:10:12 Checking status for feature ICCompilerII-NX-AdvGeo
+[SCL] 02/09/2026 21:10:12 PID:597072 Client:synopsys.vit.ac.in Server:27021@14.139.1.126 Checkout succeeded ICCompilerII-NX-AdvGeo 2023.12
+[icc2-lic Mon Feb  9 21:10:12 2026] Check-out request for 'ICCompilerII-NX-AdvGeo' with wait option succeeded
+[icc2-lic Mon Feb  9 21:10:12 2026] Sending checkout check request for 'ICCompilerII-NX-AdvGeo' 
+[icc2-lic Mon Feb  9 21:10:12 2026] Checkout check request for 'ICCompilerII-NX-AdvGeo' returned 0 
+[icc2-lic Mon Feb  9 21:10:12 2026] Sending count request for 'ICCompilerII-NX-AdvGeo' 
+[icc2-lic Mon Feb  9 21:10:12 2026] Count request for 'ICCompilerII-NX-AdvGeo' returned 1 
+[icc2-lic Mon Feb  9 21:10:12 2026] Check-out of alternate set of keys directly with queueing was successful
+Removing existing floorplan objects
+Creating core...
+Core utilization ratio = 65.27%
+Unplacing all cells...
+Creating site array...
+Creating routing tracks...
+Initializing floorplan completed.
+icc2_shell> 
+icc2_shell> 
+icc2_shell> ###############################################################################
+icc2_shell> # PIN PLACEMENT [19G[1@ P[1@DP[1@EP[1@FP[1@AP[1@UP[1@LP[1@TP[1@ P[1@BP[1@LP[1@OP[1@CP[1@KP[1@-P[1@LP[1@EP[1@VP[1@EP[1@LP[1@ P[1@SP[1@TP[1@RP[1@AP[1@TP[1@EP[1@GP[1@YP
+icc2_shell> # Place all ports on M3/M4, restricted to specific sides
+icc2_shell> ###############################################################################
+icc2_shell> set_block_pin_constraints -self -allowed_layers {M3 M4} -sides 2
+Information: The command 'set_block_pin_constraints' cleared the undo history. (UNDO-016)
+Information: Block pin constraints allowed_layers, sides are set for top block cpu8080. (DPPA-403)
+1
+icc2_shell> 
+icc2_shell> place_pins -self
+[icc2-lic Mon Feb  9 21:10:12 2026] Command 'place_pins' requires licenses
+[icc2-lic Mon Feb  9 21:10:12 2026] Attempting to check-out alternate set of keys directly with queueing
+[icc2-lic Mon Feb  9 21:10:12 2026] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Mon Feb  9 21:10:12 2026] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Mon Feb  9 21:10:12 2026] Sending check-out request for 'ICCompilerII-8' (1) with wait option
+[SCL] 02/09/2026 21:10:12 Checking status for feature ICCompilerII-8
+[SCL] 02/09/2026 21:10:12 PID:597072 Client:synopsys.vit.ac.in Server:27021@14.139.1.126 Checkout succeeded ICCompilerII-8 2023.12
+[icc2-lic Mon Feb  9 21:10:12 2026] Check-out request for 'ICCompilerII-8' with wait option succeeded
+[icc2-lic Mon Feb  9 21:10:12 2026] Sending checkout check request for 'ICCompilerII-8' 
+[icc2-lic Mon Feb  9 21:10:12 2026] Checkout check request for 'ICCompilerII-8' returned 0 
+[icc2-lic Mon Feb  9 21:10:12 2026] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Mon Feb  9 21:10:12 2026] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Mon Feb  9 21:10:12 2026] Sending count request for 'ICCompilerII-8-AdvGeo' 
+[icc2-lic Mon Feb  9 21:10:12 2026] Count request for 'ICCompilerII-8-AdvGeo' returned 1 
+[icc2-lic Mon Feb  9 21:10:12 2026] Sending check-out request for 'ICCompilerII-8-AdvGeo' (1) with wait option
+[SCL] 02/09/2026 21:10:12 Checking status for feature ICCompilerII-8-AdvGeo
+[SCL] 02/09/2026 21:10:12 PID:597072 Client:synopsys.vit.ac.in Server:27021@14.139.1.126 Checkout succeeded ICCompilerII-8-AdvGeo 2023.12
+[icc2-lic Mon Feb  9 21:10:12 2026] Check-out request for 'ICCompilerII-8-AdvGeo' with wait option succeeded
+[icc2-lic Mon Feb  9 21:10:12 2026] Sending checkout check request for 'ICCompilerII-8-AdvGeo' 
+[icc2-lic Mon Feb  9 21:10:12 2026] Checkout check request for 'ICCompilerII-8-AdvGeo' returned 0 
+[icc2-lic Mon Feb  9 21:10:12 2026] Sending count request for 'ICCompilerII-8-AdvGeo' 
+[icc2-lic Mon Feb  9 21:10:12 2026] Count request for 'ICCompilerII-8-AdvGeo' returned 1 
+[icc2-lic Mon Feb  9 21:10:12 2026] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Mon Feb  9 21:10:12 2026] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Mon Feb  9 21:10:12 2026] Sending check-out request for 'ICCompilerII-NX' (1) with wait option
+[SCL] 02/09/2026 21:10:12 Checking status for feature ICCompilerII-NX
+[SCL] 02/09/2026 21:10:12 PID:597072 Client:synopsys.vit.ac.in Server:27021@14.139.1.126 Checkout succeeded ICCompilerII-NX 2023.12
+[icc2-lic Mon Feb  9 21:10:12 2026] Check-out request for 'ICCompilerII-NX' with wait option succeeded
+[icc2-lic Mon Feb  9 21:10:12 2026] Sending checkout check request for 'ICCompilerII-NX' 
+[icc2-lic Mon Feb  9 21:10:12 2026] Checkout check request for 'ICCompilerII-NX' returned 0 
+[icc2-lic Mon Feb  9 21:10:12 2026] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Mon Feb  9 21:10:12 2026] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Mon Feb  9 21:10:12 2026] Sending count request for 'ICCompilerII-NX-AdvGeo' 
+[icc2-lic Mon Feb  9 21:10:12 2026] Count request for 'ICCompilerII-NX-AdvGeo' returned 1 
+[icc2-lic Mon Feb  9 21:10:12 2026] Sending check-out request for 'ICCompilerII-NX-AdvGeo' (1) with wait option
+[SCL] 02/09/2026 21:10:12 Checking status for feature ICCompilerII-NX-AdvGeo
+[SCL] 02/09/2026 21:10:12 PID:597072 Client:synopsys.vit.ac.in Server:27021@14.139.1.126 Checkout succeeded ICCompilerII-NX-AdvGeo 2023.12
+[icc2-lic Mon Feb  9 21:10:12 2026] Check-out request for 'ICCompilerII-NX-AdvGeo' with wait option succeeded
+[icc2-lic Mon Feb  9 21:10:12 2026] Sending checkout check request for 'ICCompilerII-NX-AdvGeo' 
+[icc2-lic Mon Feb  9 21:10:12 2026] Checkout check request for 'ICCompilerII-NX-AdvGeo' returned 0 
+[icc2-lic Mon Feb  9 21:10:12 2026] Sending count request for 'ICCompilerII-NX-AdvGeo' 
+[icc2-lic Mon Feb  9 21:10:12 2026] Count request for 'ICCompilerII-NX-AdvGeo' returned 1 
+[icc2-lic Mon Feb  9 21:10:12 2026] Check-out of alternate set of keys directly with queueing was successful
+Information: Starting 'place_pins' (FLW-8000)
+Information: Time: 2026-02-09 21:10:12 / Session:  00:00:50 / Command:  00:00:00 / CPU:  00:00:00 / Memory: 795 MB (FLW-8100)
+Load DB...
+CPU Time for load db: 00:00:00.00u 00:00:00.00s 00:00:00.00e: 
+
+Min routing layer: M1
+Max routing layer: MRDL
+
+Non default block pin constraint setting(s) of top block: cpu8080
+allowed_layers: M3 M4 
+sides:          2
+
+CPU Time for Top Level Pre-Route Processing: 00:00:00.00u 00:00:00.00s 00:00:00.00e: 
+CPU Time for Leaf Level Pre-Route Processing: 00:00:00.00u 00:00:00.00s 00:00:00.00e: 
+Number of block ports: 33
+Number of block pin locations assigned from router: 0
+CPU Time for Pin Preparation: 00:00:00.00u 00:00:00.00s 00:00:00.00e: 
+Number of PG ports on blocks: 0
+Number of pins created: 33
+CPU Time for Pin Creation: 00:00:00.00u 00:00:00.00s 00:00:00.00e: 
+Total Pin Placement CPU Time: 00:00:00.01u 00:00:00.00s 00:00:00.01e: 
+Information: Ending   'place_pins' (FLW-8001)
+Information: Time: 2026-02-09 21:10:12 / Session:  00:00:50 / Command:  00:00:00 / CPU:  00:00:00 / Memory: 797 MB (FLW-8100)
+1
+icc2_shell> 
+icc2_shell> 
+icc2_shell> ###############################################################################
+icc2_shell> # PIN PLACEMENT [19G[1@ P[1@DP[1@IP[1@RP[1@EP[1@CP[1@TP[1@IP[1@OP[1@NP[1@-P[1@AP[1@WP[1@AP[1@RP[1@EP[1@ P[1@(P[1@OPP[1@PL[1@TP[1@IP[1@OP[1@NP[1@AP[1@LP[1@ P[1@/P[1@ P[1@AP[1@DP[1@VP[1@AP[1@NP[1@CP[1@EP[1@DP[1@)P
+icc2_shell> # 2 = output side, 4 = input side, 1 = inout (if available)
+icc2_shell> # Keep commented unless strict pin direction control is required
+icc2_shell> ###############################################################################
+icc2_shell> # set_block_pin_constraints -self -allowed_layers {M3 M4} -sides 2
+icc2_shell> # place_pins -ports [get_ports -filter direction==out]
+icc2_shell> 
+icc2_shell> # set_block_pin_constraints -self -allowed_layers {M3 M4} -sides 4
+icc2_shell> # place_pins -ports [get_ports -filter direction==in]
+icc2_shell> 
+icc2_shell> 
+icc2_shell> ###############################################################################
+icc2_shell> # INOUT PIN HANDLING (ONLY IF INOUT PORTS EXIST)
+icc2_shell> ###############################################################################
+icc2_shell> # set_block_pin_constraints -self -allowed_layers {M3 M4} -sides 1
+icc2_shell> # place_pins -ports [get_ports -filter direction==inout]
+icc2_shell> 
+icc2_shell> 
+icc2_shell> ###############################################################################
+icc2_shell> # INDIVIDUAL PIN CONSTRAINTS (FINE-GRAIN CONTROL)
+icc2_shell> # Useful for buses, critical pins, or fixed pin grids
+icc2_shell> ###############################################################################
+icc2_shell> # set_individual_pin_constraints \
+? #   -allowed_layers {M3 M4} \
+? #   -location {0 244} \
+? #   -pin_spacing_distance 0.608 \
+? #   -ports [get_ports -filter direction==inout]
+icc2_shell> 
+icc2_shell> 
+icc2_shell> ###############################################################################
+icc2_shell> # TIMING OPTIONS [22G[1@ O[1@KO[1@EO[1@EO[1@PO[1@ O[1@FO[1@UO[1@LO[1@LO[1@ O[1@SO[1@TO[1@AO[1@ O[1@AO[1@CO[1@CO[1@UO[1@RO[1@AO[1@CO[1@YO
+icc2_shell> ###############################################################################
+icc2_shell> set_app_option -name time.disable_recovery_removal_checks -value false
+time.disable_recovery_removal_checks false
+icc2_shell> set_app_option -name time.disable_case_analysis -value false
+time.disable_case_analysis false
+icc2_shell> 
+icc2_shell> 
+icc2_shell> ###############################################################################
+icc2_shell> # FIX PORT LOCATIONS
+icc2_shell> # Prevent movement during placement, CTS, and routing
+icc2_shell> ###############################################################################
+icc2_shell> set_attribute [get_ports *] physical_status fixed
+{{addr[15]} {addr[14]} {addr[13]} {addr[12]} {addr[11]} {addr[10]} {addr[9]} {addr[8]} {addr[7]} {addr[6]} {addr[5]} {addr[4]} {addr[3]} {addr[2]} {addr[1]} {addr[0]} {data[7]} {data[6]} {data[5]} {data[4]} {data[3]} {data[2]} {data[1]} {data[0]} readmem writemem readio writeio intr inta waitr reset clock}
+icc2_shell> get_attribute [get_ports *] is_fixed
+true true true true true true true true true true true true true true true true true true true true true true true true true true true true true true true true true
+icc2_shell> 
+icc2_shell> 
+icc2_shell> ###############################################################################
+icc2_shell> # END CAP CELL INSERTION (SAED14)
+icc2_shell> ###############################################################################
+icc2_shell> set_boundary_cell_rules \
+?   -top_boundary_cells    saed14rvt_base_frame_timing/SAEDRVT14_CAPT2 \
+?   -bottom_boundary_cells saed14rvt_base_frame_timing/SAEDRVT14_CAPB2 \
+?   -right_boundary_cell   saed14rvt_base_frame_timing/SAEDRVT14_CAPBTAP6 \
+?   -left_boundary_cell    saed14rvt_base_frame_timing/SAEDRVT14_CAPBIN13 \
+?   -prefix endcap
+Information: The command 'set_boundary_cell_rules' cleared the undo history. (UNDO-016)
+1
+icc2_shell> 
+icc2_shell> compile_targeted_boundary_cells \
+?   -target_objects [get_voltage_areas]
+Warning: AL is needed for compile_targeted_boundary_cells. Please set place.legalize.enable_advanced_legalizer to true.
+Information: Auto-detecting non-abutting/non-aligned site row flow.
+Information: User specified half height site def has not been found in the design.
+Information: User specified half inbound height (BASIC_AND_HALF) site def has not been found in the design.
+Information: Determine legalization flow type: Using base site def 'unit'.
+Start initializing AL
+Information: Setting bounds and VA for block 'cpu8080'...
+Information: Setting up voltage area 'DEFAULT_VA'.
+Information: checking lib cells power/ground pins
+Information: Lib cells of site unit have their ground pins at bottom 
+
+Information: Legalizer threading is enabled with high effort (LGL-130)
+
+Information: Setting up cell instances...
+Information: All fillers in the reference libraries will be considered during legalization/check legality
+Information: Initializing site map 'unit' at {5 5} {56.134 56}.
+Information: Init siteMap unit with 691 sites x 85 rows
+Warning: Site master "unit" has neither X-Symmetry nor Y-Symmetry. The "legal orientations" for the standard cells will be limited. (LGL-031)
+Information: place.legalize.enable_pin_extension_for_pin_access is false.
+Adding rule engine Basic Rules version 1.0.0...
+Adding rule engine VT Implant Rules version 1.0.0...
+Adding rule engine OD Rules version 1.0.0...
+Adding rule engine TPO Rules version 1.0.0...
+Adding rule engine NP-Well Rules version 1.0.0...
+Adding rule engine Pin Access Rules version 1.0.0...
+Adding rule engine Span Rules version 1.0.0...
+Adding rule engine Index Rules version 1.0.0...
+Adding rule engine PG DRC Rules version 1.0.0...
+Adding rule engine Color Rules version 1.0.0...
+Adding rule engine Chipfin Rules version 1.0.0...
+Adding rule engine User Rules version 1.0.0...
+Information: Apply spacing rule on full inbound edge (place.legalize.apply_spacing_rule_full_inbound_edge): no
+Information: Use base site row as spacing rule sub row (for uni-row only) (place.legalize.use_base_site_row_as_spacing_rule_sub_row): no
+Information: Initializing CTS constraints...
+Information: nwell layer number 3
+Constructing VT legality info...
+Constructing implant ignored layer info...
+Information: The ignored implant layer for vt_min_width (place.legalize.vt_min_width_ignored_implant_layers) is not specified, skipped.
+Information: setting HVTIMP (36) and HVTIMP (36) layers as VT P/N layers
+Information: setting RVTIMP (111) and RVTIMP (111) layers as VT P/N layers
+Information: setting LVTIMP (37) and LVTIMP (37) layers as VT P/N layers
+Information: reference lib cells do not contain VT jogs
+Information: Layer HVTIMP has minArea 0.0444 minWidth 0.074 minSpace 0.074
+Information: Layer HVTIMP has filler size (site width) of 1 4 5 7 9 10 14 17 18 34 66 
+Information: Layer LVTIMP has minArea 0.0444 minWidth 0.074 minSpace 0.074
+Information: Layer LVTIMP has filler size (site width) of 1 4 5 7 9 10 14 17 18 34 66 
+Information: Layer SLVTIMP has minArea 0.0444 minWidth 0.074 minSpace 0.074
+Information: Layer SLVTIMP has no fillers available.
+Information: Layer RVTIMP has minArea 0.0444 minWidth 0.074 minSpace 0.074
+Information: Layer RVTIMP has filler size (site width) of 1 4 5 7 9 10 14 17 18 34 66 
+Information: Design scale factor is 10000
+Warning: M0PO max length check will be skipped as there is no layer with mask name metal0 in the design. (LGL-219)
+Initializing CPOR7 info...
+Warning: The app option place.legalize.max_horizontal_inbound_alignment_length is not set. (LGL-206)
+Warning: Max horizontal inbound allignment rules/length checks will be ignored. (LGL-208)
+Warning: The app option place.legalize.max_vertical_inbound_alignment_length is not set. (LGL-206)
+Warning: Max vertical inbound allignment rules/length checks will be ignored. (LGL-208)
+Warning: The max length of rule max_cpode_length is not specified by app option max_vertical_stacked_length. (LGL-340)
+Constructing GroupLength legality info...
+Information: 0 out of 2476 lib cells has group length info.
+Information: Lib cells including {}
+Constructing chipfin rule info...
+Information: Core area bbox = { {5 5} {56.134 56} }
+Information: Core area poly points (4-gon) = { {5 5} {5 56} {56.134 56} {56.134 5} }
+Information: Non-placeable shapes inside core bbox poly points (total 0 bbox) = { }
+Pre-fill tap cover map for 0 non-placeable regions (auto-expand to align site grids)...
+Warning: No rule is specified. Please set rules via "set_tap_boundary_wall_cell_rules" before checking. (LGL-368)
+Warning: No rule was specified. Try to load rules from NDM.
+Did not find rule in NDM
+Information: PRF reader is not found or detached. Disabled all corresponding delta PRF features.
+Information: No valid Nx rule container, try to get non-Nx rule container.
+Information: Got the non-Nx rule container (address = 0x5513efa0)
+Information: Scale factor = 10000
+Information: Tap cover distance = 0 sites
+INFO: Tap cover stop on pb with width greater than 0 (= 0 um) (= 0 sites). (controlled by app option "place.legalize.tap_cover_stop_pb_width_threshold <micron>")
+Information: Suppress boundary coverage violations: false (place.legalize.suppress_bndry_cover_violation)
+Information: Suppress in-cell coverage violations: false (place.legalize.suppress_incell_cover_violation)
+Information: Verbose coverage violations: false (place.legalize.tap_cover_violation_verbose)
+Constructing VA map info...
+Information: Considering guardbands as hard placement blockages for tap coverage...
+Information: Fill guardband of NDM VA "DEFAULT_VA", isDefaultVA = yes
+Information: Fill NDM VA "DEFAULT_VA" without guardband, vaID = 0
+Information: Use exact regular expression (i.e., no auto asterisk at the end of each string) (place.legalize.exception_cells_complete_regexp): no
+Constructing tap cover drop edge info...
+Information: Got drop edge string from app option "place.legalize.tap_cover_drop_edges": VDD VSS
+Information: The drop edge string should be one of the following four: "", "VDD", "VSS", or "VDD VSS"
+Information: Drop VDD (N-WELL) edge: yes
+Information: Drop VSS (P-WELL) edge: yes
+Information: Drop edge on tap coverage checking (i.e., a violation is within, intersects, or touches a hard placement blockage or non-placeable area): yes
+Constructing LUP map info...
+INFO: The LUP constraints are not found from PRF, tech file, or app option (place.legalize.isn_layer_coverage_constraints), skipped.
+Constructing cell lib to lib type info...
+Information: No Nx rule container is specified, so AL automatically added lib cells with design_type=well_tap as FULL_TAP.
+Information: Non-Nx rule container is found. Reading...
+Information: There is no N4 tap rule table for extra overwritting. Skip.
+Constructing user lib type tap rule table info...
+Information: The user lib type tap rule app option (place.legalize.tap_cover_user_lib_type_tap_rule_table) is not specified, skipped.
+Constructing additional power management cell lib to ext lib type info...
+Information: The additional power management lib cell app option (place.legalize.tap_cover_power_management_lib_cells) is not specified, skipped.
+Constructing default lib type to tap rule table info...
+Warning: Global tap coverage distance (0) is non-positive, auto set to FEEDTHROUGH (-1)
+Information: No rule container is specified, skipped processing PRF.
+Constructing tap value hash map info...
+Constructing tap value hash map from lib type tap rule table (default)...
+Constructing additional tap cover lib cell info...
+Information: The additional tap cover lib cell app option (place.legalize.tap_cover_lib_cells) is not specified, skipped.
+Constructing tap cover exception lib cell info...
+Information: The tap cover exception cell app option (place.legalize.tap_cover_exception_cells) is not specified, skipped.
+Constructing tap cover boundary lib cell info...
+Information: The tap cover boundary lib cell app option (place.legalize.tap_cover_boundary_lib_cells) is not specified, skipped.
+Post-adjusting single-sided tap rule table info...
+Information: Is post adjusting mode enabled (place.legalize.tap_cover_tap_rule_post_adjust): yes
+Information: Post-adjusting default tap rule tables...
+Information: Adjusted 0 default single-sided tap rule table. (expected: 0)
+Information: Post-adjusting tap rule tables from PRF...
+Information: Adjusted 0 PRF single-sided tap rule table.
+Constructing tap value hash map info...
+Constructing tap value hash map from lib type tap rule table (default)...
+Constructing tap cover implant continuity required layers info...
+Information: Got required layer string from app option "place.legalize.tap_cover_implant_continuity_required_layers": ""
+Information: The required layer string should be implant layer names defined in tech file (e.g., "VTL_P VTL_N"). If not specified, AL will automatically assign the majority as required.
+Information: The implant continuity required layer app option (place.legalize.tap_cover_implant_continuity_required_layers) is not specified, skipped.
+Constructing tap cover implant continuity forbidden layers info...
+Information: Got forbidden layer string from app option "place.legalize.tap_cover_implant_continuity_forbidden_layers": ""
+Information: The forbidden layer string should be layer names defined in tech file.
+Information: The implant continuity forbidden layer app option (place.legalize.tap_cover_implant_continuity_forbidden_layers) is not specified, skipped.
+Constructing tap cover implant continuity forbidden lib cells info...
+Information: The implant continuity forbidden layer app option is not specified or layers are not found, skipped.
+Information: Boundary tech mode is 4. Tap tech mode is 4.
+Information: Is inbound flow: no
+Information: Max tap cover distance in the tap rule table = 0 site
+Information: The delta tap distances from PRF during incremental post fixing are enabled. If users would like to turn it off (not suggested), please either disable the delta app option "place.legalize.enable_tap_cover_delta_distance" temporarily , or enable the app option "place.legalize.auto_disable_tap_cover_delta_distance_postfix"
+Information: Current mode is 4 (1: check_legality, 2: full_legalization 3: incr_legalization, 4: filler_insertion, 5: placement_model)
+Pre-fill tap cover map for hard placement blockages before filling for cells (auto-expand to align site grids)...
+Information: Total 0 placement blockage. Pre-filled 0 hard placement blockage.
+Pre-fill tap cover map for 0 commited cell...
+Information: Considering adjusting tap distance from edge-to-edge to centor-to-center...
+Information: Pre-filled 0 macro and 0 std cell. Ignored 0 cell (#Illegal cells: 0).
+Overwrite tap cover map for hard placement blockages (auto-expand to align site grids)...
+Information: Total 0 placement blockage. Overwrote 0 hard placement blockage.
+Information: Is mixed-row flow: no
+Information: The orientation of the bottom row is MX.
+Information: Tap coverage fixing now supports: movable standard cells with breakers (who might break coverages) on staggered tap pattern.
+Information: To enable tap coverage fixing, please enable app option place.legalize.tap_cover_fixing before legalize_placement.
+Information: Tap coverage implant continuity check mode is 2. (place.legalize.tap_cover_implant_continuity_check_mode) (1: whole layout; 2: per ring; o.w.: not check)
+Information: Skipped initializing implant engine, ignored well_tap/end_cap implant continuity checking...
+Information: Minimum duplicated count for duplicated tap coverage violations (place.legalize.tap_cover_duplicated_tap_coverage_min_count): 3
+Performing sanity checks on input...
+Information: Sanity check is passed.
+Information: initialized chipfin rule engine with mode CHIPFIN_INIT_MODE_NORMAL...
+Information: Apply spacing rule on full inbound edge (place.legalize.apply_spacing_rule_full_inbound_edge): no
+Information: Use base site row as spacing rule sub row (for uni-row only) (place.legalize.use_base_site_row_as_spacing_rule_sub_row): no
+Chipfin rule info has already been constructed, skipped...
+Constructing pin color alignment legality info...
+Information: Reading Vertical abutment prohibit pattern from app option (place.legalize.vertical_abutment_forbidden_pairs)...
+	Format 1: label1-label2
+	Format 2: label1-label2-minConsecutivePairs
+	Format 3: label1-label2-minVertDist-maxVertDist
+	Format 4: label1-label2-minVertDist-maxVertDist-minConsecutivePairs
+Information: App option (place.legalize.vertical_abutment_forbidden_pairs) is empty.
+Information: Reading Vertical abutment prohibit pattern from PRF...
+Information: Is mixed-row flow: no
+Warning: M0PO max length check will be skipped as there is no layer with mask name metal0 in the design. (LGL-219)
+Initializing CPOR7 info...
+Warning: The app option place.legalize.max_horizontal_inbound_alignment_length is not set. (LGL-206)
+Warning: Max horizontal inbound allignment rules/length checks will be ignored. (LGL-208)
+Warning: The app option place.legalize.max_vertical_inbound_alignment_length is not set. (LGL-206)
+Warning: Max vertical inbound allignment rules/length checks will be ignored. (LGL-208)
+Warning: The max length of rule max_cpode_length is not specified by app option max_vertical_stacked_length. (LGL-340)
+Group length rule info has already been constructed, skipped...
+Information: Enabling hard placement rule overlap...
+Information: Enabling hard placement rule spacing_rule...
+Information: Enabling hard placement rule cell_on_site...
+Information: Enabling hard placement rule legal_orient...
+Information: Enabling hard placement rule va_bound...
+Information: Enabling hard placement rule max_cpode_length...
+Information: Enabling hard placement rule tap_coverage...
+Information: Is inbound flow ? F, design 0, node 0
+Initialize AL successfully
+Information: Dynamic Rule Ordering (DRO): true
+Start initializing AL
+Information: Setting bounds and VA for block 'cpu8080'...
+Information: Setting up voltage area 'DEFAULT_VA'.
+Information: checking lib cells power/ground pins
+Information: Lib cells of site unit have their ground pins at bottom 
+
+Information: Legalizer threading is enabled with high effort (LGL-130)
+
+Information: Setting up cell instances...
+Information: All fillers in the reference libraries will be considered during legalization/check legality
+Information: Initializing site map 'unit' at {5 5} {56.134 56}.
+Information: Init siteMap unit with 691 sites x 85 rows
+Warning: Site master "unit" has neither X-Symmetry nor Y-Symmetry. The "legal orientations" for the standard cells will be limited. (LGL-031)
+Information: place.legalize.enable_pin_extension_for_pin_access is false.
+Adding rule engine Basic Rules version 1.0.0...
+Adding rule engine VT Implant Rules version 1.0.0...
+Adding rule engine OD Rules version 1.0.0...
+Adding rule engine TPO Rules version 1.0.0...
+Adding rule engine NP-Well Rules version 1.0.0...
+Adding rule engine Pin Access Rules version 1.0.0...
+Adding rule engine Span Rules version 1.0.0...
+Adding rule engine Index Rules version 1.0.0...
+Adding rule engine PG DRC Rules version 1.0.0...
+Adding rule engine Color Rules version 1.0.0...
+Adding rule engine Chipfin Rules version 1.0.0...
+Adding rule engine User Rules version 1.0.0...
+Information: Apply spacing rule on full inbound edge (place.legalize.apply_spacing_rule_full_inbound_edge): no
+Information: Use base site row as spacing rule sub row (for uni-row only) (place.legalize.use_base_site_row_as_spacing_rule_sub_row): no
+Information: Initializing CTS constraints...
+Information: nwell layer number 3
+Constructing VT legality info...
+Constructing implant ignored layer info...
+Information: The ignored implant layer for vt_min_width (place.legalize.vt_min_width_ignored_implant_layers) is not specified, skipped.
+Information: setting HVTIMP (36) and HVTIMP (36) layers as VT P/N layers
+Information: setting RVTIMP (111) and RVTIMP (111) layers as VT P/N layers
+Information: setting LVTIMP (37) and LVTIMP (37) layers as VT P/N layers
+Information: reference lib cells do not contain VT jogs
+Information: Layer HVTIMP has minArea 0.0444 minWidth 0.074 minSpace 0.074
+Information: Layer HVTIMP has filler size (site width) of 1 4 5 7 9 10 14 17 18 34 66 
+Information: Layer LVTIMP has minArea 0.0444 minWidth 0.074 minSpace 0.074
+Information: Layer LVTIMP has filler size (site width) of 1 4 5 7 9 10 14 17 18 34 66 
+Information: Layer SLVTIMP has minArea 0.0444 minWidth 0.074 minSpace 0.074
+Information: Layer SLVTIMP has no fillers available.
+Information: Layer RVTIMP has minArea 0.0444 minWidth 0.074 minSpace 0.074
+Information: Layer RVTIMP has filler size (site width) of 1 4 5 7 9 10 14 17 18 34 66 
+Information: Design scale factor is 10000
+Warning: M0PO max length check will be skipped as there is no layer with mask name metal0 in the design. (LGL-219)
+Initializing CPOR7 info...
+Warning: The app option place.legalize.max_horizontal_inbound_alignment_length is not set. (LGL-206)
+Warning: Max horizontal inbound allignment rules/length checks will be ignored. (LGL-208)
+Warning: The app option place.legalize.max_vertical_inbound_alignment_length is not set. (LGL-206)
+Warning: Max vertical inbound allignment rules/length checks will be ignored. (LGL-208)
+Warning: The max length of rule max_cpode_length is not specified by app option max_vertical_stacked_length. (LGL-340)
+Constructing GroupLength legality info...
+Information: 0 out of 2476 lib cells has group length info.
+Information: Lib cells including {}
+Constructing chipfin rule info...
+Information: Core area bbox = { {5 5} {56.134 56} }
+Information: Core area poly points (4-gon) = { {5 5} {5 56} {56.134 56} {56.134 5} }
+Information: Non-placeable shapes inside core bbox poly points (total 0 bbox) = { }
+Pre-fill tap cover map for 0 non-placeable regions (auto-expand to align site grids)...
+Warning: No rule is specified. Please set rules via "set_tap_boundary_wall_cell_rules" before checking. (LGL-368)
+Warning: No rule was specified. Try to load rules from NDM.
+Did not find rule in NDM
+Information: PRF reader is not found or detached. Disabled all corresponding delta PRF features.
+Information: No valid Nx rule container, try to get non-Nx rule container.
+Information: Got the non-Nx rule container (address = 0x5513efa0)
+Information: Scale factor = 10000
+Information: Tap cover distance = 0 sites
+INFO: Tap cover stop on pb with width greater than 0 (= 0 um) (= 0 sites). (controlled by app option "place.legalize.tap_cover_stop_pb_width_threshold <micron>")
+Information: Suppress boundary coverage violations: false (place.legalize.suppress_bndry_cover_violation)
+Information: Suppress in-cell coverage violations: false (place.legalize.suppress_incell_cover_violation)
+Information: Verbose coverage violations: false (place.legalize.tap_cover_violation_verbose)
+Constructing VA map info...
+Information: Considering guardbands as hard placement blockages for tap coverage...
+Information: Fill guardband of NDM VA "DEFAULT_VA", isDefaultVA = yes
+Information: Fill NDM VA "DEFAULT_VA" without guardband, vaID = 0
+Information: Use exact regular expression (i.e., no auto asterisk at the end of each string) (place.legalize.exception_cells_complete_regexp): no
+Constructing tap cover drop edge info...
+Information: Got drop edge string from app option "place.legalize.tap_cover_drop_edges": VDD VSS
+Information: The drop edge string should be one of the following four: "", "VDD", "VSS", or "VDD VSS"
+Information: Drop VDD (N-WELL) edge: yes
+Information: Drop VSS (P-WELL) edge: yes
+Information: Drop edge on tap coverage checking (i.e., a violation is within, intersects, or touches a hard placement blockage or non-placeable area): yes
+Constructing LUP map info...
+INFO: The LUP constraints are not found from PRF, tech file, or app option (place.legalize.isn_layer_coverage_constraints), skipped.
+Constructing cell lib to lib type info...
+Information: No Nx rule container is specified, so AL automatically added lib cells with design_type=well_tap as FULL_TAP.
+Information: Non-Nx rule container is found. Reading...
+Information: There is no N4 tap rule table for extra overwritting. Skip.
+Constructing user lib type tap rule table info...
+Information: The user lib type tap rule app option (place.legalize.tap_cover_user_lib_type_tap_rule_table) is not specified, skipped.
+Constructing additional power management cell lib to ext lib type info...
+Information: The additional power management lib cell app option (place.legalize.tap_cover_power_management_lib_cells) is not specified, skipped.
+Constructing default lib type to tap rule table info...
+Warning: Global tap coverage distance (0) is non-positive, auto set to FEEDTHROUGH (-1)
+Information: No rule container is specified, skipped processing PRF.
+Constructing tap value hash map info...
+Constructing tap value hash map from lib type tap rule table (default)...
+Constructing additional tap cover lib cell info...
+Information: The additional tap cover lib cell app option (place.legalize.tap_cover_lib_cells) is not specified, skipped.
+Constructing tap cover exception lib cell info...
+Information: The tap cover exception cell app option (place.legalize.tap_cover_exception_cells) is not specified, skipped.
+Constructing tap cover boundary lib cell info...
+Information: The tap cover boundary lib cell app option (place.legalize.tap_cover_boundary_lib_cells) is not specified, skipped.
+Post-adjusting single-sided tap rule table info...
+Information: Is post adjusting mode enabled (place.legalize.tap_cover_tap_rule_post_adjust): yes
+Information: Post-adjusting default tap rule tables...
+Information: Adjusted 0 default single-sided tap rule table. (expected: 0)
+Information: Post-adjusting tap rule tables from PRF...
+Information: Adjusted 0 PRF single-sided tap rule table.
+Constructing tap value hash map info...
+Constructing tap value hash map from lib type tap rule table (default)...
+Constructing tap cover implant continuity required layers info...
+Information: Got required layer string from app option "place.legalize.tap_cover_implant_continuity_required_layers": ""
+Information: The required layer string should be implant layer names defined in tech file (e.g., "VTL_P VTL_N"). If not specified, AL will automatically assign the majority as required.
+Information: The implant continuity required layer app option (place.legalize.tap_cover_implant_continuity_required_layers) is not specified, skipped.
+Constructing tap cover implant continuity forbidden layers info...
+Information: Got forbidden layer string from app option "place.legalize.tap_cover_implant_continuity_forbidden_layers": ""
+Information: The forbidden layer string should be layer names defined in tech file.
+Information: The implant continuity forbidden layer app option (place.legalize.tap_cover_implant_continuity_forbidden_layers) is not specified, skipped.
+Constructing tap cover implant continuity forbidden lib cells info...
+Information: The implant continuity forbidden layer app option is not specified or layers are not found, skipped.
+Information: Boundary tech mode is 4. Tap tech mode is 4.
+Information: Is inbound flow: no
+Information: Max tap cover distance in the tap rule table = 0 site
+Information: The delta tap distances from PRF during incremental post fixing are enabled. If users would like to turn it off (not suggested), please either disable the delta app option "place.legalize.enable_tap_cover_delta_distance" temporarily , or enable the app option "place.legalize.auto_disable_tap_cover_delta_distance_postfix"
+Information: Current mode is 4 (1: check_legality, 2: full_legalization 3: incr_legalization, 4: filler_insertion, 5: placement_model)
+Pre-fill tap cover map for hard placement blockages before filling for cells (auto-expand to align site grids)...
+Information: Total 0 placement blockage. Pre-filled 0 hard placement blockage.
+Pre-fill tap cover map for 0 commited cell...
+Information: Considering adjusting tap distance from edge-to-edge to centor-to-center...
+Information: Pre-filled 0 macro and 0 std cell. Ignored 0 cell (#Illegal cells: 0).
+Overwrite tap cover map for hard placement blockages (auto-expand to align site grids)...
+Information: Total 0 placement blockage. Overwrote 0 hard placement blockage.
+Information: Is mixed-row flow: no
+Information: The orientation of the bottom row is MX.
+Information: Tap coverage fixing now supports: movable standard cells with breakers (who might break coverages) on staggered tap pattern.
+Information: To enable tap coverage fixing, please enable app option place.legalize.tap_cover_fixing before legalize_placement.
+Information: Tap coverage implant continuity check mode is 2. (place.legalize.tap_cover_implant_continuity_check_mode) (1: whole layout; 2: per ring; o.w.: not check)
+Information: Skipped initializing implant engine, ignored well_tap/end_cap implant continuity checking...
+Information: Minimum duplicated count for duplicated tap coverage violations (place.legalize.tap_cover_duplicated_tap_coverage_min_count): 3
+Performing sanity checks on input...
+Information: Sanity check is passed.
+Information: initialized chipfin rule engine with mode CHIPFIN_INIT_MODE_NORMAL...
+Information: Apply spacing rule on full inbound edge (place.legalize.apply_spacing_rule_full_inbound_edge): no
+Information: Use base site row as spacing rule sub row (for uni-row only) (place.legalize.use_base_site_row_as_spacing_rule_sub_row): no
+Chipfin rule info has already been constructed, skipped...
+Constructing pin color alignment legality info...
+Information: Reading Vertical abutment prohibit pattern from app option (place.legalize.vertical_abutment_forbidden_pairs)...
+	Format 1: label1-label2
+	Format 2: label1-label2-minConsecutivePairs
+	Format 3: label1-label2-minVertDist-maxVertDist
+	Format 4: label1-label2-minVertDist-maxVertDist-minConsecutivePairs
+Information: App option (place.legalize.vertical_abutment_forbidden_pairs) is empty.
+Information: Reading Vertical abutment prohibit pattern from PRF...
+Information: Is mixed-row flow: no
+Warning: M0PO max length check will be skipped as there is no layer with mask name metal0 in the design. (LGL-219)
+Initializing CPOR7 info...
+Warning: The app option place.legalize.max_horizontal_inbound_alignment_length is not set. (LGL-206)
+Warning: Max horizontal inbound allignment rules/length checks will be ignored. (LGL-208)
+Warning: The app option place.legalize.max_vertical_inbound_alignment_length is not set. (LGL-206)
+Warning: Max vertical inbound allignment rules/length checks will be ignored. (LGL-208)
+Warning: The max length of rule max_cpode_length is not specified by app option max_vertical_stacked_length. (LGL-340)
+Group length rule info has already been constructed, skipped...
+Information: Enabling hard placement rule overlap...
+Information: Enabling hard placement rule spacing_rule...
+Information: Enabling hard placement rule cell_on_site...
+Information: Enabling hard placement rule legal_orient...
+Information: Enabling hard placement rule va_bound...
+Information: Enabling hard placement rule max_cpode_length...
+Information: Enabling hard placement rule tap_coverage...
+Information: Is inbound flow ? F, design 0, node 0
+Initialize AL successfully
+	0% complete ...
+	10% complete ...
+	20% complete ...
+	30% complete ...
+	40% complete ...
+	50% complete ...
+	60% complete ...
+	70% complete ...
+	80% complete ...
+	90% complete ...
+	100% complete ...
+	110% complete ...
+Information: Total 83 left cells inserted successfully into cpu8080. (CHF-100)
+Information: Total 172 bottom cells inserted successfully into cpu8080. (CHF-100)
+Information: Total 83 right cells inserted successfully into cpu8080. (CHF-100)
+Information: Total 172 top cells inserted successfully into cpu8080. (CHF-100)
+Information: Total 510 boundary cells inserted successfully into cpu8080. (CHF-100)
+Information: Dynamic Rule Ordering (DRO): true
+... overlap              has failure rate:     0% on about 5.1e+02 checks
+... spacing_rule         has failure rate:     0% on about 5.1e+02 checks
+... cell_on_site         has failure rate:     0% on about 5.1e+02 checks
+... legal_orient         has failure rate:     0% on about 5.1e+02 checks
+... va_bound             has failure rate:     0% on about 5.1e+02 checks
+... max_cpode_length     has failure rate:     0% on about 5.1e+02 checks
+... tap_coverage         has failure rate:     0% on about 5.1e+02 checks
+1
+icc2_shell> 
+icc2_shell> 
+icc2_shell> ###############################################################################
+icc2_shell> # TAP CELL INSERTION
+icc2_shell> ###############################################################################
+icc2_shell> create_tap_cells \
+?   -lib_cell saed14rvt_base_frame_timing/SAEDRVT14_CAPTTAP6 \
+?   -distance 30 \
+?   -skip_fixed_cells
+[icc2-lic Mon Feb  9 21:10:15 2026] Command 'create_tap_cells' requires licenses
+[icc2-lic Mon Feb  9 21:10:15 2026] Attempting to check-out alternate set of keys directly with queueing
+[icc2-lic Mon Feb  9 21:10:15 2026] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Mon Feb  9 21:10:15 2026] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Mon Feb  9 21:10:15 2026] Sending check-out request for 'ICCompilerII-8' (1) with wait option
+[SCL] 02/09/2026 21:10:15 Checking status for feature ICCompilerII-8
+[SCL] 02/09/2026 21:10:15 PID:597072 Client:synopsys.vit.ac.in Server:27021@14.139.1.126 Checkout succeeded ICCompilerII-8 2023.12
+[icc2-lic Mon Feb  9 21:10:15 2026] Check-out request for 'ICCompilerII-8' with wait option succeeded
+[icc2-lic Mon Feb  9 21:10:15 2026] Sending checkout check request for 'ICCompilerII-8' 
+[icc2-lic Mon Feb  9 21:10:15 2026] Checkout check request for 'ICCompilerII-8' returned 0 
+[icc2-lic Mon Feb  9 21:10:15 2026] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Mon Feb  9 21:10:15 2026] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Mon Feb  9 21:10:15 2026] Sending count request for 'ICCompilerII-8-AdvGeo' 
+[icc2-lic Mon Feb  9 21:10:15 2026] Count request for 'ICCompilerII-8-AdvGeo' returned 1 
+[icc2-lic Mon Feb  9 21:10:15 2026] Sending check-out request for 'ICCompilerII-8-AdvGeo' (1) with wait option
+[SCL] 02/09/2026 21:10:15 Checking status for feature ICCompilerII-8-AdvGeo
+[SCL] 02/09/2026 21:10:15 PID:597072 Client:synopsys.vit.ac.in Server:27021@14.139.1.126 Checkout succeeded ICCompilerII-8-AdvGeo 2023.12
+[icc2-lic Mon Feb  9 21:10:15 2026] Check-out request for 'ICCompilerII-8-AdvGeo' with wait option succeeded
+[icc2-lic Mon Feb  9 21:10:15 2026] Sending checkout check request for 'ICCompilerII-8-AdvGeo' 
+[icc2-lic Mon Feb  9 21:10:15 2026] Checkout check request for 'ICCompilerII-8-AdvGeo' returned 0 
+[icc2-lic Mon Feb  9 21:10:15 2026] Sending count request for 'ICCompilerII-8-AdvGeo' 
+[icc2-lic Mon Feb  9 21:10:15 2026] Count request for 'ICCompilerII-8-AdvGeo' returned 1 
+[icc2-lic Mon Feb  9 21:10:15 2026] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Mon Feb  9 21:10:15 2026] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Mon Feb  9 21:10:15 2026] Sending check-out request for 'ICCompilerII-NX' (1) with wait option
+[SCL] 02/09/2026 21:10:15 Checking status for feature ICCompilerII-NX
+[SCL] 02/09/2026 21:10:15 PID:597072 Client:synopsys.vit.ac.in Server:27021@14.139.1.126 Checkout succeeded ICCompilerII-NX 2023.12
+[icc2-lic Mon Feb  9 21:10:15 2026] Check-out request for 'ICCompilerII-NX' with wait option succeeded
+[icc2-lic Mon Feb  9 21:10:15 2026] Sending checkout check request for 'ICCompilerII-NX' 
+[icc2-lic Mon Feb  9 21:10:15 2026] Checkout check request for 'ICCompilerII-NX' returned 0 
+[icc2-lic Mon Feb  9 21:10:15 2026] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Mon Feb  9 21:10:15 2026] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Mon Feb  9 21:10:15 2026] Sending count request for 'ICCompilerII-NX-AdvGeo' 
+[icc2-lic Mon Feb  9 21:10:15 2026] Count request for 'ICCompilerII-NX-AdvGeo' returned 1 
+[icc2-lic Mon Feb  9 21:10:15 2026] Sending check-out request for 'ICCompilerII-NX-AdvGeo' (1) with wait option
+[SCL] 02/09/2026 21:10:15 Checking status for feature ICCompilerII-NX-AdvGeo
+[SCL] 02/09/2026 21:10:15 PID:597072 Client:synopsys.vit.ac.in Server:27021@14.139.1.126 Checkout succeeded ICCompilerII-NX-AdvGeo 2023.12
+[icc2-lic Mon Feb  9 21:10:15 2026] Check-out request for 'ICCompilerII-NX-AdvGeo' with wait option succeeded
+[icc2-lic Mon Feb  9 21:10:15 2026] Sending checkout check request for 'ICCompilerII-NX-AdvGeo' 
+[icc2-lic Mon Feb  9 21:10:15 2026] Checkout check request for 'ICCompilerII-NX-AdvGeo' returned 0 
+[icc2-lic Mon Feb  9 21:10:15 2026] Sending count request for 'ICCompilerII-NX-AdvGeo' 
+[icc2-lic Mon Feb  9 21:10:15 2026] Count request for 'ICCompilerII-NX-AdvGeo' returned 1 
+[icc2-lic Mon Feb  9 21:10:15 2026] Check-out of alternate set of keys directly with queueing was successful
+Information: The command 'create_tap_cells' cleared the undo history. (UNDO-016)
+* Disjointed site row process : FALSE
+Using AL to insert tap cells
+Information: tap_to_tap_distance is not a hard rule at tap insertion stage. Please set place.legalize.ignore_tap_to_tap_distance_rule to true to bypass the check.
+Warning: Site master "unit" has neither X-Symmetry nor Y-Symmetry. The "legal orientations" for the standard cells will be limited. (LGL-031)
+Warning: Routing direction of metal layer PO is neither "horizontal" nor "vertical".  PDC checks will not be performed on this layer. (PDC-003)
+PDC app_options settings =========
+	place.legalize.enable_prerouted_net_check: 1
+	place.legalize.num_tracks_for_access_check: 1
+	place.legalize.use_eol_spacing_for_access_check: 0
+	place.legalize.allow_touch_track_for_access_check: 1
+	place.legalize.reduce_conservatism_in_eol_check: 0
+	place.legalize.preroute_shape_merge_distance: 0.0
+	place.legalize.enable_non_preferred_direction_span_check: 0
+
+Layer M1: cached 0 shapes out of 0 total shapes.
+Layer M2: cached 0 shapes out of 0 total shapes.
+Cached 0 vias out of 0 total vias.
+Information: Starting tap cell insertion into cpu8080 using site master "unit". (CHF-200)
+	10% complete ...
+	20% complete ...
+	30% complete ...
+	40% complete ...
+	50% complete ...
+	60% complete ...
+	70% complete ...
+	80% complete ...
+Information: Total 166 tap cells inserted successfully into cpu8080. (CHF-100)
+icc2_shell> 
+icc2_shell> 
+icc2_shell> ###############################################################################
+icc2_shell> # LEGALITY CHECKS [24G[1@ C[1@VC[1@EC[1@RC[1@IC[1@FC[1@YC[1@ C[1@PC[1@HC[1@YC[1@SC[1@ICC[1@CH[1@AC[1@LC[1@ C[1@VC[1@AC[1@LC[1@IC[1@DC[1@IC[1@TC[1@YC
+icc2_shell> ###############################################################################
+icc2_shell> check_legality -cells [get_cells bound*]
+[icc2-lic Mon Feb  9 21:10:15 2026] Command 'check_legality' requires licenses
+[icc2-lic Mon Feb  9 21:10:15 2026] Attempting to check-out alternate set of keys directly with queueing
+[icc2-lic Mon Feb  9 21:10:15 2026] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Mon Feb  9 21:10:15 2026] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Mon Feb  9 21:10:15 2026] Sending check-out request for 'ICCompilerII-8' (1) with wait option
+[SCL] 02/09/2026 21:10:15 Checking status for feature ICCompilerII-8
+[SCL] 02/09/2026 21:10:15 PID:597072 Client:synopsys.vit.ac.in Server:27021@14.139.1.126 Checkout succeeded ICCompilerII-8 2023.12
+[icc2-lic Mon Feb  9 21:10:15 2026] Check-out request for 'ICCompilerII-8' with wait option succeeded
+[icc2-lic Mon Feb  9 21:10:15 2026] Sending checkout check request for 'ICCompilerII-8' 
+[icc2-lic Mon Feb  9 21:10:15 2026] Checkout check request for 'ICCompilerII-8' returned 0 
+[icc2-lic Mon Feb  9 21:10:15 2026] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Mon Feb  9 21:10:15 2026] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Mon Feb  9 21:10:15 2026] Sending count request for 'ICCompilerII-8-AdvGeo' 
+[icc2-lic Mon Feb  9 21:10:15 2026] Count request for 'ICCompilerII-8-AdvGeo' returned 1 
+[icc2-lic Mon Feb  9 21:10:15 2026] Sending check-out request for 'ICCompilerII-8-AdvGeo' (1) with wait option
+[SCL] 02/09/2026 21:10:15 Checking status for feature ICCompilerII-8-AdvGeo
+[SCL] 02/09/2026 21:10:15 PID:597072 Client:synopsys.vit.ac.in Server:27021@14.139.1.126 Checkout succeeded ICCompilerII-8-AdvGeo 2023.12
+[icc2-lic Mon Feb  9 21:10:15 2026] Check-out request for 'ICCompilerII-8-AdvGeo' with wait option succeeded
+[icc2-lic Mon Feb  9 21:10:15 2026] Sending checkout check request for 'ICCompilerII-8-AdvGeo' 
+[icc2-lic Mon Feb  9 21:10:15 2026] Checkout check request for 'ICCompilerII-8-AdvGeo' returned 0 
+[icc2-lic Mon Feb  9 21:10:15 2026] Sending count request for 'ICCompilerII-8-AdvGeo' 
+[icc2-lic Mon Feb  9 21:10:15 2026] Count request for 'ICCompilerII-8-AdvGeo' returned 1 
+[icc2-lic Mon Feb  9 21:10:15 2026] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Mon Feb  9 21:10:15 2026] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Mon Feb  9 21:10:15 2026] Sending check-out request for 'ICCompilerII-NX' (1) with wait option
+[SCL] 02/09/2026 21:10:15 Checking status for feature ICCompilerII-NX
+[SCL] 02/09/2026 21:10:15 PID:597072 Client:synopsys.vit.ac.in Server:27021@14.139.1.126 Checkout succeeded ICCompilerII-NX 2023.12
+[icc2-lic Mon Feb  9 21:10:15 2026] Check-out request for 'ICCompilerII-NX' with wait option succeeded
+[icc2-lic Mon Feb  9 21:10:15 2026] Sending checkout check request for 'ICCompilerII-NX' 
+[icc2-lic Mon Feb  9 21:10:15 2026] Checkout check request for 'ICCompilerII-NX' returned 0 
+[icc2-lic Mon Feb  9 21:10:15 2026] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Mon Feb  9 21:10:15 2026] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Mon Feb  9 21:10:15 2026] Sending count request for 'ICCompilerII-NX-AdvGeo' 
+[icc2-lic Mon Feb  9 21:10:15 2026] Count request for 'ICCompilerII-NX-AdvGeo' returned 1 
+[icc2-lic Mon Feb  9 21:10:15 2026] Sending check-out request for 'ICCompilerII-NX-AdvGeo' (1) with wait option
+[SCL] 02/09/2026 21:10:15 Checking status for feature ICCompilerII-NX-AdvGeo
+[SCL] 02/09/2026 21:10:15 PID:597072 Client:synopsys.vit.ac.in Server:27021@14.139.1.126 Checkout succeeded ICCompilerII-NX-AdvGeo 2023.12
+[icc2-lic Mon Feb  9 21:10:15 2026] Check-out request for 'ICCompilerII-NX-AdvGeo' with wait option succeeded
+[icc2-lic Mon Feb  9 21:10:15 2026] Sending checkout check request for 'ICCompilerII-NX-AdvGeo' 
+[icc2-lic Mon Feb  9 21:10:15 2026] Checkout check request for 'ICCompilerII-NX-AdvGeo' returned 0 
+[icc2-lic Mon Feb  9 21:10:15 2026] Sending count request for 'ICCompilerII-NX-AdvGeo' 
+[icc2-lic Mon Feb  9 21:10:15 2026] Count request for 'ICCompilerII-NX-AdvGeo' returned 1 
+[icc2-lic Mon Feb  9 21:10:15 2026] Check-out of alternate set of keys directly with queueing was successful
+
+************************
+
+running check_legality for specific cells specified by -cells option
+Use default 3 row height as check distance. User can adjust the distance by -check_distance option.
+There are 510 cells specified in the -cells list, and total 526 cell(s) will be included in check_legality run.
+
+Warning: Site master "unit" has neither X-Symmetry nor Y-Symmetry. The "legal orientations" for the standard cells will be limited. (LGL-031)
+Warning: Routing direction of metal layer PO is neither "horizontal" nor "vertical".  PDC checks will not be performed on this layer. (PDC-003)
+PDC app_options settings =========
+	place.legalize.enable_prerouted_net_check: 1
+	place.legalize.num_tracks_for_access_check: 1
+	place.legalize.use_eol_spacing_for_access_check: 0
+	place.legalize.allow_touch_track_for_access_check: 1
+	place.legalize.reduce_conservatism_in_eol_check: 0
+	place.legalize.preroute_shape_merge_distance: 0.0
+	place.legalize.enable_non_preferred_direction_span_check: 0
+
+Layer M1: cached 0 shapes out of 0 total shapes.
+Layer M2: cached 0 shapes out of 0 total shapes.
+Cached 0 vias out of 0 total vias.
+
+check_legality for block design cpu8080 ... 
+Information: Initializing classic cellmap without advanced rules enabled and without PDC enabled
+Information: The following app options are used in cellmap
+        place.legalize.enable_color_aware_placement : false
+        place.legalize.use_nll_query_cm : false
+        place.legalize.enable_advanced_legalizer : false
+        place.legalize.enable_prerouted_net_check : true
+        place.legalize.enable_advanced_prerouted_net_check : false
+        place.legalize.always_continue : true
+        place.legalize.limit_legality_checks : false
+        place.common.pnet_aware_density : 1.0000
+        place.common.pnet_aware_min_width : 0.0000
+        place.common.pnet_aware_layers : {}
+        place.common.use_placement_model : false
+        place.common.enable_advanced_placement_model : true
+        cts.placement.cell_spacing_rule_style : maximum
+Total 0.0295 seconds to build cellmap data
+Information: Creating classic rule checker.
+Warning: Routing direction of metal layer PO is neither "horizontal" nor "vertical".  PDC checks will not be performed on this layer. (PDC-003)
+=====> Processed 327 ref cells (72 fillers) from library
+Warning: Standard cell instance U82 is not placed. (LGL-003)
+Warning: Standard cell instance U442 is not placed. (LGL-003)
+Warning: Standard cell instance U834 is not placed. (LGL-003)
+Warning: Standard cell instance U927 is not placed. (LGL-003)
+Warning: Standard cell instance U1016 is not placed. (LGL-003)
+Note - message 'LGL-003' limit (5) exceeded. Remainder will be suppressed.
+
+
+****************************************
+  Report : Fillers
+  Site   : unit
+****************************************
+
+Filler widths available for different combinations of VT, OD and TPO:
+----------------------------------------------------------------------
+     VT1      VT2      OD1      OD2      TPO   WIDTHS
+                    height   height            sites
+----------------------------------------------------------------------
+  HVTIMP   HVTIMP     none     none     none   1 4 5 7 9 10 14 17 18 34 66
+  RVTIMP   RVTIMP     none     none     none   1 4 5 7 9 10 14 17 18 34 66
+  LVTIMP   LVTIMP     none     none     none   1 4 5 7 9 10 14 17 18 34 66
+----------------------------------------------------------------------
+Smallest non-OD filler width is 1 sites.
+----------------------------------------------------------------------
+
+Checking legality
+Checking cell legality:
+0%....10%....20%....30%....40%....50%....60%....70%....80%....90%....100%
+Sorting rows.
+Checking spacing rule legality.
+0%....10%....20%....30%....40%....50%....60%....70%....80%....90%....100%
+Checking packing rule legality.
+0%....10%....20%....30%....40%....50%....60%....70%....80%....90%....100%
+Checking layer rule legality.
+0%....10%....20%....30%....40%....50%....60%....70%....80%....90%....100%
+
+****************************************
+  Report : Legality
+****************************************
+
+VIOLATIONS BY CATEGORY:
+   MOVABLE  APP-FIXED USER-FIXED  DESCRIPTION
+         0          0          0  Two objects overlap.
+         0          0          0  A cell violates a pnet.
+         0          0          0  A cell is illegal at a site.
+         0          0          0  A cell is not aligned with a site.
+         0          0          0  A cell has an illegal orientation.
+         0          0          0  A cell spacing rule is violated.
+         0          0          0  A layer rule is violated.
+         0          0          0  A cell is in the wrong region.
+         0          0          0  Two cells violate cts margins.
+         0          0          0  Two cells violate coloring.
+
+         0          0          0  TOTAL
+
+TOTAL 0 Violations.
+
+VIOLATIONS BY SUBCATEGORY:
+     MOVABLE  APP-FIXED USER-FIXED  DESCRIPTION
+
+         0          0          0    Two objects overlap.
+           0          0          0    Two cells overlap.
+           0          0          0    Two cells have overlapping keepout margins.
+           0          0          0    A cell overlaps a blockage.
+           0          0          0    A cell keepout margin overlaps a blockage.
+
+         0          0          0    A cell violates a pnet.
+
+         0          0          0    A cell is illegal at a site.
+           0          0          0    A cell violates pin-track alignment rules.
+           0          0          0    A cell is illegal at a site.
+           0          0          0    A cell violates legal index rule.
+           0          0          0    A cell has the wrong variant for its location.
+
+         0          0          0    A cell is not aligned with a site.
+           0          0          0    A cell is not aligned with the base site.
+           0          0          0    A cell is not aligned with an overlaid site.
+
+         0          0          0    A cell has an illegal orientation.
+
+         0          0          0    A cell spacing rule is violated.
+           0          0          0    A spacing rule is violated in a row.
+           0          0          0    A spacing rule is violated between adjacent rows.
+           0          0          0    A cell violates vertical abutment rule.
+           0          0          0    A cell violates metal spacing rule.
+
+         0          0          0    A layer rule is violated.
+           0          0          0    A layer VTH rule is violated.
+           0          0          0    A layer OD rule is violated.
+           0          0          0    A layer OD max-width rule is violated.
+           0          0          0    A layer ALL_OD corner rule is violated.
+           0          0          0    A layer max-vertical-length rule is violated.
+           0          0          0    A layer TPO rule is violated.
+           0          0          0    Filler cell insertion cannot satisfy layer rules.
+
+         0          0          0    A cell is in the wrong region.
+           0          0          0    A cell is outside its hard bound.
+           0          0          0    A cell is in the wrong voltage area.
+           0          0          0    A cell violates an exclusive movebound.
+
+         0          0          0    Two cells violate cts margins.
+
+         0          0          0    Two cells violate coloring.
+
+
+check_legality for block design cpu8080 succeeded!
+
+
+check_legality succeeded.
+
+**************************
+
+**************************************************************************************************
+  Summary : check_legality -cells and -check_distance
+**************************************************************************************************
+      All specified cells in the -cells option are legal.
+
+    -check_distance 3.000000 (row height)
+
+  Above result is based on the check distance 3.000000 row height. It did not include all cells in the design.
+  User can adjust the check distance by -check_distance option.
+**************************************************************************************************
+1
+icc2_shell> check_legality -cells [get_cells tap*]
+[icc2-lic Mon Feb  9 21:10:16 2026] Command 'check_legality' requires licenses
+[icc2-lic Mon Feb  9 21:10:16 2026] Attempting to check-out alternate set of keys directly with queueing
+[icc2-lic Mon Feb  9 21:10:16 2026] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Mon Feb  9 21:10:16 2026] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Mon Feb  9 21:10:16 2026] Sending check-out request for 'ICCompilerII-8' (1) with wait option
+[SCL] 02/09/2026 21:10:16 Checking status for feature ICCompilerII-8
+[SCL] 02/09/2026 21:10:16 PID:597072 Client:synopsys.vit.ac.in Server:27021@14.139.1.126 Checkout succeeded ICCompilerII-8 2023.12
+[icc2-lic Mon Feb  9 21:10:16 2026] Check-out request for 'ICCompilerII-8' with wait option succeeded
+[icc2-lic Mon Feb  9 21:10:16 2026] Sending checkout check request for 'ICCompilerII-8' 
+[icc2-lic Mon Feb  9 21:10:16 2026] Checkout check request for 'ICCompilerII-8' returned 0 
+[icc2-lic Mon Feb  9 21:10:16 2026] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Mon Feb  9 21:10:16 2026] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Mon Feb  9 21:10:16 2026] Sending count request for 'ICCompilerII-8-AdvGeo' 
+[icc2-lic Mon Feb  9 21:10:16 2026] Count request for 'ICCompilerII-8-AdvGeo' returned 1 
+[icc2-lic Mon Feb  9 21:10:16 2026] Sending check-out request for 'ICCompilerII-8-AdvGeo' (1) with wait option
+[SCL] 02/09/2026 21:10:16 Checking status for feature ICCompilerII-8-AdvGeo
+[SCL] 02/09/2026 21:10:16 PID:597072 Client:synopsys.vit.ac.in Server:27021@14.139.1.126 Checkout succeeded ICCompilerII-8-AdvGeo 2023.12
+[icc2-lic Mon Feb  9 21:10:16 2026] Check-out request for 'ICCompilerII-8-AdvGeo' with wait option succeeded
+[icc2-lic Mon Feb  9 21:10:16 2026] Sending checkout check request for 'ICCompilerII-8-AdvGeo' 
+[icc2-lic Mon Feb  9 21:10:16 2026] Checkout check request for 'ICCompilerII-8-AdvGeo' returned 0 
+[icc2-lic Mon Feb  9 21:10:16 2026] Sending count request for 'ICCompilerII-8-AdvGeo' 
+[icc2-lic Mon Feb  9 21:10:16 2026] Count request for 'ICCompilerII-8-AdvGeo' returned 1 
+[icc2-lic Mon Feb  9 21:10:16 2026] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Mon Feb  9 21:10:16 2026] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Mon Feb  9 21:10:16 2026] Sending check-out request for 'ICCompilerII-NX' (1) with wait option
+[SCL] 02/09/2026 21:10:16 Checking status for feature ICCompilerII-NX
+[SCL] 02/09/2026 21:10:16 PID:597072 Client:synopsys.vit.ac.in Server:27021@14.139.1.126 Checkout succeeded ICCompilerII-NX 2023.12
+[icc2-lic Mon Feb  9 21:10:16 2026] Check-out request for 'ICCompilerII-NX' with wait option succeeded
+[icc2-lic Mon Feb  9 21:10:16 2026] Sending checkout check request for 'ICCompilerII-NX' 
+[icc2-lic Mon Feb  9 21:10:16 2026] Checkout check request for 'ICCompilerII-NX' returned 0 
+[icc2-lic Mon Feb  9 21:10:16 2026] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Mon Feb  9 21:10:16 2026] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Mon Feb  9 21:10:16 2026] Sending count request for 'ICCompilerII-NX-AdvGeo' 
+[icc2-lic Mon Feb  9 21:10:16 2026] Count request for 'ICCompilerII-NX-AdvGeo' returned 1 
+[icc2-lic Mon Feb  9 21:10:16 2026] Sending check-out request for 'ICCompilerII-NX-AdvGeo' (1) with wait option
+[SCL] 02/09/2026 21:10:16 Checking status for feature ICCompilerII-NX-AdvGeo
+[SCL] 02/09/2026 21:10:16 PID:597072 Client:synopsys.vit.ac.in Server:27021@14.139.1.126 Checkout succeeded ICCompilerII-NX-AdvGeo 2023.12
+[icc2-lic Mon Feb  9 21:10:16 2026] Check-out request for 'ICCompilerII-NX-AdvGeo' with wait option succeeded
+[icc2-lic Mon Feb  9 21:10:16 2026] Sending checkout check request for 'ICCompilerII-NX-AdvGeo' 
+[icc2-lic Mon Feb  9 21:10:16 2026] Checkout check request for 'ICCompilerII-NX-AdvGeo' returned 0 
+[icc2-lic Mon Feb  9 21:10:16 2026] Sending count request for 'ICCompilerII-NX-AdvGeo' 
+[icc2-lic Mon Feb  9 21:10:16 2026] Count request for 'ICCompilerII-NX-AdvGeo' returned 1 
+[icc2-lic Mon Feb  9 21:10:16 2026] Check-out of alternate set of keys directly with queueing was successful
+
+************************
+
+running check_legality for specific cells specified by -cells option
+Use default 3 row height as check distance. User can adjust the distance by -check_distance option.
+There are 166 cells specified in the -cells list, and total 230 cell(s) will be included in check_legality run.
+
+Warning: Routing direction of metal layer PO is neither "horizontal" nor "vertical".  PDC checks will not be performed on this layer. (PDC-003)
+PDC app_options settings =========
+	place.legalize.enable_prerouted_net_check: 1
+	place.legalize.num_tracks_for_access_check: 1
+	place.legalize.use_eol_spacing_for_access_check: 0
+	place.legalize.allow_touch_track_for_access_check: 1
+	place.legalize.reduce_conservatism_in_eol_check: 0
+	place.legalize.preroute_shape_merge_distance: 0.0
+	place.legalize.enable_non_preferred_direction_span_check: 0
+
+Layer M1: cached 0 shapes out of 0 total shapes.
+Layer M2: cached 0 shapes out of 0 total shapes.
+Cached 0 vias out of 0 total vias.
+
+check_legality for block design cpu8080 ... 
+Information: Initializing classic cellmap without advanced rules enabled and without PDC enabled
+Information: The following app options are used in cellmap
+        place.legalize.enable_color_aware_placement : false
+        place.legalize.use_nll_query_cm : false
+        place.legalize.enable_advanced_legalizer : false
+        place.legalize.enable_prerouted_net_check : true
+        place.legalize.enable_advanced_prerouted_net_check : false
+        place.legalize.always_continue : true
+        place.legalize.limit_legality_checks : false
+        place.common.pnet_aware_density : 1.0000
+        place.common.pnet_aware_min_width : 0.0000
+        place.common.pnet_aware_layers : {}
+        place.common.use_placement_model : false
+        place.common.enable_advanced_placement_model : true
+        cts.placement.cell_spacing_rule_style : maximum
+Total 0.0287 seconds to build cellmap data
+Information: Creating classic rule checker.
+Warning: Routing direction of metal layer PO is neither "horizontal" nor "vertical".  PDC checks will not be performed on this layer. (PDC-003)
+=====> Processed 327 ref cells (72 fillers) from library
+
+
+****************************************
+  Report : Fillers
+  Site   : unit
+****************************************
+
+Filler widths available for different combinations of VT, OD and TPO:
+----------------------------------------------------------------------
+     VT1      VT2      OD1      OD2      TPO   WIDTHS
+                    height   height            sites
+----------------------------------------------------------------------
+  HVTIMP   HVTIMP     none     none     none   1 4 5 7 9 10 14 17 18 34 66
+  RVTIMP   RVTIMP     none     none     none   1 4 5 7 9 10 14 17 18 34 66
+  LVTIMP   LVTIMP     none     none     none   1 4 5 7 9 10 14 17 18 34 66
+----------------------------------------------------------------------
+Smallest non-OD filler width is 1 sites.
+----------------------------------------------------------------------
+
+Checking legality
+Checking cell legality:
+0%....10%....20%....30%....40%....50%....60%....70%....80%....90%....100%
+Sorting rows.
+Checking spacing rule legality.
+0%....10%....20%....30%....40%....50%....60%....70%....80%....90%....100%
+Checking packing rule legality.
+0%....10%....20%....30%....40%....50%....60%....70%....80%....90%....100%
+Checking layer rule legality.
+0%....10%....20%....30%....40%....50%....60%....70%....80%....90%....100%
+
+****************************************
+  Report : Legality
+****************************************
+
+VIOLATIONS BY CATEGORY:
+   MOVABLE  APP-FIXED USER-FIXED  DESCRIPTION
+         0          0          0  Two objects overlap.
+         0          0          0  A cell violates a pnet.
+         0          0          0  A cell is illegal at a site.
+         0          0          0  A cell is not aligned with a site.
+         0          0          0  A cell has an illegal orientation.
+         0          0          0  A cell spacing rule is violated.
+         0          0          0  A layer rule is violated.
+         0          0          0  A cell is in the wrong region.
+         0          0          0  Two cells violate cts margins.
+         0          0          0  Two cells violate coloring.
+
+         0          0          0  TOTAL
+
+TOTAL 0 Violations.
+
+VIOLATIONS BY SUBCATEGORY:
+     MOVABLE  APP-FIXED USER-FIXED  DESCRIPTION
+
+         0          0          0    Two objects overlap.
+           0          0          0    Two cells overlap.
+           0          0          0    Two cells have overlapping keepout margins.
+           0          0          0    A cell overlaps a blockage.
+           0          0          0    A cell keepout margin overlaps a blockage.
+
+         0          0          0    A cell violates a pnet.
+
+         0          0          0    A cell is illegal at a site.
+           0          0          0    A cell violates pin-track alignment rules.
+           0          0          0    A cell is illegal at a site.
+           0          0          0    A cell violates legal index rule.
+           0          0          0    A cell has the wrong variant for its location.
+
+         0          0          0    A cell is not aligned with a site.
+           0          0          0    A cell is not aligned with the base site.
+           0          0          0    A cell is not aligned with an overlaid site.
+
+         0          0          0    A cell has an illegal orientation.
+
+         0          0          0    A cell spacing rule is violated.
+           0          0          0    A spacing rule is violated in a row.
+           0          0          0    A spacing rule is violated between adjacent rows.
+           0          0          0    A cell violates vertical abutment rule.
+           0          0          0    A cell violates metal spacing rule.
+
+         0          0          0    A layer rule is violated.
+           0          0          0    A layer VTH rule is violated.
+           0          0          0    A layer OD rule is violated.
+           0          0          0    A layer OD max-width rule is violated.
+           0          0          0    A layer ALL_OD corner rule is violated.
+           0          0          0    A layer max-vertical-length rule is violated.
+           0          0          0    A layer TPO rule is violated.
+           0          0          0    Filler cell insertion cannot satisfy layer rules.
+
+         0          0          0    A cell is in the wrong region.
+           0          0          0    A cell is outside its hard bound.
+           0          0          0    A cell is in the wrong voltage area.
+           0          0          0    A cell violates an exclusive movebound.
+
+         0          0          0    Two cells violate cts margins.
+
+         0          0          0    Two cells violate coloring.
+
+
+check_legality for block design cpu8080 succeeded!
+
+
+check_legality succeeded.
+
+**************************
+
+**************************************************************************************************
+  Summary : check_legality -cells and -check_distance
+**************************************************************************************************
+      All specified cells in the -cells option are legal.
+
+    -check_distance 3.000000 (row height)
+
+  Above result is based on the check distance 3.000000 row height. It did not include all cells in the design.
+  User can adjust the check distance by -check_distance option.
+**************************************************************************************************
+1
+icc2_shell> 
+icc2_shell> 
+icc2_shell> # -------------------------------------------------
+icc2_shell> # Power Plan script starts
+icc2_shell> # -------------------------------------------------
+icc2_shell> 
+icc2_shell> ## Create the PG nets
+icc2_shell> create_net -power  VDD
+{VDD}
+icc2_shell> create_net -ground VSS
+{VSS}
+icc2_shell> 
+icc2_shell> 
+icc2_shell> ## Making logical connections
+icc2_shell> connect_pg_net -net VDD [get_pins -hierarchical "*/VDD"]
+1
+icc2_shell> connect_pg_net -net VSS [get_pins -hierarchical "*/VSS"]
+1
+icc2_shell> 
+icc2_shell> 
+icc2_shell> ## Setting up the attribute for TIE cells
+icc2_shell> set_attribute [get_lib_cells */*TIE*] dont_touch false
+Information: The design specific attribute override for lib_cell 'saed14hvt_base_frame_timing:SAEDHVT14_TIE0_PV1ECO_1.timing' is set in the current block 'cpu8080', because the actual library setting may not be overwritten. (ATTR-12)
+Information: The design specific attribute override for lib_cell 'saed14hvt_base_frame_timing:SAEDHVT14_TIE1_PV1ECO_1.timing' is set in the current block 'cpu8080', because the actual library setting may not be overwritten. (ATTR-12)
+Information: The design specific attribute override for lib_cell 'saed14hvt_base_frame_timing:SAEDHVT14_TIEDIN_PV1ECO_6.timing' is set in the current block 'cpu8080', because the actual library setting may not be overwritten. (ATTR-12)
+Information: The design specific attribute override for lib_cell 'saed14hvt_base_frame_timing:SAEDHVT14_TIE0_4.timing' is set in the current block 'cpu8080', because the actual library setting may not be overwritten. (ATTR-12)
+Information: The design specific attribute override for lib_cell 'saed14hvt_base_frame_timing:SAEDHVT14_TIE0_V1_2.timing' is set in the current block 'cpu8080', because the actual library setting may not be overwritten. (ATTR-12)
+Information: The design specific attribute override for lib_cell 'saed14hvt_base_frame_timing:SAEDHVT14_TIE1_4.timing' is set in the current block 'cpu8080', because the actual library setting may not be overwritten. (ATTR-12)
+Information: The design specific attribute override for lib_cell 'saed14hvt_base_frame_timing:SAEDHVT14_TIE1_V1_2.timing' is set in the current block 'cpu8080', because the actual library setting may not be overwritten. (ATTR-12)
+Information: The design specific attribute override for lib_cell 'saed14hvt_base_frame_timing:SAEDHVT14_TIE1_V1ECO_1.timing' is set in the current block 'cpu8080', because the actual library setting may not be overwritten. (ATTR-12)
+Information: The design specific attribute override for lib_cell 'saed14hvt_base_frame_timing:SAEDHVT14_TIEDIN_4.timing' is set in the current block 'cpu8080', because the actual library setting may not be overwritten. (ATTR-12)
+Information: The design specific attribute override for lib_cell 'saed14rvt_base_frame_timing:SAEDRVT14_TIE0_PV1ECO_1.timing' is set in the current block 'cpu8080', because the actual library setting may not be overwritten. (ATTR-12)
+{saed14hvt_base_frame_timing/SAEDHVT14_TIE0_PV1ECO_1 saed14hvt_base_frame_timing/SAEDHVT14_TIE1_PV1ECO_1 saed14hvt_base_frame_timing/SAEDHVT14_TIEDIN_PV1ECO_6 saed14hvt_base_frame_timing/SAEDHVT14_TIE0_4 saed14hvt_base_frame_timing/SAEDHVT14_TIE0_V1_2 saed14hvt_base_frame_timing/SAEDHVT14_TIE1_4 saed14hvt_base_frame_timing/SAEDHVT14_TIE1_V1_2 saed14hvt_base_frame_timing/SAEDHVT14_TIE1_V1ECO_1 saed14hvt_base_frame_timing/SAEDHVT14_TIEDIN_4 saed14rvt_base_frame_timing/SAEDRVT14_TIE0_PV1ECO_1 saed14rvt_base_frame_timing/SAEDRVT14_TIE1_PV1ECO_1 saed14rvt_base_frame_timing/SAEDRVT14_TIEDIN_PV1ECO_6 saed14rvt_base_frame_timing/SAEDRVT14_TIE0_4 saed14rvt_base_frame_timing/SAEDRVT14_TIE0_V1_2 saed14rvt_base_frame_timing/SAEDRVT14_TIE1_4 saed14rvt_base_frame_timing/SAEDRVT14_TIE1_V1_2 saed14rvt_base_frame_timing/SAEDRVT14_TIE1_V1ECO_1 saed14rvt_base_frame_timing/SAEDRVT14_TIEDIN_4 saed14lvt_base_frame_timing/SAEDLVT14_TIE0_PV1ECO_1 saed14lvt_base_frame_timing/SAEDLVT14_TIE1_PV1ECO_1 saed14lvt_base_frame_timing/SAEDLVT14_TIEDIN_PV1ECO_6 saed14lvt_base_frame_timing/SAEDLVT14_TIE0_4 saed14lvt_base_frame_timing/SAEDLVT14_TIE0_V1_2 saed14lvt_base_frame_timing/SAEDLVT14_TIE1_4 saed14lvt_base_frame_timing/SAEDLVT14_TIE1_V1_2 saed14lvt_base_frame_timing/SAEDLVT14_TIE1_V1ECO_1 saed14lvt_base_frame_timing/SAEDLVT14_TIEDIN_4}
+icc2_shell> set_lib_cell_purpose -include optimization [get_lib_cells */*TIE*]
+Information: The command 'set_lib_cell_purpose' cleared the undo history. (UNDO-016)
+Information: The design specific attribute override for lib_cell 'saed14hvt_base_frame_timing:SAEDHVT14_TIE0_PV1ECO_1.timing' is set in the current block 'cpu8080', because the actual library setting may not be overwritten. (ATTR-12)
+Information: The design specific attribute override for lib_cell 'saed14hvt_base_frame_timing:SAEDHVT14_TIE1_PV1ECO_1.timing' is set in the current block 'cpu8080', because the actual library setting may not be overwritten. (ATTR-12)
+Information: The design specific attribute override for lib_cell 'saed14hvt_base_frame_timing:SAEDHVT14_TIEDIN_PV1ECO_6.timing' is set in the current block 'cpu8080', because the actual library setting may not be overwritten. (ATTR-12)
+Information: The design specific attribute override for lib_cell 'saed14hvt_base_frame_timing:SAEDHVT14_TIE0_4.timing' is set in the current block 'cpu8080', because the actual library setting may not be overwritten. (ATTR-12)
+Information: The design specific attribute override for lib_cell 'saed14hvt_base_frame_timing:SAEDHVT14_TIE0_V1_2.timing' is set in the current block 'cpu8080', because the actual library setting may not be overwritten. (ATTR-12)
+Information: The design specific attribute override for lib_cell 'saed14hvt_base_frame_timing:SAEDHVT14_TIE1_4.timing' is set in the current block 'cpu8080', because the actual library setting may not be overwritten. (ATTR-12)
+Information: The design specific attribute override for lib_cell 'saed14hvt_base_frame_timing:SAEDHVT14_TIE1_V1_2.timing' is set in the current block 'cpu8080', because the actual library setting may not be overwritten. (ATTR-12)
+Information: The design specific attribute override for lib_cell 'saed14hvt_base_frame_timing:SAEDHVT14_TIE1_V1ECO_1.timing' is set in the current block 'cpu8080', because the actual library setting may not be overwritten. (ATTR-12)
+Information: The design specific attribute override for lib_cell 'saed14hvt_base_frame_timing:SAEDHVT14_TIEDIN_4.timing' is set in the current block 'cpu8080', because the actual library setting may not be overwritten. (ATTR-12)
+Information: The design specific attribute override for lib_cell 'saed14rvt_base_frame_timing:SAEDRVT14_TIE0_PV1ECO_1.timing' is set in the current block 'cpu8080', because the actual library setting may not be overwritten. (ATTR-12)
+1
+icc2_shell> 
+icc2_shell> 
+icc2_shell> ## Creating PG rails (Top-level mesh)
+icc2_shell> create_pg_mesh_pattern P_top_two \
+?   -layers { \
+?     { {horizontal_layer: M9} {width: 0.12} {spacing: interleaving} {pitch: 4.8} {offset: 1.6} {trim: true} } \
+?     { {vertical_layer:   M8} {width: 0.12} {spacing: interleaving} {pitch: 4.8} {offset: 1.6} {trim: true} } \
+?   }
+Successfully create mesh pattern P_top_two.
+1
+icc2_shell> 
+icc2_shell> set_pg_strategy S_default_vddvss \
+?   -core \
+?   -pattern { {name: P_top_two} {nets: {VSS VDD}} } \
+?   -extension { {stop: design_boundary_and_generate_pin} }
+Successfully set PG strategy S_default_vddvss.
+icc2_shell> 
+icc2_shell> compile_pg -strategies {S_default_vddvss}
+[icc2-lic Mon Feb  9 21:10:16 2026] Command 'compile_pg' requires licenses
+[icc2-lic Mon Feb  9 21:10:16 2026] Attempting to check-out alternate set of keys directly with queueing
+[icc2-lic Mon Feb  9 21:10:16 2026] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Mon Feb  9 21:10:16 2026] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Mon Feb  9 21:10:16 2026] Sending check-out request for 'ICCompilerII-8' (1) with wait option
+[SCL] 02/09/2026 21:10:16 Checking status for feature ICCompilerII-8
+[SCL] 02/09/2026 21:10:16 PID:597072 Client:synopsys.vit.ac.in Server:27021@14.139.1.126 Checkout succeeded ICCompilerII-8 2023.12
+[icc2-lic Mon Feb  9 21:10:16 2026] Check-out request for 'ICCompilerII-8' with wait option succeeded
+[icc2-lic Mon Feb  9 21:10:16 2026] Sending checkout check request for 'ICCompilerII-8' 
+[icc2-lic Mon Feb  9 21:10:16 2026] Checkout check request for 'ICCompilerII-8' returned 0 
+[icc2-lic Mon Feb  9 21:10:16 2026] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Mon Feb  9 21:10:16 2026] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Mon Feb  9 21:10:16 2026] Sending count request for 'ICCompilerII-8-AdvGeo' 
+[icc2-lic Mon Feb  9 21:10:16 2026] Count request for 'ICCompilerII-8-AdvGeo' returned 1 
+[icc2-lic Mon Feb  9 21:10:16 2026] Sending check-out request for 'ICCompilerII-8-AdvGeo' (1) with wait option
+[SCL] 02/09/2026 21:10:16 Checking status for feature ICCompilerII-8-AdvGeo
+[SCL] 02/09/2026 21:10:16 PID:597072 Client:synopsys.vit.ac.in Server:27021@14.139.1.126 Checkout succeeded ICCompilerII-8-AdvGeo 2023.12
+[icc2-lic Mon Feb  9 21:10:16 2026] Check-out request for 'ICCompilerII-8-AdvGeo' with wait option succeeded
+[icc2-lic Mon Feb  9 21:10:16 2026] Sending checkout check request for 'ICCompilerII-8-AdvGeo' 
+[icc2-lic Mon Feb  9 21:10:16 2026] Checkout check request for 'ICCompilerII-8-AdvGeo' returned 0 
+[icc2-lic Mon Feb  9 21:10:16 2026] Sending count request for 'ICCompilerII-8-AdvGeo' 
+[icc2-lic Mon Feb  9 21:10:16 2026] Count request for 'ICCompilerII-8-AdvGeo' returned 1 
+[icc2-lic Mon Feb  9 21:10:16 2026] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Mon Feb  9 21:10:16 2026] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Mon Feb  9 21:10:16 2026] Sending check-out request for 'ICCompilerII-NX' (1) with wait option
+[SCL] 02/09/2026 21:10:16 Checking status for feature ICCompilerII-NX
+[SCL] 02/09/2026 21:10:16 PID:597072 Client:synopsys.vit.ac.in Server:27021@14.139.1.126 Checkout succeeded ICCompilerII-NX 2023.12
+[icc2-lic Mon Feb  9 21:10:16 2026] Check-out request for 'ICCompilerII-NX' with wait option succeeded
+[icc2-lic Mon Feb  9 21:10:16 2026] Sending checkout check request for 'ICCompilerII-NX' 
+[icc2-lic Mon Feb  9 21:10:16 2026] Checkout check request for 'ICCompilerII-NX' returned 0 
+[icc2-lic Mon Feb  9 21:10:16 2026] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Mon Feb  9 21:10:16 2026] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Mon Feb  9 21:10:16 2026] Sending count request for 'ICCompilerII-NX-AdvGeo' 
+[icc2-lic Mon Feb  9 21:10:16 2026] Count request for 'ICCompilerII-NX-AdvGeo' returned 1 
+[icc2-lic Mon Feb  9 21:10:16 2026] Sending check-out request for 'ICCompilerII-NX-AdvGeo' (1) with wait option
+[SCL] 02/09/2026 21:10:16 Checking status for feature ICCompilerII-NX-AdvGeo
+[SCL] 02/09/2026 21:10:16 PID:597072 Client:synopsys.vit.ac.in Server:27021@14.139.1.126 Checkout succeeded ICCompilerII-NX-AdvGeo 2023.12
+[icc2-lic Mon Feb  9 21:10:16 2026] Check-out request for 'ICCompilerII-NX-AdvGeo' with wait option succeeded
+[icc2-lic Mon Feb  9 21:10:16 2026] Sending checkout check request for 'ICCompilerII-NX-AdvGeo' 
+[icc2-lic Mon Feb  9 21:10:16 2026] Checkout check request for 'ICCompilerII-NX-AdvGeo' returned 0 
+[icc2-lic Mon Feb  9 21:10:16 2026] Sending count request for 'ICCompilerII-NX-AdvGeo' 
+[icc2-lic Mon Feb  9 21:10:16 2026] Count request for 'ICCompilerII-NX-AdvGeo' returned 1 
+[icc2-lic Mon Feb  9 21:10:16 2026] Check-out of alternate set of keys directly with queueing was successful
+Sanity check for inputs.
+No strategy-level via rule is specified, the default rule will be applied.
+Automatic PG net connection through connect_pg_net is disabled.
+Updating PG strategies.
+Updating strategy S_default_vddvss.
+Loading library and design information.
+Number of Standard Cells: 0
+Number of Hard Macros: 0
+Number of Pads: 0
+Creating straps and vias in power plan.
+Creating wire shapes for strategies S_default_vddvss .
+Creating wire shapes runtime: 0 seconds
+Blockage cutting and DRC fixing for wire shapes for strategies S_default_vddvss .
+Check and fix DRC for 42 wires for strategy S_default_vddvss.
+Number of threads: 4
+Number of partitions: 2
+Direction of partitions: vertical
+Number of wires: 21
+Checking DRC for 21 wires:5% 15% 25% 35% 45% 55% 65% 75% 85% 95% 100%
+Number of threads: 4
+Number of partitions: 2
+Direction of partitions: horizontal
+Number of wires: 21
+Checking DRC for 21 wires:15% 25% 35% 45% 55% 65% 75% 85% 95% 100%
+Creating 42 wires after DRC fixing.
+Wire DRC checking runtime 0.00 seconds.
+Creating via shapes for strategies S_default_vddvss .
+Number of threads: 4
+Working on strategy S_default_vddvss.
+Number of detected intersections: 221
+Total runtime of via shapes creation: 0 seconds
+Check and fix DRC for 221 stacked vias for strategy S_default_vddvss.
+Number of threads: 4
+Number of partitions: 2
+Direction of partitions: horizontal
+Number of vias: 221
+Checking DRC for 221 stacked vias:5% 10% 15% 20% 25% 30% 35% 40% 45% 50% 55% 60% 65% 70% 75% 80% 85% 90% 95% 100%
+Runtime of via DRC checking for strategy S_default_vddvss: 0.00 seconds.
+Creating via connection between strategies and existing shapes.
+Via DRC checking runtime 0.00 seconds.
+via connection runtime: 0 seconds.
+Removing dangling/floating wire/vias after DRC check.
+Start iteration 1:
+Checking potential dangling/floating power plan wires.
+Checking dangling/floating vias inside strategy S_default_vddvss.
+Checking 221 stacked vias:0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100%
+Finish removing all dangling or floating wires and vias.
+Commiting wires and vias.
+Committing wires takes 0.00 seconds.
+Committing vias takes 0.00 seconds.
+Committed 126 wires.
+Committed 221 vias.
+Committed 0 wires for via creation.
+Created 84 pins at design boundary.
+Overall PG creation runtime: 0 seconds.
+Successfully compiled PG.
+Overall runtime: 0 seconds.
+1
+icc2_shell> 
+icc2_shell> 
+icc2_shell> ## Creating standard cell rails
+icc2_shell> create_pg_std_cell_conn_pattern std_rail_conn1 \
+?   -rail_width 0.094 \
+?   -layers M1
+Successfully create standard cell rail pattern std_rail_conn1.
+icc2_shell> 
+icc2_shell> set_pg_strategy std_rail_1 \
+?   -pattern { {name: std_rail_conn1} {nets: "VDD VSS"} } \
+?   -core
+Successfully set PG strategy std_rail_1.
+icc2_shell> 
+icc2_shell> compile_pg -strategies std_rail_1
+[icc2-lic Mon Feb  9 21:10:16 2026] Command 'compile_pg' requires licenses
+[icc2-lic Mon Feb  9 21:10:16 2026] Attempting to check-out alternate set of keys directly with queueing
+[icc2-lic Mon Feb  9 21:10:16 2026] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Mon Feb  9 21:10:16 2026] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Mon Feb  9 21:10:16 2026] Sending check-out request for 'ICCompilerII-8' (1) with wait option
+[SCL] 02/09/2026 21:10:16 Checking status for feature ICCompilerII-8
+[SCL] 02/09/2026 21:10:16 PID:597072 Client:synopsys.vit.ac.in Server:27021@14.139.1.126 Checkout succeeded ICCompilerII-8 2023.12
+[icc2-lic Mon Feb  9 21:10:16 2026] Check-out request for 'ICCompilerII-8' with wait option succeeded
+[icc2-lic Mon Feb  9 21:10:16 2026] Sending checkout check request for 'ICCompilerII-8' 
+[icc2-lic Mon Feb  9 21:10:16 2026] Checkout check request for 'ICCompilerII-8' returned 0 
+[icc2-lic Mon Feb  9 21:10:16 2026] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Mon Feb  9 21:10:16 2026] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Mon Feb  9 21:10:16 2026] Sending count request for 'ICCompilerII-8-AdvGeo' 
+[icc2-lic Mon Feb  9 21:10:16 2026] Count request for 'ICCompilerII-8-AdvGeo' returned 1 
+[icc2-lic Mon Feb  9 21:10:16 2026] Sending check-out request for 'ICCompilerII-8-AdvGeo' (1) with wait option
+[SCL] 02/09/2026 21:10:16 Checking status for feature ICCompilerII-8-AdvGeo
+[SCL] 02/09/2026 21:10:16 PID:597072 Client:synopsys.vit.ac.in Server:27021@14.139.1.126 Checkout succeeded ICCompilerII-8-AdvGeo 2023.12
+[icc2-lic Mon Feb  9 21:10:16 2026] Check-out request for 'ICCompilerII-8-AdvGeo' with wait option succeeded
+[icc2-lic Mon Feb  9 21:10:16 2026] Sending checkout check request for 'ICCompilerII-8-AdvGeo' 
+[icc2-lic Mon Feb  9 21:10:16 2026] Checkout check request for 'ICCompilerII-8-AdvGeo' returned 0 
+[icc2-lic Mon Feb  9 21:10:16 2026] Sending count request for 'ICCompilerII-8-AdvGeo' 
+[icc2-lic Mon Feb  9 21:10:16 2026] Count request for 'ICCompilerII-8-AdvGeo' returned 1 
+[icc2-lic Mon Feb  9 21:10:16 2026] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Mon Feb  9 21:10:16 2026] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Mon Feb  9 21:10:16 2026] Sending check-out request for 'ICCompilerII-NX' (1) with wait option
+[SCL] 02/09/2026 21:10:16 Checking status for feature ICCompilerII-NX
+[SCL] 02/09/2026 21:10:16 PID:597072 Client:synopsys.vit.ac.in Server:27021@14.139.1.126 Checkout succeeded ICCompilerII-NX 2023.12
+[icc2-lic Mon Feb  9 21:10:16 2026] Check-out request for 'ICCompilerII-NX' with wait option succeeded
+[icc2-lic Mon Feb  9 21:10:16 2026] Sending checkout check request for 'ICCompilerII-NX' 
+[icc2-lic Mon Feb  9 21:10:16 2026] Checkout check request for 'ICCompilerII-NX' returned 0 
+[icc2-lic Mon Feb  9 21:10:16 2026] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Mon Feb  9 21:10:16 2026] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Mon Feb  9 21:10:16 2026] Sending count request for 'ICCompilerII-NX-AdvGeo' 
+[icc2-lic Mon Feb  9 21:10:16 2026] Count request for 'ICCompilerII-NX-AdvGeo' returned 1 
+[icc2-lic Mon Feb  9 21:10:16 2026] Sending check-out request for 'ICCompilerII-NX-AdvGeo' (1) with wait option
+[SCL] 02/09/2026 21:10:16 Checking status for feature ICCompilerII-NX-AdvGeo
+[SCL] 02/09/2026 21:10:16 PID:597072 Client:synopsys.vit.ac.in Server:27021@14.139.1.126 Checkout succeeded ICCompilerII-NX-AdvGeo 2023.12
+[icc2-lic Mon Feb  9 21:10:16 2026] Check-out request for 'ICCompilerII-NX-AdvGeo' with wait option succeeded
+[icc2-lic Mon Feb  9 21:10:16 2026] Sending checkout check request for 'ICCompilerII-NX-AdvGeo' 
+[icc2-lic Mon Feb  9 21:10:16 2026] Checkout check request for 'ICCompilerII-NX-AdvGeo' returned 0 
+[icc2-lic Mon Feb  9 21:10:16 2026] Sending count request for 'ICCompilerII-NX-AdvGeo' 
+[icc2-lic Mon Feb  9 21:10:16 2026] Count request for 'ICCompilerII-NX-AdvGeo' returned 1 
+[icc2-lic Mon Feb  9 21:10:16 2026] Check-out of alternate set of keys directly with queueing was successful
+Sanity check for inputs.
+No strategy-level via rule is specified, the default rule will be applied.
+Automatic PG net connection through connect_pg_net is disabled.
+Updating PG strategies.
+Updating strategy std_rail_1.
+Loading library and design information.
+Number of Standard Cells: 0
+Number of Hard Macros: 0
+Number of Pads: 0
+Creating standard cell rails.
+Creating standard cell rails for strategy std_rail_1.
+DRC checking and fixing for standard cell rail strategy std_rail_1.
+Number of threads: 4
+Number of partitions: 8
+Direction of partitions: horizontal
+Number of wires: 86
+Checking DRC for 86 wires:10% 15% 20% 25% 30% 35% 40% 45% 50% 55% 60% 65% 70% 75% 80% 85% 90% 95% 100%
+Creating 86 wires after DRC fixing.
+Wire DRC checking runtime 0.00 seconds.
+Creating via connection between strategies and existing shapes.
+Check and fix DRCs for 903 stacked vias.
+Number of threads: 4
+Number of partitions: 8
+Direction of partitions: horizontal
+Number of vias: 903
+Checking DRC for 903 stacked vias:5% 10% 15% 20% 25% 30% 35% 40% 45% 50% 55% 60% 65% 70% 75% 80% 85% 90% 95% 100%
+Via DRC checking runtime 0.00 seconds.
+via connection runtime: 0 seconds.
+Removing dangling/floating wire/vias after DRC check.
+Start iteration 1:
+Checking potential dangling/floating power plan wires.
+Checking dangling/floating vias between strategies and existing shapes.
+Checking 903 stacked vias:0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100%
+Finish removing all dangling or floating wires and vias.
+Commiting wires and vias.
+Committing wires takes 0.00 seconds.
+Committing vias takes 0.00 seconds.
+Committed 86 wires.
+Committed 6321 vias.
+Committed 3612 wires for via creation.
+Overall PG creation runtime: 0 seconds.
+Successfully compiled PG.
+Overall runtime: 0 seconds.
+1
+icc2_shell> 
+icc2_shell> 
+icc2_shell> ## Creation of vias between rails and PG straps
+icc2_shell> # create_pg_vias -nets {VDD VSS} -from_layers M1 -to_layers M9 -drc no_check
+icc2_shell> 
+icc2_shell> 
+icc2_shell> ## Check physical connectivity of PG nets
+icc2_shell> check_pg_connectivity
+Checking secondary net through power switch is enabled. 
+Secondary net will be checked together from primary net. They will be treated as the same net
+Primary Net : VDD    Secondary Net:
+Primary Net : VSS    Secondary Net:
+Loading cell instances...
+Number of Standard Cells: 3878
+Number of Macro Cells: 0
+Number of IO Pad Cells: 0
+Number of Blocks: 0
+Loading P/G wires and vias...
+Number of VDD Wires: 1783
+Number of VDD Vias: 3110
+Number of VDD Terminals: 40
+**************Verify net VDD connectivity*****************
+  Number of floating wires: 0
+  Number of floating vias: 0
+  Number of floating std cells: 3202
+  Number of floating hard macros: 0
+  Number of floating I/O pads: 0
+  Number of floating terminals: 0
+  Number of floating hierarchical blocks: 0
+************************************************************
+Loading cell instances...
+Loading P/G wires and vias...
+Number of VSS Wires: 1957
+Number of VSS Vias: 3432
+Number of VSS Terminals: 44
+**************Verify net VSS connectivity*****************
+  Number of floating wires: 0
+  Number of floating vias: 0
+  Number of floating std cells: 3202
+  Number of floating hard macros: 0
+  Number of floating I/O pads: 0
+  Number of floating terminals: 0
+  Number of floating hierarchical blocks: 0
+************************************************************
+Overall runtime: 0 seconds.
+icc2_shell> 
+icc2_shell> 
+icc2_shell> ## Check for PG DRC errors
+icc2_shell> check_pg_drc
+Command check_pg_drc started  at Mon Feb  9 21:10:22 2026
+Command check_pg_drc finished at Mon Feb  9 21:10:22 2026
+CPU usage for check_pg_drc: 0.09 seconds ( 0.00 hours)
+Elapsed time for check_pg_drc: 0.03 seconds ( 0.00 hours)
+No errors found.
+icc2_shell> s[Ksave_block -as power_plan
+Information: Saving 'lib:cpu8080.design' to 'lib:power_plan.design'. (DES-028)
+1
+icc2_shell> save_lib 
+Saving library 'lib'
+1
+icc2_shell> clo[K[K[Kexi[K[K[Kclose_lib 
+Closing library 'lib'
+NEX: clear MLVR predict values 
+1
+icc2_shell> exit
+Maximum memory usage for this session: 1626.61 MB
+Maximum memory usage for this session including child processes: 1626.61 MB
+CPU usage for this session:     18 seconds (  0.00 hours)
+Elapsed time for this session:    105 seconds (  0.03 hours)
+Thank you for using IC Compiler II.
+[SCL] 02/09/2026 21:11:08 PID:597072 Client:synopsys.vit.ac.in checkin ICCompilerII-8 
+[SCL] 02/09/2026 21:11:08 PID:597072 Client:synopsys.vit.ac.in checkin ICCompilerII-8-AdvGeo 
+[SCL] 02/09/2026 21:11:08 PID:597072 Client:synopsys.vit.ac.in checkin ICCompilerII-NX 
+[SCL] 02/09/2026 21:11:08 PID:597072 Client:synopsys.vit.ac.in checkin ICCompilerII-NX-AdvGeo 
+[SCL] 02/09/2026 21:11:08 PID:597072 Client:synopsys.vit.ac.in checkin (null) 

@@ -1,0 +1,1999 @@
+Running PRESTO HDLC
+Compiling source file ./rtl/cpu8080.v
+Warning:  ./rtl/cpu8080.v:278: the undeclared symbol 'aluzout' assumed to have the default net type, which is 'wire'. (VER-936)
+Warning:  ./rtl/cpu8080.v:278: the undeclared symbol 'alusout' assumed to have the default net type, which is 'wire'. (VER-936)
+Presto compilation completed successfully.
+Running PRESTO HDLC
+
+Statistics for case statements in always block at line 281 in file
+	'./rtl/cpu8080.v'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|           296            |    auto/auto     |
+|           348            |    auto/auto     |
+|           352            |     no/auto      |
+|           792            |    auto/auto     |
+|           798            |    auto/auto     |
+|           894            |    auto/auto     |
+|           940            |    auto/auto     |
+|           978            |    auto/auto     |
+|           1172           |    auto/auto     |
+===============================================
+
+Statistics for case statements in always block at line 1450 in file
+	'./rtl/cpu8080.v'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|           1450           |    auto/auto     |
+===============================================
+
+Inferred memory devices in process
+	in routine cpu8080 line 281 in file
+		'./rtl/cpu8080.v'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|     writeio_reg     | Flip-flop |   1   |  N  | N  | N  | N  | N  | N  | N  |
+|       ei_reg        | Flip-flop |   1   |  N  | N  | N  | N  | N  | N  | N  |
+|     parity_reg      | Flip-flop |   1   |  N  | N  | N  | N  | N  | N  | N  |
+|     dataeno_reg     | Flip-flop |   1   |  N  | N  | N  | N  | N  | N  | N  |
+|     regfil_reg      | Flip-flop |  64   |  Y  | N  | N  | N  | N  | N  | N  |
+|       pc_reg        | Flip-flop |  16   |  Y  | N  | N  | N  | N  | N  | N  |
+|      addr_reg       | Flip-flop |  16   |  Y  | N  | N  | N  | N  | N  | N  |
+|      inta_reg       | Flip-flop |   1   |  N  | N  | N  | N  | N  | N  | N  |
+|     intcyc_reg      | Flip-flop |   1   |  N  | N  | N  | N  | N  | N  | N  |
+|     readmem_reg     | Flip-flop |   1   |  N  | N  | N  | N  | N  | N  | N  |
+|     readio_reg      | Flip-flop |   1   |  N  | N  | N  | N  | N  | N  | N  |
+|      zero_reg       | Flip-flop |   1   |  N  | N  | N  | N  | N  | N  | N  |
+|     opcode_reg      | Flip-flop |   8   |  Y  | N  | N  | N  | N  | N  | N  |
+|      state_reg      | Flip-flop |   6   |  Y  | N  | N  | N  | N  | N  | N  |
+|    raddrhold_reg    | Flip-flop |  16   |  Y  | N  | N  | N  | N  | N  | N  |
+|     alusel_reg      | Flip-flop |   3   |  Y  | N  | N  | N  | N  | N  | N  |
+|      sign_reg       | Flip-flop |   1   |  N  | N  | N  | N  | N  | N  | N  |
+|      datao_reg      | Flip-flop |   8   |  Y  | N  | N  | N  | N  | N  | N  |
+|   rdatahold2_reg    | Flip-flop |   8   |  Y  | N  | N  | N  | N  | N  | N  |
+|    rdatahold_reg    | Flip-flop |   8   |  Y  | N  | N  | N  | N  | N  | N  |
+|     aluoprb_reg     | Flip-flop |   8   |  Y  | N  | N  | N  | N  | N  | N  |
+|     alucin_reg      | Flip-flop |   1   |  N  | N  | N  | N  | N  | N  | N  |
+|    statesel_reg     | Flip-flop |   6   |  Y  | N  | N  | N  | N  | N  | N  |
+|    waddrhold_reg    | Flip-flop |  16   |  Y  | N  | N  | N  | N  | N  | N  |
+|     popdes_reg      | Flip-flop |   2   |  Y  | N  | N  | N  | N  | N  | N  |
+|      regd_reg       | Flip-flop |   3   |  Y  | N  | N  | N  | N  | N  | N  |
+|   wdatahold2_reg    | Flip-flop |   8   |  Y  | N  | N  | N  | N  | N  | N  |
+|    wdatahold_reg    | Flip-flop |   8   |  Y  | N  | N  | N  | N  | N  | N  |
+|     aluopra_reg     | Flip-flop |   8   |  Y  | N  | N  | N  | N  | N  | N  |
+|     auxcar_reg      | Flip-flop |   1   |  N  | N  | N  | N  | N  | N  | N  |
+|      carry_reg      | Flip-flop |   1   |  N  | N  | N  | N  | N  | N  | N  |
+|       sp_reg        | Flip-flop |  16   |  Y  | N  | N  | N  | N  | N  | N  |
+|      eienb_reg      | Flip-flop |   1   |  N  | N  | N  | N  | N  | N  | N  |
+|    writemem_reg     | Flip-flop |   1   |  N  | N  | N  | N  | N  | N  | N  |
+===============================================================================
+
+Inferred tri-state devices in process
+	in routine cpu8080 line 1441 in file
+		'./rtl/cpu8080.v'.
+============================================
+| Register Name |       Type       | Width |
+============================================
+|   data_tri    | Tri-State Buffer |   8   |
+============================================
+Statistics for MUX_OPs
+======================================================
+| block name/line  | Inputs | Outputs | # sel inputs |
+======================================================
+|   cpu8080/753    |   8    |    8    |      3       |
+|   cpu8080/405    |   8    |    8    |      3       |
+======================================================
+Presto compilation completed successfully. (cpu8080)
+Warning: Overwriting design file '/home/userdata/25mvd0154/asic/task_1_logic_syn/cpu8080.db'. (DDB-24)
+Warning: Overwriting design file '/home/userdata/25mvd0154/asic/task_1_logic_syn/cpu8080.db'. (DDB-24)
+Warning: Overwriting design file '/home/userdata/25mvd0154/asic/task_1_logic_syn/cpu8080.db'. (DDB-24)
+Warning: Overwriting design file '/home/userdata/25mvd0154/asic/task_1_logic_syn/cpu8080.db'. (DDB-24)
+Warning: Overwriting design file '/home/userdata/25mvd0154/asic/task_1_logic_syn/cpu8080.db'. (DDB-24)
+Warning: Overwriting design file '/home/userdata/25mvd0154/asic/task_1_logic_syn/cpu8080.db'. (DDB-24)
+Warning: Overwriting design file '/home/userdata/25mvd0154/asic/task_1_logic_syn/cpu8080.db'. (DDB-24)
+Warning: Overwriting design file '/home/userdata/25mvd0154/asic/task_1_logic_syn/cpu8080.db'. (DDB-24)
+Warning: Overwriting design file '/home/userdata/25mvd0154/asic/task_1_logic_syn/cpu8080.db'. (DDB-24)
+Warning: Overwriting design file '/home/userdata/25mvd0154/asic/task_1_logic_syn/cpu8080.db'. (DDB-24)
+Warning: Overwriting design file '/home/userdata/25mvd0154/asic/task_1_logic_syn/cpu8080.db'. (DDB-24)
+Warning: Overwriting design file '/home/userdata/25mvd0154/asic/task_1_logic_syn/cpu8080.db'. (DDB-24)
+Warning: Overwriting design file '/home/userdata/25mvd0154/asic/task_1_logic_syn/cpu8080.db'. (DDB-24)
+Warning: Overwriting design file '/home/userdata/25mvd0154/asic/task_1_logic_syn/cpu8080.db'. (DDB-24)
+Warning: Overwriting design file '/home/userdata/25mvd0154/asic/task_1_logic_syn/cpu8080.db'. (DDB-24)
+Warning: Overwriting design file '/home/userdata/25mvd0154/asic/task_1_logic_syn/cpu8080.db'. (DDB-24)
+Warning: Overwriting design file '/home/userdata/25mvd0154/asic/task_1_logic_syn/cpu8080.db'. (DDB-24)
+Warning: Overwriting design file '/home/userdata/25mvd0154/asic/task_1_logic_syn/cpu8080.db'. (DDB-24)
+Warning: Overwriting design file '/home/userdata/25mvd0154/asic/task_1_logic_syn/cpu8080.db'. (DDB-24)
+Warning: Overwriting design file '/home/userdata/25mvd0154/asic/task_1_logic_syn/cpu8080.db'. (DDB-24)
+Warning: Overwriting design file '/home/userdata/25mvd0154/asic/task_1_logic_syn/cpu8080.db'. (DDB-24)
+Warning: Overwriting design file '/home/userdata/25mvd0154/asic/task_1_logic_syn/cpu8080.db'. (DDB-24)
+Warning: Overwriting design file '/home/userdata/25mvd0154/asic/task_1_logic_syn/cpu8080.db'. (DDB-24)
+Warning: Overwriting design file '/home/userdata/25mvd0154/asic/task_1_logic_syn/cpu8080.db'. (DDB-24)
+Warning: Overwriting design file '/home/userdata/25mvd0154/asic/task_1_logic_syn/cpu8080.db'. (DDB-24)
+Warning: Overwriting design file '/home/userdata/25mvd0154/asic/task_1_logic_syn/cpu8080.db'. (DDB-24)
+Warning: Overwriting design file '/home/userdata/25mvd0154/asic/task_1_logic_syn/cpu8080.db'. (DDB-24)
+Warning: Overwriting design file '/home/userdata/25mvd0154/asic/task_1_logic_syn/cpu8080.db'. (DDB-24)
+Warning: Overwriting design file '/home/userdata/25mvd0154/asic/task_1_logic_syn/cpu8080.db'. (DDB-24)
+Warning: Overwriting design file '/home/userdata/25mvd0154/asic/task_1_logic_syn/cpu8080.db'. (DDB-24)
+Warning: Overwriting design file '/home/userdata/25mvd0154/asic/task_1_logic_syn/cpu8080.db'. (DDB-24)
+Warning: Overwriting design file '/home/userdata/25mvd0154/asic/task_1_logic_syn/cpu8080.db'. (DDB-24)
+Warning: Overwriting design file '/home/userdata/25mvd0154/asic/task_1_logic_syn/cpu8080.db'. (DDB-24)
+Warning: Overwriting design file '/home/userdata/25mvd0154/asic/task_1_logic_syn/cpu8080.db'. (DDB-24)
+Warning: Overwriting design file '/home/userdata/25mvd0154/asic/task_1_logic_syn/cpu8080.db'. (DDB-24)
+Warning: Overwriting design file '/home/userdata/25mvd0154/asic/task_1_logic_syn/cpu8080.db'. (DDB-24)
+Warning: Overwriting design file '/home/userdata/25mvd0154/asic/task_1_logic_syn/cpu8080.db'. (DDB-24)
+Warning: Overwriting design file '/home/userdata/25mvd0154/asic/task_1_logic_syn/cpu8080.db'. (DDB-24)
+Warning: Overwriting design file '/home/userdata/25mvd0154/asic/task_1_logic_syn/cpu8080.db'. (DDB-24)
+Warning: Overwriting design file '/home/userdata/25mvd0154/asic/task_1_logic_syn/cpu8080.db'. (DDB-24)
+Elaborated 1 design.
+Current design is now 'cpu8080'.
+Current design is 'cpu8080'.
+ 
+****************************************
+check_design summary:
+Version:     V-2023.12-SP4
+Date:        Sat Jan 10 11:50:43 2026
+****************************************
+
+                   Name                                            Total
+--------------------------------------------------------------------------------
+Inputs/Outputs                                                     21
+    Unloaded inputs (LINT-8)                                       12
+    Unconnected ports (LINT-28)                                     9
+
+Cells                                                              73
+    Cells do not drive (LINT-1)                                    68
+    Nets connected to multiple pins on same cell (LINT-33)          5
+
+Nets                                                               16
+    Unloaded nets (LINT-2)                                         16
+
+Tristate                                                            8
+    Single tristate driver drives an input pin (LINT-63)            8
+--------------------------------------------------------------------------------
+
+Warning: In design 'cpu8080', cell 'C7912' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C7913' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C7914' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C7916' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C7928' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C7929' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C7932' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C7935' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C7938' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C7939' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C7940' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C7941' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C7942' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C7943' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C7944' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C7945' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C7946' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C7947' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C7948' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C7949' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C7950' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C7951' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C7952' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C7953' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C7954' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C7955' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C7956' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C7957' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C7958' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C7960' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C7961' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C7962' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C7963' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C7964' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C7999' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C8006' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C8327' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C8338' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C8339' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C8340' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C8341' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C8342' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C8343' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C8344' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C8395' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C8396' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C8439' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C8482' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C8483' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C8484' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C8485' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C8486' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C8487' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C8490' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C8491' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C8492' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C8497' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C8513' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C8514' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C8515' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C8516' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C8517' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C8518' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C8519' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C8520' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C8521' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C8522' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', cell 'C8526' does not drive any nets. (LINT-1)
+Warning: In design 'cpu8080', net 'alu/SYNOPSYS_UNCONNECTED_4' driven by pin 'alu/add_1_root_add_1637_2/SUM[0]' has no loads. (LINT-2)
+Warning: In design 'cpu8080', net 'alu/SYNOPSYS_UNCONNECTED_3' driven by pin 'alu/add_1_root_add_1637_2/SUM[1]' has no loads. (LINT-2)
+Warning: In design 'cpu8080', net 'alu/SYNOPSYS_UNCONNECTED_2' driven by pin 'alu/add_1_root_add_1637_2/SUM[2]' has no loads. (LINT-2)
+Warning: In design 'cpu8080', net 'alu/SYNOPSYS_UNCONNECTED_1' driven by pin 'alu/add_1_root_add_1637_2/SUM[3]' has no loads. (LINT-2)
+Warning: In design 'cpu8080', net 'alu/sub_1642/CI' driven by pin 'alu/sub_1642/CI' has no loads. (LINT-2)
+Warning: In design 'cpu8080', net 'alu/sub_1642/B[8]' driven by pin 'alu/sub_1642/B[8]' has no loads. (LINT-2)
+Warning: In design 'cpu8080', net 'alu/sub_1642/A[8]' driven by pin 'alu/sub_1642/A[8]' has no loads. (LINT-2)
+Warning: In design 'cpu8080', net 'alu/add_1_root_add_1635_2/B[8]' driven by pin 'alu/add_1_root_add_1635_2/B[8]' has no loads. (LINT-2)
+Warning: In design 'cpu8080', net 'alu/add_1_root_add_1635_2/A[8]' driven by pin 'alu/add_1_root_add_1635_2/A[8]' has no loads. (LINT-2)
+Warning: In design 'cpu8080', net 'alu/add_1628/CI' driven by pin 'alu/add_1628/CI' has no loads. (LINT-2)
+Warning: In design 'cpu8080', net 'alu/add_1628/B[8]' driven by pin 'alu/add_1628/B[8]' has no loads. (LINT-2)
+Warning: In design 'cpu8080', net 'alu/add_1628/A[8]' driven by pin 'alu/add_1628/A[8]' has no loads. (LINT-2)
+Warning: In design 'cpu8080', net 'alu/sub_1_root_sub_1649_2/B[8]' driven by pin 'alu/sub_1_root_sub_1649_2/B[8]' has no loads. (LINT-2)
+Warning: In design 'cpu8080', net 'alu/sub_1_root_sub_1649_2/A[8]' driven by pin 'alu/sub_1_root_sub_1649_2/A[8]' has no loads. (LINT-2)
+Warning: In design 'cpu8080', net 'alu/add_1_root_add_1637_2/B[4]' driven by pin 'alu/add_1_root_add_1637_2/B[4]' has no loads. (LINT-2)
+Warning: In design 'cpu8080', net 'alu/add_1_root_add_1637_2/A[4]' driven by pin 'alu/add_1_root_add_1637_2/A[4]' has no loads. (LINT-2)
+Warning: In design 'alu_DW01_add_4', input port 'A[4]' is unloaded. (LINT-8)
+Warning: In design 'alu_DW01_add_4', input port 'B[4]' is unloaded. (LINT-8)
+Warning: In design 'alu_DW01_sub_2', input port 'A[8]' is unloaded. (LINT-8)
+Warning: In design 'alu_DW01_sub_2', input port 'B[8]' is unloaded. (LINT-8)
+Warning: In design 'alu_DW01_add_5', input port 'A[8]' is unloaded. (LINT-8)
+Warning: In design 'alu_DW01_add_5', input port 'B[8]' is unloaded. (LINT-8)
+Warning: In design 'alu_DW01_add_5', input port 'CI' is unloaded. (LINT-8)
+Warning: In design 'alu_DW01_add_6', input port 'A[8]' is unloaded. (LINT-8)
+Warning: In design 'alu_DW01_add_6', input port 'B[8]' is unloaded. (LINT-8)
+Warning: In design 'alu_DW01_sub_3', input port 'A[8]' is unloaded. (LINT-8)
+Warning: In design 'alu_DW01_sub_3', input port 'B[8]' is unloaded. (LINT-8)
+Warning: In design 'alu_DW01_sub_3', input port 'CI' is unloaded. (LINT-8)
+Warning: In design 'alu_DW01_add_4', port 'SUM[3]' is not connected to any nets. (LINT-28)
+Warning: In design 'alu_DW01_add_4', port 'SUM[2]' is not connected to any nets. (LINT-28)
+Warning: In design 'alu_DW01_add_4', port 'SUM[1]' is not connected to any nets. (LINT-28)
+Warning: In design 'alu_DW01_add_4', port 'SUM[0]' is not connected to any nets. (LINT-28)
+Warning: In design 'alu_DW01_add_4', port 'CO' is not connected to any nets. (LINT-28)
+Warning: In design 'alu_DW01_sub_2', port 'CO' is not connected to any nets. (LINT-28)
+Warning: In design 'alu_DW01_add_5', port 'CO' is not connected to any nets. (LINT-28)
+Warning: In design 'alu_DW01_add_6', port 'CO' is not connected to any nets. (LINT-28)
+Warning: In design 'alu_DW01_sub_3', port 'CO' is not connected to any nets. (LINT-28)
+Warning: In design 'alu', the same net is connected to more than one pin on submodule 'add_1_root_add_1637_2'. (LINT-33)
+   Net 'n1' is connected to pins 'A[4]', 'B[4]''.
+Warning: In design 'alu', the same net is connected to more than one pin on submodule 'sub_1_root_sub_1649_2'. (LINT-33)
+   Net 'n1' is connected to pins 'A[8]', 'B[8]''.
+Warning: In design 'alu', the same net is connected to more than one pin on submodule 'add_1628'. (LINT-33)
+   Net 'n1' is connected to pins 'A[8]', 'B[8]'', 'CI'.
+Warning: In design 'alu', the same net is connected to more than one pin on submodule 'add_1_root_add_1635_2'. (LINT-33)
+   Net 'n1' is connected to pins 'A[8]', 'B[8]''.
+Warning: In design 'alu', the same net is connected to more than one pin on submodule 'sub_1642'. (LINT-33)
+   Net 'n1' is connected to pins 'A[8]', 'B[8]'', 'CI'.
+Warning: Net 'data[0]' has a single tri-state driver.  (LINT-63)
+Warning: Net 'data[1]' has a single tri-state driver.  (LINT-63)
+Warning: Net 'data[2]' has a single tri-state driver.  (LINT-63)
+Warning: Net 'data[3]' has a single tri-state driver.  (LINT-63)
+Warning: Net 'data[4]' has a single tri-state driver.  (LINT-63)
+Warning: Net 'data[5]' has a single tri-state driver.  (LINT-63)
+Warning: Net 'data[6]' has a single tri-state driver.  (LINT-63)
+Warning: Net 'data[7]' has a single tri-state driver.  (LINT-63)
+
+  Linking design 'cpu8080'
+  Using the following designs and libraries:
+  --------------------------------------------------------------------------
+  * (7 designs)               /home/userdata/25mvd0154/asic/task_1_logic_syn/cpu8080.db, etc
+  saed14rvt_base_tt0p8v25c (library)
+                              /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_RVT/liberty/nldm/base/saed14rvt_base_tt0p8v25c.db
+  saed14rvt_base_ss0p72v125c (library)
+                              /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_RVT/liberty/nldm/base/saed14rvt_base_ss0p72v125c.db
+  saed14rvt_base_ff0p88vm40c (library)
+                              /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_RVT/liberty/nldm/base/saed14rvt_base_ff0p88vm40c.db
+  saed14hvt_base_tt0p8v25c (library)
+                              /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_HVT/liberty/nldm/base/saed14hvt_base_tt0p8v25c.db
+  saed14hvt_base_ss0p72v125c (library)
+                              /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_HVT/liberty/nldm/base/saed14hvt_base_ss0p72v125c.db
+  saed14hvt_base_ff0p88vm40c (library)
+                              /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_HVT/liberty/nldm/base/saed14hvt_base_ff0p88vm40c.db
+  saed14lvt_base_tt0p8v25c (library)
+                              /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_LVT/liberty/nldm/base/saed14lvt_base_tt0p8v25c.db
+  saed14lvt_base_ss0p72v125c (library)
+                              /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_LVT/liberty/nldm/base/saed14lvt_base_ss0p72v125c.db
+  saed14lvt_base_ff0p88vm40c (library)
+                              /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_LVT/liberty/nldm/base/saed14lvt_base_ff0p88vm40c.db
+  saed14hvt_cg_tt0p8v25c (library)
+                              /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_HVT/liberty/nldm/cg/saed14hvt_cg_tt0p8v25c.db
+  saed14hvt_cg_ss0p72v125c (library)
+                              /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_HVT/liberty/nldm/cg/saed14hvt_cg_ss0p72v125c.db
+  saed14hvt_cg_ff0p88vm40c (library)
+                              /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_HVT/liberty/nldm/cg/saed14hvt_cg_ff0p88vm40c.db
+  saed14rvt_cg_tt0p8v25c (library)
+                              /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_RVT/liberty/nldm/cg/saed14rvt_cg_tt0p8v25c.db
+  saed14rvt_cg_ss0p72v125c (library)
+                              /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_RVT/liberty/nldm/cg/saed14rvt_cg_ss0p72v125c.db
+  saed14rvt_cg_ff0p88vm40c (library)
+                              /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_RVT/liberty/nldm/cg/saed14rvt_cg_ff0p88vm40c.db
+  saed14lvt_cg_tt0p8v25c (library)
+                              /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_LVT/liberty/nldm/cg/saed14lvt_cg_tt0p8v25c.db
+  saed14lvt_cg_ss0p72v125c (library)
+                              /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_LVT/liberty/nldm/cg/saed14lvt_cg_ss0p72v125c.db
+  saed14lvt_cg_ff0p88vm40c (library)
+                              /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_LVT/liberty/nldm/cg/saed14lvt_cg_ff0p88vm40c.db
+  saed14sram_tt0p8v25c (library)
+                              /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_SRAM/liberty/nldm/saed14sram_tt0p8v25c.db
+  saed14sram_ss0p72v125c (library)
+                              /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_SRAM/liberty/nldm/saed14sram_ss0p72v125c.db
+  saed14sram_ff0p88vm40c (library)
+                              /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_SRAM/liberty/nldm/saed14sram_ff0p88vm40c.db
+
+#set sdc_version 2.1
+#reset_design
+#set PERIOD 3.0
+# -----------------------------
+# Percentage-based constraints
+# -----------------------------
+set INPUT_DELAY_PCT    0.30
+set OUTPUT_DELAY_PCT   0.30
+set CLK_LAT_PCT        0.08
+set SRC_LAT_PCT        0.08
+set MIN_IO_PCT         0.08
+set UNCERTAINTY_PCT    0.02
+set MAX_TRANS_PCT      0.10
+set CLK_TRANS_PCT      0.10
+# Derived absolute values
+# -----------------------------
+set INPUT_DELAY     [expr {$INPUT_DELAY_PCT  * $PERIOD}]
+set OUTPUT_DELAY    [expr {$OUTPUT_DELAY_PCT * $PERIOD}]
+set CLOCK_LATENCY   [expr {$CLK_LAT_PCT       * $PERIOD}]
+set SOURCE_LATENCY  [expr {$SRC_LAT_PCT       * $PERIOD}]
+set MIN_IO_DELAY    [expr {$MIN_IO_PCT        * $PERIOD}]
+set CLK_UNCERTAINTY [expr {$UNCERTAINTY_PCT   * $PERIOD}]
+set MAX_TRANSITION  [expr {$MAX_TRANS_PCT     * $PERIOD}]
+set CLK_TRANSITION  [expr {$CLK_TRANS_PCT     * $PERIOD}]
+## CLOCK BASICS
+create_clock -name "clock" -period $PERIOD [get_ports clock]
+set_clock_latency $CLOCK_LATENCY [get_clocks clock]
+set_clock_latency -source $SOURCE_LATENCY [get_clocks clock]
+set_clock_uncertainty 0.3 [get_clocks clock]
+set_clock_transition 0.3 [get_clocks clock]
+## GROUPING
+group_path  -name CLOCK\
+            -to clock\
+            -weight 1
+group_path  -name INPUTS\
+            -through [all_inputs]\
+            -weight 1
+group_path  -name OUTPUTS\
+            -to [all_outputs]\
+            -weight 1
+group_path  -name COMBO\
+            -from [all_inputs]\
+            -to [all_outputs]\
+            -weight 1
+## IN/OUT
+set INPUTPORTS [remove_from_collection [all_inputs] [get_ports clock]]
+set OUTPUTPORTS [all_outputs]
+set_input_delay -clock "clock" -max $INPUT_DELAY $INPUTPORTS
+set_output_delay -clock "clock" -max $OUTPUT_DELAY $OUTPUTPORTS
+set_input_delay -clock "clock" -min $MIN_IO_DELAY $INPUTPORTS
+set_output_delay -clock "clock" -min $MIN_IO_DELAY $OUTPUTPORTS
+## DRC
+set_max_transition $MAX_TRANSITION [current_design]
+Current design is 'cpu8080'.
+set_max_capacitance 100 [current_design]
+Current design is 'cpu8080'.
+set_max_fanout 200 [current_design]
+Current design is 'cpu8080'.
+set REFLIB saed14rvt_base_tt0p8v25c
+set BUFFER "SAEDRVT14_BUF_4"
+set BUF_IN_PIN "A"
+set BUF_OUT_PIN "X"
+set_load [expr 10 * [load_of $REFLIB/$BUFFER/$BUF_IN_PIN]] [all_outputs]
+set_driving_cell -library $REFLIB -lib_cell $BUFFER -pin $BUF_OUT_PIN $INPUTPORTS
+Warning: Design rule attributes from the driving cell will be set on the port 'data[7]'. (UID-401)
+Warning: Design rule attributes from the driving cell will be set on the port 'data[6]'. (UID-401)
+Warning: Design rule attributes from the driving cell will be set on the port 'data[5]'. (UID-401)
+Warning: Design rule attributes from the driving cell will be set on the port 'data[4]'. (UID-401)
+Warning: Design rule attributes from the driving cell will be set on the port 'data[3]'. (UID-401)
+Warning: Design rule attributes from the driving cell will be set on the port 'data[2]'. (UID-401)
+Warning: Design rule attributes from the driving cell will be set on the port 'data[1]'. (UID-401)
+Warning: Design rule attributes from the driving cell will be set on the port 'data[0]'. (UID-401)
+Warning: Design rule attributes from the driving cell will be set on the port 'intr'. (UID-401)
+Warning: Design rule attributes from the driving cell will be set on the port 'waitr'. (UID-401)
+Warning: Design rule attributes from the driving cell will be set on the port 'reset'. (UID-401)
+Information: Updating design information... (UID-85)
+Warning: Design 'cpu8080' contains 1 high-fanout nets. A fanout number of 1000 will be used for delay calculations involving these nets. (TIM-134)
+
+Information: Checking generated_clocks...
+
+Information: Checking loops...
+
+Information: Checking no_input_delay...
+
+Information: Checking unconstrained_endpoints...
+
+Information: Checking pulse_clock_cell_type...
+
+Information: Checking no_driving_cell...
+
+Information: Checking partial_input_delay...
+Using operating conditions 'ss0p72v125c' found in library 'saed14hvt_cg_ss0p72v125c'.
+Using operating conditions 'ff0p88vm40c' found in library 'saed14lvt_base_ff0p88vm40c'.
+Information: Performing power optimization. (PWR-850)
+CPU Load: 197%, Ram Free: 2 GB, Swap Free: 57 GB, Work Disk Free: 692 GB, Tmp Disk Free: 802 GB
+====================================================================================================
+| Flow Information                                                                                 |
+----------------------------------------------------------------------------------------------------
+| Flow         | Design Compiler                                                                   |
+| Command Line | -gate_clock                                                                       |
+====================================================================================================
+| Design Information                                      | Value                                  |
+====================================================================================================
+| Number of Scenarios                                     | 0                                      |
+| Leaf Cell Count                                         | 2745                                   |
+| Number of User Hierarchies                              | 6                                      |
+| Sequential Cell Count                                   | 243                                    |
+| Macro Count                                             | 0                                      |
+| Number of Power Domains                                 | 0                                      |
+| Number of Path Groups                                   | 5                                      |
+| Number of VT Class                                      | 3                                      |
+| Number of Clocks                                        | 1                                      |
+| Number of Dont Touch Cells                              | 1017                                   |
+| Number of Dont Touch Nets                               | 0                                      |
+| Number of Size Only Cells                               | 0                                      |
+| Design with UPF Data                                    | false                                  |
+----------------------------------------------------------------------------------------------------
+| Variables                                               | Value                                  |
+----------------------------------------------------------------------------------------------------
+| set_fix_multiple_port_nets                              | -all -buffer_constants                 |
+====================================================================================================
+
+Information: There are 166 potential problems in your design. Please run 'check_design' for more information. (LINT-99)
+
+
+  Loading target library 'saed14rvt_base_tt0p8v25c'
+  Loading target library 'saed14rvt_base_ss0p72v125c'
+  Loading target library 'saed14rvt_base_ff0p88vm40c'
+  Loading target library 'saed14hvt_base_tt0p8v25c'
+  Loading target library 'saed14hvt_base_ss0p72v125c'
+  Loading target library 'saed14hvt_base_ff0p88vm40c'
+  Loading target library 'saed14lvt_base_tt0p8v25c'
+  Loading target library 'saed14lvt_base_ss0p72v125c'
+  Loading target library 'saed14lvt_base_ff0p88vm40c'
+  Loading target library 'saed14hvt_cg_tt0p8v25c'
+  Loading target library 'saed14hvt_cg_ss0p72v125c'
+  Loading target library 'saed14hvt_cg_ff0p88vm40c'
+  Loading target library 'saed14rvt_cg_tt0p8v25c'
+  Loading target library 'saed14rvt_cg_ss0p72v125c'
+  Loading target library 'saed14rvt_cg_ff0p88vm40c'
+  Loading target library 'saed14lvt_cg_tt0p8v25c'
+  Loading target library 'saed14lvt_cg_ss0p72v125c'
+  Loading target library 'saed14lvt_cg_ff0p88vm40c'
+  Loading target library 'saed14sram_tt0p8v25c'
+  Loading target library 'saed14sram_ss0p72v125c'
+  Loading target library 'saed14sram_ff0p88vm40c'
+Warning: Library cell 'SAEDRVT14_FSDP_V2_2' could not be modeled for sequential mapping. (OPT-1201)
+Warning: Library cell 'SAEDRVT14_FSDN_V2_4' could not be modeled for sequential mapping. (OPT-1201)
+Warning: Library cell 'SAEDHVT14_FSDP_V2LP_1' could not be modeled for sequential mapping. (OPT-1201)
+Warning: Library cell 'SAEDHVT14_FSDP_V2_2' could not be modeled for sequential mapping. (OPT-1201)
+Warning: Library cell 'SAEDHVT14_FSDN_V2_4' could not be modeled for sequential mapping. (OPT-1201)
+Warning: Library cell 'SAEDHVT14_FSDN_V2_2' could not be modeled for sequential mapping. (OPT-1201)
+Warning: Operating condition ss0p72v125c set on design cpu8080 has different process,
+voltage and temperatures parameters than the parameters at which target library 
+saed14rvt_base_tt0p8v25c is characterized. Delays may be inaccurate as a result. (OPT-998)
+Information: State dependent leakage is now switched from on to off.
+Warning: Timing update failed because design has loops.
+Dumping new detected-loops for layer '__default__'[0th/1]...
+Information: Timing loop detected. (OPT-150)
+	C7292/CONTROL1_0 C7292/Z_0 C7361/DATA2_0 C7361/Z_0 clk_gate_opcode_reg/test_or/A clk_gate_opcode_reg/test_or/Z clk_gate_opcode_reg/latch/data_in clk_gate_opcode_reg/latch/Q clk_gate_opcode_reg/main_gate/A clk_gate_opcode_reg/main_gate/Z opcode_reg[5]/clocked_on opcode_reg[5]/Q I_11/A I_11/Z C484/A C484/Z C487/A C487/Z C488/A C488/Z B_3/A B_3/Z C7192/CONTROL1_0 C7192/Z_0 C7249/DATA1_0 C7249/Z_0 C7289/DATA4_0 C7289/Z_0 C7339/DATA2_0 C7339/Z_0 clk_gate_state_reg/test_or/A clk_gate_state_reg/test_or/Z clk_gate_state_reg/latch/data_in clk_gate_state_reg/latch/Q clk_gate_state_reg/main_gate/A clk_gate_state_reg/main_gate/Z state_reg[5]/clocked_on state_reg[5]/Q C17/A C17/Z C20/A C20/Z C21/A C21/Z I_63/A I_63/Z 
+Information: Timing loop detected. (OPT-150)
+	C24/A C24/Z C27/A C27/Z C28/A C28/Z I_65/A I_65/Z C7292/CONTROL2_0 C7292/Z_0 C7361/DATA2_0 C7361/Z_0 clk_gate_opcode_reg/test_or/A clk_gate_opcode_reg/test_or/Z clk_gate_opcode_reg/latch/data_in clk_gate_opcode_reg/latch/Q clk_gate_opcode_reg/main_gate/A clk_gate_opcode_reg/main_gate/Z opcode_reg[5]/clocked_on opcode_reg[5]/Q I_11/A I_11/Z C484/A C484/Z C487/A C487/Z C488/A C488/Z B_3/A B_3/Z C7192/CONTROL1_0 C7192/Z_0 C7249/DATA1_0 C7249/Z_0 C7289/DATA4_0 C7289/Z_0 C7339/DATA2_0 C7339/Z_0 clk_gate_state_reg/test_or/A clk_gate_state_reg/test_or/Z clk_gate_state_reg/latch/data_in clk_gate_state_reg/latch/Q clk_gate_state_reg/main_gate/A clk_gate_state_reg/main_gate/Z state_reg[5]/clocked_on state_reg[5]/Q 
+
+  Beginning Pass 1 Mapping
+  ------------------------
+  Processing 'SNPS_CLOCK_GATE_HIGH_cpu8080_0'
+  Mapping integrated clock gating circuitry
+  Processing 'alu_DW01_sub_3'
+  Processing 'alu_DW01_add_6'
+  Processing 'alu_DW01_add_5'
+  Processing 'alu_DW01_sub_2'
+  Processing 'alu_DW01_add_4'
+  Processing 'alu'
+  Processing 'cpu8080'
+WARNING: cell eienb_reg ignores exact_map
+WARNING: cell ei_reg ignores exact_map
+WARNING: cell auxcar_reg ignores exact_map
+WARNING: cell carry_reg ignores exact_map
+WARNING: cell popdes_reg[0] ignores exact_map
+WARNING: cell popdes_reg[1] ignores exact_map
+WARNING: cell alucin_reg ignores exact_map
+WARNING: cell intcyc_reg ignores exact_map
+WARNING: cell readmem_reg ignores exact_map
+WARNING: cell inta_reg ignores exact_map
+WARNING: cell writeio_reg ignores exact_map
+WARNING: cell readio_reg ignores exact_map
+WARNING: cell dataeno_reg ignores exact_map
+WARNING: cell writemem_reg ignores exact_map
+Information: Unable to map three-state cells. (OPT-125)
+Information: Leaving generic three-state cells in design. (OPT-126)
+
+  Updating timing information
+Information: Updating design information... (UID-85)
+Information: The library cell 'SAEDRVT14_TIE1_V1_2' in the library 'saed14rvt_base_tt0p8v25c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'SAEDHVT14_TIE1_V1_2' in the library 'saed14hvt_base_tt0p8v25c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'SAEDLVT14_TIE1_V1_2' in the library 'saed14lvt_base_tt0p8v25c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'SAEDLVT14_TIE0_V1_2' in the library 'saed14lvt_base_tt0p8v25c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'SAEDLVT14_TIE0_4' in the library 'saed14lvt_base_tt0p8v25c' is not characterized for internal power. (PWR-536)
+Information: The target library(s) contains cell(s), other than black boxes, that are not characterized for internal power. (PWR-24)
+Information: Unable to map three-state cells. (OPT-125)
+Information: Leaving generic three-state cells in design. (OPT-126)
+
+  Beginning Implementation Selection
+  ----------------------------------
+  Processing 'cpu8080_DW01_add_0'
+  Processing 'cpu8080_DW01_inc_0'
+  Processing 'cpu8080_DW01_inc_1'
+  Processing 'cpu8080_DW01_dec_0'
+  Processing 'cpu8080_DW01_dec_1'
+  Processing 'cpu8080_DW01_dec_2'
+  Processing 'cpu8080_DW01_dec_3'
+  Processing 'cpu8080_DW01_dec_4'
+  Processing 'cpu8080_DW01_dec_5'
+  Processing 'cpu8080_DW01_dec_6'
+  Processing 'cpu8080_DW01_inc_2'
+  Processing 'cpu8080_DW01_inc_3'
+  Processing 'cpu8080_DW01_inc_4'
+  Processing 'cpu8080_DW01_inc_5'
+  Processing 'cpu8080_DW01_inc_6'
+  Processing 'cpu8080_DW01_inc_7'
+  Processing 'cpu8080_DW01_inc_8'
+  Processing 'cpu8080_DW01_add_1'
+  Processing 'cpu8080_DW01_add_2'
+  Processing 'cpu8080_DW01_add_3'
+  Processing 'cpu8080_DW01_add_4'
+  Processing 'cpu8080_DW01_add_5'
+  Processing 'cpu8080_DW01_add_6'
+  Processing 'cpu8080_DW01_add_7'
+  Processing 'cpu8080_DW01_add_8'
+  Processing 'cpu8080_DW01_add_9'
+  Processing 'cpu8080_DW01_inc_9'
+  Processing 'cpu8080_DW01_add_10'
+  Processing 'cpu8080_DW01_sub_0'
+  Processing 'cpu8080_DW01_add_11'
+  Processing 'cpu8080_DW01_add_12'
+  Processing 'cpu8080_DW01_add_13'
+  Processing 'cpu8080_DW01_add_14'
+  Processing 'cpu8080_DW01_add_15'
+  Processing 'cpu8080_DW01_inc_10'
+Information: Unable to map three-state cells. (OPT-125)
+Information: Leaving generic three-state cells in design. (OPT-126)
+Information: Skipping clock gating on design cpu8080_MUX_OP_8_3_8, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design cpu8080_MUX_OP_8_3_8_56, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design alu, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design SNPS_CLOCK_GATE_HIGH_cpu8080_0, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design alu_DW01_add_4, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design alu_DW01_sub_2, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design alu_DW01_add_5, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design alu_DW01_add_6, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design alu_DW01_sub_3, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design SNPS_CLOCK_GATE_HIGH_cpu8080_1, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design SNPS_CLOCK_GATE_HIGH_cpu8080_2, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design SNPS_CLOCK_GATE_HIGH_cpu8080_3, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design SNPS_CLOCK_GATE_HIGH_cpu8080_4, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design SNPS_CLOCK_GATE_HIGH_cpu8080_5, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design SNPS_CLOCK_GATE_HIGH_cpu8080_6, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design SNPS_CLOCK_GATE_HIGH_cpu8080_7, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design SNPS_CLOCK_GATE_HIGH_cpu8080_8, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design SNPS_CLOCK_GATE_HIGH_cpu8080_9, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design SNPS_CLOCK_GATE_HIGH_cpu8080_10, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design SNPS_CLOCK_GATE_HIGH_cpu8080_11, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design SNPS_CLOCK_GATE_HIGH_cpu8080_12, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design SNPS_CLOCK_GATE_HIGH_cpu8080_13, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design SNPS_CLOCK_GATE_HIGH_cpu8080_14, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design SNPS_CLOCK_GATE_HIGH_cpu8080_15, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design SNPS_CLOCK_GATE_HIGH_cpu8080_16, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design SNPS_CLOCK_GATE_HIGH_cpu8080_17, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design SNPS_CLOCK_GATE_HIGH_cpu8080_18, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design SNPS_CLOCK_GATE_HIGH_cpu8080_19, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design SNPS_CLOCK_GATE_HIGH_cpu8080_20, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design SNPS_CLOCK_GATE_HIGH_cpu8080_21, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design SNPS_CLOCK_GATE_HIGH_cpu8080_22, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design SNPS_CLOCK_GATE_HIGH_cpu8080_23, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design SNPS_CLOCK_GATE_HIGH_cpu8080_24, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design cpu8080_DW01_add_0, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design cpu8080_DW01_inc_0, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design cpu8080_DW01_inc_1, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design cpu8080_DW01_dec_0, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design cpu8080_DW01_dec_1, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design cpu8080_DW01_dec_2, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design cpu8080_DW01_dec_3, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design cpu8080_DW01_dec_4, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design cpu8080_DW01_dec_5, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design cpu8080_DW01_dec_6, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design cpu8080_DW01_inc_2, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design cpu8080_DW01_inc_3, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design cpu8080_DW01_inc_4, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design cpu8080_DW01_inc_5, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design cpu8080_DW01_inc_6, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design cpu8080_DW01_inc_7, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design cpu8080_DW01_inc_8, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design cpu8080_DW01_add_1, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design cpu8080_DW01_add_2, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design cpu8080_DW01_add_3, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design cpu8080_DW01_add_4, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design cpu8080_DW01_add_5, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design cpu8080_DW01_add_6, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design cpu8080_DW01_add_7, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design cpu8080_DW01_add_8, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design cpu8080_DW01_add_9, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design cpu8080_DW01_inc_9, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design cpu8080_DW01_add_10, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design cpu8080_DW01_sub_0, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design cpu8080_DW01_add_11, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design cpu8080_DW01_add_12, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design cpu8080_DW01_add_13, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design cpu8080_DW01_add_14, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design cpu8080_DW01_add_15, since there are no registers. (PWR-806)
+Information: Skipping clock gating on design cpu8080_DW01_inc_10, since there are no registers. (PWR-806)
+Information: Performing clock-gating on design cpu8080. (PWR-730)
+
+Threshold voltage group cell usage:
+>> HVT 71.29%, LVT 0.00%, RVT 28.39%, undefined 0.32%
+
+  Beginning Mapping Optimizations  (Medium effort)
+  -------------------------------
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_RVT/liberty/nldm/base/saed14rvt_base_tt0p8v25c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_RVT/liberty/nldm/base/saed14rvt_base_ss0p72v125c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_RVT/liberty/nldm/base/saed14rvt_base_ff0p88vm40c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_HVT/liberty/nldm/base/saed14hvt_base_tt0p8v25c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_HVT/liberty/nldm/base/saed14hvt_base_ss0p72v125c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_HVT/liberty/nldm/base/saed14hvt_base_ff0p88vm40c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_LVT/liberty/nldm/base/saed14lvt_base_tt0p8v25c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_LVT/liberty/nldm/base/saed14lvt_base_ss0p72v125c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_LVT/liberty/nldm/base/saed14lvt_base_ff0p88vm40c.db'
+  Mapping Optimization (Phase 3)
+
+                                  TOTAL                                                
+   ELAPSED            WORST NEG   SETUP    DESIGN                              LEAKAGE 
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT            POWER  
+  --------- --------- --------- --------- --------- ------------------------- ---------
+    0:12:58    3405.4      0.27      37.8     483.1                           1998691.3750
+    0:12:58    3405.4      0.27      37.8     483.1                           1998691.3750
+    0:12:58    3405.4      0.27      37.8     483.1                           1998691.3750
+    0:12:58    3405.4      0.27      37.8     483.1                           1998691.3750
+    0:12:58    3405.4      0.27      37.8     483.1                           1998691.3750
+    0:13:01    1984.9      1.47     131.0     393.6                           703471.8125
+    0:13:03    1947.9      1.19     123.8     388.6                           688328.9375
+    0:13:04    1949.2      1.06     123.8     387.7                           688928.9375
+    0:13:04    1958.6      1.02     123.1     387.6                           696042.1875
+    0:13:05    1953.4      1.07     122.0     387.6                           691660.1875
+    0:13:05    1957.3      0.98     121.8     386.4                           694184.2500
+    0:13:06    1953.0      1.02     120.6     386.4                           691758.3125
+    0:13:06    1958.7      0.96     119.9     386.4                           696111.4375
+    0:13:07    1957.6      0.94     118.9     386.4                           695596.5000
+    0:13:08    1964.4      0.94     118.2     379.1                           703209.6875
+    0:13:08    1966.9      0.86     117.0     379.1                           704906.1250
+    0:13:08    1981.5      0.75     112.9     376.9                           718267.7500
+    0:13:08    1990.9      0.73     112.4     376.9                           724256.5000
+    0:13:09    2003.3      0.72     109.9     376.8                           737742.4375
+    0:13:09    2017.2      0.70     109.3     376.8                           750297.1250
+    0:13:10    2040.4      0.67     108.0     377.0                           768502.6875
+    0:13:11    2051.3      0.66     106.1     377.0                           776799.1250
+    0:13:11    2058.4      0.64     106.0     377.0                           782636.0625
+    0:13:12    2064.2      0.63     104.6     377.0                           790377.6875
+    0:13:12    2064.2      0.63     104.6     377.0                           790377.6875
+    0:13:12    2064.2      0.63     104.6     377.0                           790377.6875
+    0:13:15    2145.5      0.64     101.1     124.7                           844621.4375
+    0:13:16    2184.5      0.64     100.5      25.7                           865719.3750
+    0:13:16    2194.6      0.64     100.5       6.3                           870425.2500
+    0:13:16    2197.8      0.64     100.5       1.0                           871315.2500
+    0:13:16    2198.5      0.64     100.5       0.0                           871827.0625
+    0:13:16    2198.5      0.64     100.5       0.0                           871827.0625
+    0:13:16    2198.5      0.64     100.5       0.0                           871827.0625
+    0:13:16    2198.5      0.64     100.5       0.0                           871827.0625
+    0:13:17    2239.4      0.64      92.9       3.8 pc_reg[3]/D               909704.5625
+    0:13:18    2288.8      0.54      87.6      13.8 regfil_reg[3][3]/D        953211.3125
+    0:13:18    2328.2      0.48      82.8      43.0 raddrhold_reg[14]/D       987161.3125
+    0:13:19    2363.3      0.44      75.9      64.0 clk_gate_state_reg/latch/EN 1015426.8750
+    0:13:19    2397.9      0.41      73.2      58.5 regfil_reg[2][0]/D        1044174.9375
+    0:13:21    2617.7      0.34      57.0     102.3 regfil_reg[7][7]/D        1237739.6250
+    0:13:21    2630.4      0.34      56.1     105.4 pc_reg[1]/D               1251362.7500
+    0:13:21    2635.6      0.34      55.6     101.9 clk_gate_wdatahold_reg/latch/EN 1256231.6250
+    0:13:22    2644.8      0.33      55.4     108.9 regfil_reg[2][7]/D        1263765.3750
+    0:13:23    2741.8      0.28      48.8     124.5 raddrhold_reg[10]/D       1350778.3750
+    0:13:24    2812.4      0.25      40.9     124.2                           1411764.3750
+    0:13:24    2851.6      0.22      37.7     116.7                           1445760.3750
+    0:13:24    2877.7      0.21      36.6     136.1                           1465598.0000
+    0:13:25    2896.3      0.20      35.0     138.1                           1482685.5000
+    0:13:25    2927.8      0.19      32.3     149.1                           1510562.0000
+    0:13:26    2958.2      0.18      30.9     135.0                           1531170.6250
+    0:13:26    2985.9      0.17      30.0     124.8                           1554581.8750
+    0:13:26    3000.7      0.17      29.1     125.1                           1569235.8750
+    0:13:27    3018.5      0.16      27.1     131.4                           1582937.7500
+    0:13:27    3033.9      0.16      26.5     137.5                           1597625.1250
+    0:13:28    3054.5      0.15      24.7     150.2                           1610094.7500
+    0:13:28    3073.4      0.15      24.0     161.2                           1625368.2500
+    0:13:28    3086.3      0.14      23.7     164.6                           1634911.3750
+    0:13:29    3098.0      0.14      23.2     157.1                           1642764.5000
+    0:13:29    3116.8      0.14      22.7     149.1                           1659094.2500
+    0:13:29    3126.5      0.14      22.4     146.9                           1665406.6250
+    0:13:29    3144.1      0.14      22.0     155.0                           1678658.6250
+    0:13:30    3148.8      0.13      21.9     148.4                           1681186.6250
+    0:13:30    3160.5      0.13      21.2     155.1                           1693471.3750
+    0:13:30    3176.8      0.13      20.4     155.3                           1709360.1250
+    0:13:30    3186.9      0.13      19.6     157.0                           1716519.6250
+    0:13:31    3191.9      0.13      19.5     157.5                           1718956.0000
+    0:13:31    3203.9      0.13      19.0     164.2                           1726386.2500
+
+
+
+  Beginning Delay Optimization Phase
+  ----------------------------------
+
+                                  TOTAL                                                
+   ELAPSED            WORST NEG   SETUP    DESIGN                              LEAKAGE 
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT            POWER  
+  --------- --------- --------- --------- --------- ------------------------- ---------
+    0:13:31    3203.9      0.13      19.0     164.2                           1726386.2500
+    0:13:31    3208.9      0.12      18.8     164.3 regfil_reg[0][7]/D        1728604.8750
+    0:13:31    3220.0      0.12      17.9     160.8 pc_reg[6]/D               1739153.6250
+    0:13:32    3227.0      0.11      17.7     163.2 pc_reg[7]/D               1744484.3750
+    0:13:33    3245.9      0.11      17.1     152.0 pc_reg[7]/D               1763774.3750
+    0:13:33    3257.0      0.11      16.4     175.6 clk_gate_state_reg/latch/EN 1776961.3750
+    0:13:34    3270.1      0.10      15.9     171.3 regfil_reg[3][6]/D        1785725.7500
+    0:13:34    3293.1      0.10      15.3     178.3 pc_reg[7]/D               1803804.6250
+    0:13:35    3304.3      0.10      15.0     179.0 regfil_reg[4][7]/D        1809124.1250
+    0:13:35    3321.9      0.09      14.7     177.7 regfil_reg[4][7]/D        1823884.3750
+    0:13:36    3325.4      0.09      13.6     177.8 pc_reg[7]/D               1825226.1250
+    0:13:36    3333.0      0.09      13.4     169.3 wdatahold2_reg[7]/D       1833132.7500
+    0:13:37    3338.9      0.09      13.3     173.1 regfil_reg[3][7]/D        1835937.5000
+    0:13:37    3341.3      0.09      12.9     176.5 pc_reg[6]/D               1835410.5000
+    0:13:37    3344.7      0.09      12.7     181.0 pc_reg[6]/D               1840123.6250
+    0:13:38    3353.3      0.08      12.5     182.3 pc_reg[10]/D              1844698.5000
+    0:13:38    3363.7      0.08      12.3     182.3 regfil_reg[2][2]/D        1853082.8750
+    0:13:39    3366.9      0.08      12.1     178.5 pc_reg[11]/D              1856701.5000
+    0:13:39    3381.0      0.08      11.9     168.6 regfil_reg[5][7]/D        1864947.3750
+    0:13:39    3384.1      0.08      11.5     168.6 waddrhold_reg[15]/D       1868119.2500
+    0:13:40    3388.7      0.08      10.6     168.3 regfil_reg[4][7]/D        1869161.0000
+    0:13:41    3406.5      0.07       9.8     167.9 wdatahold2_reg[7]/D       1884865.0000
+    0:13:41    3411.1      0.07       9.7     167.9 wdatahold2_reg[7]/D       1886194.1250
+    0:13:41    3411.7      0.07       9.4     176.7 regfil_reg[4][7]/D        1889019.0000
+    0:13:42    3414.4      0.07       9.3     176.7 regfil_reg[4][7]/D        1890577.2500
+    0:13:42    3416.9      0.07       9.3     176.7 pc_reg[2]/D               1893065.8750
+    0:13:42    3419.2      0.07       9.2     177.9 pc_reg[2]/D               1895244.8750
+    0:13:42    3419.1      0.07       9.2     177.9 pc_reg[2]/D               1895158.7500
+    0:13:42    3417.9      0.07       9.1     178.0 pc_reg[2]/D               1896039.8750
+    0:13:43    3430.6      0.07       8.8     184.9 regfil_reg[2][7]/D        1905331.0000
+    0:13:43    3434.9      0.07       8.4     182.2 regfil_reg[4][7]/D        1911373.1250
+    0:13:43    3434.7      0.06       8.2     180.2 waddrhold_reg[15]/D       1912174.2500
+    0:13:43    3442.6      0.06       7.9     182.3 waddrhold_reg[14]/D       1917425.8750
+    0:13:44    3448.7      0.06       7.5     181.7 regfil_reg[3][6]/D        1920783.2500
+    0:13:44    3452.9      0.06       7.2     181.7 state_reg[1]/D            1923750.3750
+    0:13:44    3459.9      0.06       6.8     165.3 regfil_reg[4][7]/D        1926710.5000
+    0:13:44    3473.5      0.06       6.6     163.1 regfil_reg[3][6]/D        1933408.3750
+    0:13:44    3477.4      0.05       6.5     167.9 regfil_reg[3][6]/D        1937748.7500
+    0:13:44    3485.1      0.05       6.3     201.6 regfil_reg[3][1]/D        1944392.1250
+    0:13:45    3488.7      0.05       6.1     201.5 regfil_reg[3][4]/D        1949425.0000
+    0:13:45    3493.5      0.05       6.1     206.4 regfil_reg[0][7]/D        1953345.5000
+    0:13:45    3497.1      0.05       5.9     205.1 regfil_reg[5][4]/D        1956795.8750
+    0:13:45    3502.1      0.05       5.6     206.1 pc_reg[2]/D               1961269.1250
+    0:13:45    3504.4      0.05       5.6     203.3 pc_reg[2]/D               1964358.2500
+    0:13:46    3508.1      0.04       5.4     202.1 carry_reg/D               1967244.6250
+    0:13:46    3516.9      0.04       5.3     209.4 regfil_reg[5][7]/D        1974737.6250
+    0:13:46    3522.1      0.04       5.0     206.2 regfil_reg[2][1]/D        1979208.0000
+    0:13:46    3525.9      0.04       4.9     208.6 regfil_reg[0][7]/D        1981742.3750
+    0:13:47    3530.6      0.04       4.6     206.5 regfil_reg[4][7]/D        1985809.2500
+    0:13:47    3535.3      0.04       4.5     206.5 wdatahold2_reg[7]/D       1989113.7500
+    0:13:47    3540.1      0.04       4.4     192.2 regfil_reg[7][2]/D        1992531.2500
+    0:13:47    3543.9      0.04       4.2     186.8 sp_reg[15]/D              1994037.1250
+    0:13:47    3548.1      0.04       4.2     187.1 regfil_reg[3][4]/D        1994426.6250
+    0:13:47    3554.5      0.04       4.1     188.4 sp_reg[15]/D              1997557.5000
+    0:13:48    3558.7      0.04       3.7     188.2 regfil_reg[5][0]/D        1999157.8750
+    0:13:48    3562.8      0.03       3.4     188.6 clk_gate_waddrhold_reg/latch/EN 2000710.3750
+    0:13:48    3569.0      0.03       3.2     189.5 raddrhold_reg[15]/D       2005412.6250
+    0:13:48    3574.7      0.03       3.2     189.3 wdatahold_reg[7]/D        2009615.2500
+    0:13:48    3575.8      0.03       3.1     189.3 regfil_reg[4][7]/D        2010279.8750
+    0:13:48    3577.7      0.03       3.0     188.4 regfil_reg[3][7]/D        2011567.6250
+    0:13:49    3577.0      0.03       3.0     188.4 regfil_reg[3][7]/D        2009743.5000
+    0:13:49    3580.1      0.03       3.0     188.1 raddrhold_reg[5]/D        2012921.3750
+    0:13:49    3582.3      0.03       2.9     207.0 regfil_reg[3][6]/D        2014163.8750
+    0:13:49    3587.6      0.03       2.8     205.7 regfil_reg[1][1]/D        2019170.1250
+    0:13:49    3590.7      0.03       2.6     205.0 wdatahold2_reg[7]/D       2019308.1250
+    0:13:49    3591.3      0.03       2.4     212.3 raddrhold_reg[8]/D        2018615.7500
+    0:13:49    3593.2      0.03       2.3     212.4 regfil_reg[0][7]/D        2020172.2500
+    0:13:49    3594.9      0.03       2.3     211.8 regfil_reg[0][7]/D        2021344.5000
+    0:13:50    3597.7      0.02       2.2     215.4 regfil_reg[3][7]/D        2023248.7500
+    0:13:50    3597.4      0.02       2.2     217.4 regfil_reg[3][7]/D        2022716.0000
+    0:13:51    3595.5      0.02       2.2     217.6                           2004134.7500
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_RVT/liberty/nldm/base/saed14rvt_base_tt0p8v25c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_RVT/liberty/nldm/base/saed14rvt_base_ss0p72v125c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_RVT/liberty/nldm/base/saed14rvt_base_ff0p88vm40c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_HVT/liberty/nldm/base/saed14hvt_base_tt0p8v25c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_HVT/liberty/nldm/base/saed14hvt_base_ss0p72v125c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_HVT/liberty/nldm/base/saed14hvt_base_ff0p88vm40c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_LVT/liberty/nldm/base/saed14lvt_base_tt0p8v25c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_LVT/liberty/nldm/base/saed14lvt_base_ss0p72v125c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_LVT/liberty/nldm/base/saed14lvt_base_ff0p88vm40c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_HVT/liberty/nldm/cg/saed14hvt_cg_tt0p8v25c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_HVT/liberty/nldm/cg/saed14hvt_cg_ss0p72v125c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_HVT/liberty/nldm/cg/saed14hvt_cg_ff0p88vm40c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_RVT/liberty/nldm/cg/saed14rvt_cg_tt0p8v25c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_RVT/liberty/nldm/cg/saed14rvt_cg_ss0p72v125c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_RVT/liberty/nldm/cg/saed14rvt_cg_ff0p88vm40c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_LVT/liberty/nldm/cg/saed14lvt_cg_tt0p8v25c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_LVT/liberty/nldm/cg/saed14lvt_cg_ss0p72v125c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_LVT/liberty/nldm/cg/saed14lvt_cg_ff0p88vm40c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_SRAM/liberty/nldm/saed14sram_tt0p8v25c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_SRAM/liberty/nldm/saed14sram_ss0p72v125c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_SRAM/liberty/nldm/saed14sram_ff0p88vm40c.db'
+Warning: Library cell 'SAEDRVT14_FSDP_V2LP_1' could not be modeled for sequential mapping. (OPT-1201)
+Warning: Library cell 'SAEDRVT14_FSDP_V2_2' could not be modeled for sequential mapping. (OPT-1201)
+Warning: Library cell 'SAEDRVT14_FSDP_V2_0P5' could not be modeled for sequential mapping. (OPT-1201)
+Warning: Library cell 'SAEDRVT14_FSDN_V2_4' could not be modeled for sequential mapping. (OPT-1201)
+Warning: Library cell 'SAEDRVT14_FSDN_V2_2' could not be modeled for sequential mapping. (OPT-1201)
+Warning: Library cell 'SAEDRVT14_FSDN_V2_1' could not be modeled for sequential mapping. (OPT-1201)
+Warning: Library cell 'SAEDHVT14_FSDP_V2LP_1' could not be modeled for sequential mapping. (OPT-1201)
+Warning: Library cell 'SAEDHVT14_FSDP_V2_2' could not be modeled for sequential mapping. (OPT-1201)
+Warning: Library cell 'SAEDHVT14_FSDP_V2_0P5' could not be modeled for sequential mapping. (OPT-1201)
+Warning: Library cell 'SAEDHVT14_FSDN_V2_4' could not be modeled for sequential mapping. (OPT-1201)
+Warning: Library cell 'SAEDHVT14_FSDN_V2_2' could not be modeled for sequential mapping. (OPT-1201)
+Warning: Library cell 'SAEDHVT14_FSDN_V2_1' could not be modeled for sequential mapping. (OPT-1201)
+Warning: Library cell 'SAEDLVT14_FSDP_V2LP_1' could not be modeled for sequential mapping. (OPT-1201)
+Warning: Library cell 'SAEDLVT14_FSDP_V2_2' could not be modeled for sequential mapping. (OPT-1201)
+Warning: Library cell 'SAEDLVT14_FSDP_V2_0P5' could not be modeled for sequential mapping. (OPT-1201)
+Warning: Library cell 'SAEDLVT14_FSDN_V2_4' could not be modeled for sequential mapping. (OPT-1201)
+Warning: Library cell 'SAEDLVT14_FSDN_V2_2' could not be modeled for sequential mapping. (OPT-1201)
+Warning: Library cell 'SAEDLVT14_FSDN_V2_1' could not be modeled for sequential mapping. (OPT-1201)
+Warning: Operating condition ss0p72v125c set on design cpu8080 has different process,
+voltage and temperatures parameters than the parameters at which target library 
+saed14rvt_base_tt0p8v25c is characterized. Delays may be inaccurate as a result. (OPT-998)
+Information: Unable to map three-state cells. (OPT-125)
+Information: Leaving generic three-state cells in design. (OPT-126)
+
+  Updating timing information
+Information: Updating design information... (UID-85)
+Information: The library cell 'SAEDRVT14_TIE1_V1ECO_1' in the library 'saed14rvt_base_tt0p8v25c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'SAEDRVT14_TIE1_V1_2' in the library 'saed14rvt_base_tt0p8v25c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'SAEDRVT14_TIE1_4' in the library 'saed14rvt_base_tt0p8v25c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'SAEDRVT14_TIE0_V1_2' in the library 'saed14rvt_base_tt0p8v25c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'SAEDRVT14_TIE0_4' in the library 'saed14rvt_base_tt0p8v25c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'SAEDHVT14_TIE1_V1ECO_1' in the library 'saed14hvt_base_tt0p8v25c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'SAEDHVT14_TIE1_V1_2' in the library 'saed14hvt_base_tt0p8v25c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'SAEDHVT14_TIE1_4' in the library 'saed14hvt_base_tt0p8v25c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'SAEDHVT14_TIE0_V1_2' in the library 'saed14hvt_base_tt0p8v25c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'SAEDHVT14_TIE0_4' in the library 'saed14hvt_base_tt0p8v25c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'SAEDLVT14_TIE1_V1ECO_1' in the library 'saed14lvt_base_tt0p8v25c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'SAEDLVT14_TIE1_V1_2' in the library 'saed14lvt_base_tt0p8v25c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'SAEDLVT14_TIE1_4' in the library 'saed14lvt_base_tt0p8v25c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'SAEDLVT14_TIE0_V1_2' in the library 'saed14lvt_base_tt0p8v25c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'SAEDLVT14_TIE0_4' in the library 'saed14lvt_base_tt0p8v25c' is not characterized for internal power. (PWR-536)
+Information: The target library(s) contains cell(s), other than black boxes, that are not characterized for internal power. (PWR-24)
+Information: Unable to map three-state cells. (OPT-125)
+Information: Leaving generic three-state cells in design. (OPT-126)
+
+  Beginning Implementation Selection
+  ----------------------------------
+Information: Unable to map three-state cells. (OPT-125)
+Information: Leaving generic three-state cells in design. (OPT-126)
+Information: Unable to map three-state cells. (OPT-125)
+Information: Leaving generic three-state cells in design. (OPT-126)
+
+Threshold voltage group cell usage:
+>> HVT 76.45%, LVT 4.83%, RVT 18.53%, undefined 0.19%
+
+  Beginning Mapping Optimizations  (Medium effort)  (Incremental)
+  -------------------------------
+
+  Beginning Incremental Implementation Selection
+  ----------------------------------------------
+  Selecting implementations
+  Building model 'DW01_dec_width16' (cla)
+  Building model 'DW01_dec_width16' (rpl)
+  Structuring 'cpu8080_DW01_dec_8'
+  Mapping 'cpu8080_DW01_dec_8'
+  Building model 'DW01_add_width17' (cla)
+  Building model 'DW01_add_width17' (rpl)
+  Building model 'DW01_inc_width16' (rpl)
+  Building model 'DW01_inc_width8' (rpl)
+  Selecting implementations
+  Building model 'DW01_add_width9' (cla)
+  Building model 'DW01_add_width9' (rpl)
+  Building model 'DW01_sub_width9' (cla)
+  Building model 'DW01_sub_width9' (rpl)
+  Structuring 'alu_DW01_sub_2'
+  Mapping 'alu_DW01_sub_2'
+  Structuring 'alu_DW01_sub_3'
+  Mapping 'alu_DW01_sub_3'
+
+                                  TOTAL                                                
+   ELAPSED            WORST NEG   SETUP    DESIGN                              LEAKAGE 
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT            POWER  
+  --------- --------- --------- --------- --------- ------------------------- ---------
+    0:18:56    3368.8      0.00       0.0     204.8                           3600459.0000
+    0:18:56    3368.8      0.00       0.0     204.8                           3600459.0000
+    0:18:56    3368.8      0.00       0.0     204.8                           3600459.0000
+    0:18:56    3368.8      0.00       0.0     204.8                           3600459.0000
+    0:18:56    3368.8      0.00       0.0     204.8                           3600459.0000
+    0:18:58    2976.6      0.78      55.7     170.7                           2539322.2500
+    0:18:59    2886.2      0.78      56.0     166.2                           2411478.0000
+    0:18:59    2874.8      0.78      56.0     165.2                           2383305.7500
+    0:18:59    2872.1      0.78      56.0     165.2                           2380757.7500
+    0:18:59    2872.1      0.78      56.0     165.2                           2380757.7500
+    0:18:59    2872.1      0.78      56.0     165.2                           2380757.7500
+    0:18:59    2872.1      0.78      56.0     165.2                           2380757.7500
+    0:18:59    2872.1      0.78      56.0     165.2                           2380757.7500
+    0:19:00    2876.7      0.78      55.5      20.5                           2645426.0000
+    0:19:00    2879.5      0.78      55.3       3.6                           2796365.0000
+    0:19:00    2879.2      0.78      55.3       0.9                           2809427.5000
+    0:19:00    2879.2      0.78      55.3       0.0                           2811060.5000
+    0:19:00    2879.2      0.78      55.3       0.0                           2811060.5000
+    0:19:00    2879.2      0.78      55.3       0.0                           2811060.5000
+    0:19:00    2879.2      0.78      55.3       0.0                           2811060.5000
+    0:19:02    2912.6      0.25      31.9      29.7 raddrhold_reg[15]/D       3452920.2500
+    0:19:03    2947.3      0.18      22.8      33.1 regfil_reg[2][7]/D        4033325.7500
+    0:19:04    2968.5      0.13      16.6      27.0 pc_reg[1]/D               4480837.5000
+    0:19:05    2989.8      0.10      13.2      19.1 regfil_reg[2][7]/D        4991788.5000
+    0:19:06    3014.0      0.08       8.4      24.2 regfil_reg[2][6]/D        5690204.0000
+    0:19:07    3041.4      0.03       1.9      24.1 aluopra_reg[4]/D          6622511.5000
+    0:19:08    3043.6      0.01       0.3      23.1                           7018115.0000
+    0:19:09    3036.3      0.00       0.0      29.8                           7065656.0000
+
+
+
+  Beginning Delay Optimization Phase
+  ----------------------------------
+
+                                  TOTAL                                                
+   ELAPSED            WORST NEG   SETUP    DESIGN                              LEAKAGE 
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT            POWER  
+  --------- --------- --------- --------- --------- ------------------------- ---------
+    0:19:09    3036.3      0.00       0.0      29.8                           7065656.0000
+    0:19:09    3036.3      0.00       0.0      29.8                           7065656.0000
+    0:19:09    3036.3      0.00       0.0      29.8                           7065656.0000
+
+
+  Beginning Design Rule Fixing  (max_transition)
+  ----------------------------
+
+                                  TOTAL                                                
+   ELAPSED            WORST NEG   SETUP    DESIGN                              LEAKAGE 
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT            POWER  
+  --------- --------- --------- --------- --------- ------------------------- ---------
+    0:19:09    3036.3      0.00       0.0      29.8                           7065656.0000
+    0:19:10    3038.5      0.00       0.0       8.0 alu/sub_1642/A[0]         7009794.5000
+
+Threshold voltage group cell usage:
+>> HVT 64.07%, LVT 23.35%, RVT 12.38%, undefined 0.20%
+    0:19:11    3039.1      0.00       0.0       0.0                           7008061.5000
+
+
+  Beginning Power Optimization
+  ----------------------------
+
+                                  TOTAL                                                
+   ELAPSED            WORST NEG   SETUP    DESIGN                              LEAKAGE 
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT            POWER  
+  --------- --------- --------- --------- --------- ------------------------- ---------
+    0:19:11    3039.1      0.00       0.0       0.0                           7008061.5000
+    0:19:11    3039.1      0.00       0.0       0.0                           7008061.5000
+    0:19:12    2940.5      0.03       0.6       0.0                           6322669.0000
+    0:19:13    2904.4      0.04       0.6       0.0                           6174837.5000
+    0:19:13    2900.7      0.04       0.6       0.0                           6144730.0000
+    0:19:13    2900.7      0.04       0.6       0.0                           6144730.0000
+    0:19:13    2900.7      0.04       0.6       0.0                           6144730.0000
+    0:19:13    2900.7      0.04       0.6       0.0                           6144730.0000
+    0:19:14    2897.7      0.01       0.0       0.0 wdatahold2_reg[3]/D       6306430.0000
+    0:19:14    2895.2      0.00       0.0       0.0                           6282846.0000
+    0:19:16    2730.2      0.38      33.0       0.0                           4979747.5000
+    0:19:16    2676.1      0.38      33.2       0.0                           4654887.0000
+    0:19:16    2671.2      0.38      32.9       0.0                           4611894.5000
+    0:19:16    2671.2      0.38      32.9       0.0                           4611894.5000
+    0:19:16    2671.2      0.38      32.9       0.0                           4611894.5000
+    0:19:16    2671.2      0.38      32.9       0.0                           4611894.5000
+    0:19:16    2671.2      0.38      32.9       0.0                           4611894.5000
+    0:19:16    2671.2      0.38      32.9       0.0                           4611894.5000
+    0:19:18    2702.1      0.12      10.5       0.0 pc_reg[0]/D               5217170.5000
+    0:19:19    2725.7      0.07       5.8       0.0 regfil_reg[7][7]/D        5713120.0000
+    0:19:20    2742.5      0.04       3.1       0.0 regfil_reg[4][5]/D        6126374.0000
+    0:19:21    2750.2      0.02       1.4       0.0                           6366721.5000
+    0:19:22    2756.1      0.01       0.3       0.0                           6664401.5000
+    0:19:22    2755.6      0.00       0.1       0.0                           6745603.5000
+    0:19:23    2746.9      0.00       0.0       0.0                           6645837.5000
+    0:19:24    2733.3      0.00       0.0       0.0                           6602316.5000
+    0:19:24    2718.7      0.00       0.0       0.0                           6453561.0000
+    0:19:25    2699.3      0.00       0.0       0.0                           6401638.0000
+    0:19:25    2687.8      0.00       0.0       0.0                           6337107.5000
+    0:19:26    2679.5      0.00       0.0       0.0                           6289695.5000
+    0:19:26    2672.7      0.00       0.0       0.0                           6271117.0000
+    0:19:27    2666.3      0.00       0.0       0.0                           6229618.5000
+    0:19:28    2663.1      0.00       0.0       0.0                           6209663.0000
+    0:19:28    2659.4      0.00       0.0       0.0                           6207211.5000
+    0:19:29    2657.6      0.00       0.0       0.0                           6205750.5000
+    0:19:29    2657.2      0.00       0.0       0.0                           6205673.0000
+    0:19:30    2534.3      0.52      26.2       0.0                           5060574.5000
+    0:19:30    2513.6      0.52      26.4       0.0                           4935367.0000
+    0:19:31    2511.4      0.52      26.4       0.0                           4913506.5000
+    0:19:31    2511.2      0.52      26.4       0.0                           4910398.5000
+    0:19:31    2511.2      0.52      26.4       0.0                           4910398.5000
+    0:19:31    2511.2      0.52      26.4       0.0                           4910398.5000
+    0:19:31    2511.2      0.52      26.4       0.0                           4910398.5000
+    0:19:31    2511.2      0.52      26.4       0.0                           4910398.5000
+    0:19:31    2548.3      0.11      14.0       0.0 regfil_reg[4][1]/D        5485266.5000
+    0:19:32    2577.8      0.05       3.9       0.0 regfil_reg[4][3]/D        6039440.5000
+    0:19:33    2590.0      0.03       1.9       0.0 clk_gate_addr_reg/latch/EN 6316703.0000
+    0:19:34    2599.8      0.01       0.7       0.0                           6521134.0000
+    0:19:35    2602.1      0.01       0.2       0.0                           6657105.0000
+    0:19:36    2601.6      0.00       0.0       0.0                           6675000.5000
+Information: State dependent leakage is now switched from off to on.
+Information: Propagating switching activity (low effort zero delay simulation). (PWR-6)
+    0:19:37    2603.0      0.00       0.0       0.0                           6714622.5000
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_RVT/liberty/nldm/base/saed14rvt_base_tt0p8v25c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_RVT/liberty/nldm/base/saed14rvt_base_ss0p72v125c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_RVT/liberty/nldm/base/saed14rvt_base_ff0p88vm40c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_HVT/liberty/nldm/base/saed14hvt_base_tt0p8v25c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_HVT/liberty/nldm/base/saed14hvt_base_ss0p72v125c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_HVT/liberty/nldm/base/saed14hvt_base_ff0p88vm40c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_LVT/liberty/nldm/base/saed14lvt_base_tt0p8v25c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_LVT/liberty/nldm/base/saed14lvt_base_ss0p72v125c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_LVT/liberty/nldm/base/saed14lvt_base_ff0p88vm40c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_HVT/liberty/nldm/cg/saed14hvt_cg_tt0p8v25c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_HVT/liberty/nldm/cg/saed14hvt_cg_ss0p72v125c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_HVT/liberty/nldm/cg/saed14hvt_cg_ff0p88vm40c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_RVT/liberty/nldm/cg/saed14rvt_cg_tt0p8v25c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_RVT/liberty/nldm/cg/saed14rvt_cg_ss0p72v125c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_RVT/liberty/nldm/cg/saed14rvt_cg_ff0p88vm40c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_LVT/liberty/nldm/cg/saed14lvt_cg_tt0p8v25c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_LVT/liberty/nldm/cg/saed14lvt_cg_ss0p72v125c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_LVT/liberty/nldm/cg/saed14lvt_cg_ff0p88vm40c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_SRAM/liberty/nldm/saed14sram_tt0p8v25c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_SRAM/liberty/nldm/saed14sram_ss0p72v125c.db'
+Loading db file '/home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_SRAM/liberty/nldm/saed14sram_ff0p88vm40c.db'
+
+
+Note: Symbol # after min delay cost means estimated hold TNS across all active scenarios 
+
+
+  Optimization Complete
+  ---------------------
+CPU Load: 405%, Ram Free: 1 GB, Swap Free: 0 GB, Work Disk Free: 692 GB, Tmp Disk Free: 802 GB
+Information: Total number of MV cells in the design.
+----------------------------------------------------------------------------------------------------
+ MV Cells                                           Total Number                                   
+----------------------------------------------------------------------------------------------------
+ Level Shifter:                                     0                                             
+ Enable Level Shifter:                              0                                             
+ Isolation Cell:                                    0                                             
+ Retention Cell:                                    0                                             
+ Retention Clamp Cell:                              0                                             
+ Switch Cell:                                       0                                             
+ Always-On Cell:                                    0                                             
+ Repeater Cell:                                     0                                             
+
+----------------------------------------------------------------------------------------------------
+Unmapped MV Cells 
+----------------------------------------------------------------------------------------------------
+0 Isolation Cells are unmapped 
+0 Retention Clamp Cells are unmapped 
+----------------------------------------------------------------------------------------------------
+Information: Propagating switching activity (low effort zero delay simulation). (PWR-6)
+Warning: Design has unannotated primary inputs. (PWR-414)
+Warning: Design has unannotated sequential cell outputs. (PWR-415)
+ 
+****************************************
+Report : power
+        -analysis_effort low
+Design : cpu8080
+Version: V-2023.12-SP4
+Date   : Sat Jan 10 12:18:07 2026
+****************************************
+
+
+Library(s) Used:
+
+    saed14lvt_base_tt0p8v25c (File: /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_LVT/liberty/nldm/base/saed14lvt_base_tt0p8v25c.db)
+    saed14hvt_base_tt0p8v25c (File: /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_HVT/liberty/nldm/base/saed14hvt_base_tt0p8v25c.db)
+    saed14rvt_base_tt0p8v25c (File: /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_RVT/liberty/nldm/base/saed14rvt_base_tt0p8v25c.db)
+    saed14hvt_cg_tt0p8v25c (File: /home/synopsys/installs/LIBRARIES/SAED14_EDK/SAED14nm_EDK_STD_HVT/liberty/nldm/cg/saed14hvt_cg_tt0p8v25c.db)
+
+
+Operating Conditions: ss0p72v125c   Library: saed14hvt_cg_ss0p72v125c
+Wire Load Model Mode: top
+
+Design        Wire Load Model            Library
+------------------------------------------------
+cpu8080                16000             saed14rvt_base_tt0p8v25c
+
+
+Global Operating Voltage = 0.72 
+Power-specific unit information :
+    Voltage Units = 1V
+    Capacitance Units = 1.000000pf
+    Time Units = 1ns
+    Dynamic Power Units = 1mW    (derived from V,C,T units)
+    Leakage Power Units = 1pW
+
+
+Attributes
+----------
+i - Including register clock pin internal power
+
+
+  Cell Internal Power  = 292.355530 uW   (20%)
+  Net Switching Power  = 1.204923 mW   (80%)
+                         ---------
+Total Dynamic Power    = 1.497278 mW  (100%)
+
+Cell Leakage Power     =   6.7339 uW
+
+
+                 Internal         Switching           Leakage            Total
+Power Group      Power            Power               Power              Power   (   %    )  Attrs
+--------------------------------------------------------------------------------------------------
+io_pad           0.000000          0.000000          0.000000          0.000000  (   0.00%)
+memory           0.000000          0.000000          0.000000          0.000000  (   0.00%)
+black_box        0.000000          0.000000          0.000000          0.000000  (   0.00%)
+clock_network    0.150490          0.508883        4.699397e+03          0.659378
+                                                                                 (  43.84%)  i
+register       2.114108e-02        3.069522e-02        3.263945e+05        5.216273e-02
+                                                                                 (   3.47%)
+sequential       0.000000          0.000000          0.000000          0.000000  (   0.00%)
+combinational    0.120725          0.665344        6.402752e+06          0.792471
+                                                                                 (  52.69%)
+--------------------------------------------------------------------------------------------------
+Total            0.292355 mW       1.204922 mW     6.733846e+06 pW       1.504011 mW
+ 
+****************************************
+Report : timing
+        -path full
+        -delay min
+        -max_paths 1
+Design : cpu8080
+Version: V-2023.12-SP4
+Date   : Sat Jan 10 12:18:08 2026
+****************************************
+
+Operating Conditions: ff0p88vm40c   Library: saed14lvt_base_ff0p88vm40c
+Wire Load Model Mode: top
+
+  Startpoint: opcode_reg[5]
+              (rising edge-triggered flip-flop clocked by clock)
+  Endpoint: popdes_reg[1]
+            (rising edge-triggered flip-flop clocked by clock)
+  Path Group: CLOCK
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  cpu8080            16000                 saed14rvt_base_tt0p8v25c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clock (rise edge)                             0.000000   0.000000
+  clock network delay (ideal)                         0.121600   0.121600
+  opcode_reg[5]/CK (SAEDLVT14_FDPQ_V2_6)              0.000000   0.121600 r
+  opcode_reg[5]/Q (SAEDLVT14_FDPQ_V2_6)               0.041814   0.163414 f
+  U6060/X (SAEDLVT14_INV_S_20)                        0.008772   0.172186 r
+  U2400/X (SAEDHVT14_INV_S_20)                        0.010782   0.182968 f
+  U2437/X (SAEDHVT14_INV_S_16)                        0.019662   0.202630 r
+  U4088/X (SAEDHVT14_OAI22_1)                         0.038967   0.241597 f
+  popdes_reg[1]/D (SAEDHVT14_FDP_V2LP_2)              0.000173   0.241770 f
+  data arrival time                                              0.241770
+
+  clock clock (rise edge)                             0.000000   0.000000
+  clock network delay (ideal)                         0.121600   0.121600
+  clock uncertainty                                   0.300000   0.421600
+  popdes_reg[1]/CK (SAEDHVT14_FDP_V2LP_2)             0.000000   0.421600 r
+  library hold time                                   0.056606   0.478206
+  data required time                                             0.478206
+  --------------------------------------------------------------------------
+  data required time                                             0.478206
+  data arrival time                                              -0.241770
+  --------------------------------------------------------------------------
+  slack (VIOLATED)                                               -0.236436
+
+
+  Startpoint: data[3] (input port clocked by clock)
+  Endpoint: rdatahold_reg[3]
+            (rising edge-triggered flip-flop clocked by clock)
+  Path Group: INPUTS
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  cpu8080            16000                 saed14rvt_base_tt0p8v25c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clock (rise edge)                             0.000000   0.000000
+  clock network delay (ideal)                         0.121600   0.121600
+  input external delay                                0.060800   0.182400 f
+  data[3] (inout)                                     0.029797   0.212197 f
+  rdatahold_reg[3]/D (SAEDHVT14_FDP_V2LP_2)           0.000306   0.212504 f
+  data arrival time                                              0.212504
+
+  clock clock (rise edge)                             0.000000   0.000000
+  clock network delay (ideal)                         0.121600   0.121600
+  clock uncertainty                                   0.300000   0.421600
+  rdatahold_reg[3]/CK (SAEDHVT14_FDP_V2LP_2)          0.000000   0.421600 r
+  library hold time                                   0.055404   0.477004
+  data required time                                             0.477004
+  --------------------------------------------------------------------------
+  data required time                                             0.477004
+  data arrival time                                              -0.212504
+  --------------------------------------------------------------------------
+  slack (VIOLATED)                                               -0.264500
+
+
+  Startpoint: addr_reg[0]
+              (rising edge-triggered flip-flop clocked by clock)
+  Endpoint: addr[0] (output port clocked by clock)
+  Path Group: OUTPUTS
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  cpu8080            16000                 saed14rvt_base_tt0p8v25c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clock (rise edge)              0.000000   0.000000
+  clock network delay (ideal)          0.121600   0.121600
+  addr_reg[0]/CK (SAEDHVT14_FDP_V2_1)  0.000000   0.121600 r
+  addr_reg[0]/Q (SAEDHVT14_FDP_V2_1)   0.137862   0.259462 f
+  addr[0] (out)                        0.000399   0.259861 f
+  data arrival time                               0.259861
+
+  clock clock (rise edge)              0.000000   0.000000
+  clock network delay (ideal)          0.121600   0.121600
+  clock uncertainty                    0.300000   0.421600
+  output external delay                -0.060800  0.360800
+  data required time                              0.360800
+  -----------------------------------------------------------
+  data required time                              0.360800
+  data arrival time                               -0.259861
+  -----------------------------------------------------------
+  slack (VIOLATED)                                -0.100939
+
+
+ 
+****************************************
+Report : constraint
+        -verbose
+Design : cpu8080
+Version: V-2023.12-SP4
+Date   : Sat Jan 10 12:18:08 2026
+****************************************
+
+
+  Startpoint: sp_reg[9] (rising edge-triggered flip-flop clocked by clock)
+  Endpoint: carry_reg (rising edge-triggered flip-flop clocked by clock)
+  Path Group: CLOCK
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  cpu8080            16000                 saed14rvt_base_tt0p8v25c
+
+  Point                                                  Incr       Path
+  -------------------------------------------------------------------------
+  clock clock (rise edge)                            0.000000   0.000000
+  clock network delay (ideal)                        0.121600   0.121600
+  sp_reg[9]/CK (SAEDRVT14_FDP_V2_4)                  0.000000   0.121600 r
+  sp_reg[9]/Q (SAEDRVT14_FDP_V2_4)                   0.119906   0.241506 r
+  add_0_root_add_522_2/U49/X (SAEDHVT14_OR2_2)       0.036048   0.277554 r
+  add_0_root_add_522_2/U48/X (SAEDHVT14_BUF_3)       0.049268   0.326822 r
+  add_0_root_add_522_2/U32/X (SAEDHVT14_ND2_MM_2)    0.033039   0.359861 f
+  add_0_root_add_522_2/U29/X (SAEDLVT14_NR2_MM_6)    0.013334   0.373194 r
+  add_0_root_add_522_2/U68/X (SAEDLVT14_OAI21_V1_8)  0.017606   0.390800 f
+  add_0_root_add_522_2/U71/X (SAEDLVT14_ND2_16)      0.013934   0.404735 r
+  add_0_root_add_522_2/U42/X (SAEDHVT14_INV_S_16)    0.009859   0.414593 f
+  add_0_root_add_522_2/U30/X (SAEDHVT14_ND2_MM_16)   0.009091   0.423684 r
+  add_0_root_add_522_2/U31/X (SAEDHVT14_NR2_MM_12)   0.007928   0.431612 f
+  add_0_root_add_522_2/U111/X (SAEDRVT14_OR2_MM_20)  0.018026   0.449638 f
+  add_0_root_add_522_2/U110/X (SAEDHVT14_INV_S_20)   0.006209   0.455847 r
+  add_0_root_add_522_2/U107/X (SAEDHVT14_NR2_MM_16)  0.007249   0.463096 f
+  add_0_root_add_522_2/U108/X (SAEDHVT14_NR2_MM_16)  0.008959   0.472055 r
+  add_0_root_add_522_2/U64/X (SAEDLVT14_OR2_MM_12)   0.013277   0.485333 r
+  add_0_root_add_522_2/U2/X (SAEDHVT14_ND2_MM_12)    0.007787   0.493119 f
+  add_0_root_add_522_2/U105/X (SAEDLVT14_AOI21_8)    0.010951   0.504071 r
+  add_0_root_add_522_2/U104/X (SAEDLVT14_OR2_MM_12)  0.015774   0.519845 r
+  U4638/X (SAEDLVT14_AOI21_8)                        0.010572   0.530417 f
+  U5961/X (SAEDLVT14_OA221_4)                        0.015717   0.546134 f
+  U5939/X (SAEDRVT14_AO31_4)                         0.022412   0.568546 f
+  U5940/X (SAEDLVT14_ND3_8)                          0.014035   0.582580 r
+  U3070/X (SAEDRVT14_MUX2_MM_4)                      0.018404   0.600985 r
+  carry_reg/D (SAEDHVT14_FDP_V2LP_2)                 0.000173   0.601158 r
+  data arrival time                                             0.601158
+
+  clock clock (rise edge)                            0.760000   0.760000
+  clock network delay (ideal)                        0.121600   0.881600
+  clock uncertainty                                  -0.300000  0.581600
+  carry_reg/CK (SAEDHVT14_FDP_V2LP_2)                0.000000   0.581600 r
+  library setup time                                 0.019564   0.601164
+  data required time                                            0.601164
+  -------------------------------------------------------------------------
+  data required time                                            0.601164
+  data arrival time                                             -0.601158
+  -------------------------------------------------------------------------
+  slack (MET)                                                   0.000006
+
+
+  Startpoint: reset (input port clocked by clock)
+  Endpoint: writemem_reg
+            (rising edge-triggered flip-flop clocked by clock)
+  Path Group: INPUTS
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  cpu8080            16000                 saed14rvt_base_tt0p8v25c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clock (rise edge)              0.000000   0.000000
+  clock network delay (ideal)          0.121600   0.121600
+  input external delay                 0.228000   0.349600 f
+  reset (in)                           0.012027   0.361627 f
+  U4994/X (SAEDLVT14_BUF_12)           0.016942   0.378569 f
+  U5513/X (SAEDLVT14_INV_S_20)         0.008066   0.386635 r
+  U6038/X (SAEDLVT14_INV_20)           0.020859   0.407494 f
+  U6268/X (SAEDHVT14_INV_S_9)          0.013128   0.420622 r
+  U5506/X (SAEDLVT14_BUF_20)           0.018608   0.439230 r
+  U4717/X (SAEDLVT14_BUF_S_20)         0.040480   0.479710 r
+  U4725/X (SAEDHVT14_OAI31_1)          0.059652   0.539362 f
+  U5779/X (SAEDHVT14_OAI22_2)          0.048205   0.587567 r
+  writemem_reg/D (SAEDHVT14_FDP_V2_1)  0.000175   0.587742 r
+  data arrival time                               0.587742
+
+  clock clock (rise edge)              0.760000   0.760000
+  clock network delay (ideal)          0.121600   0.881600
+  clock uncertainty                    -0.300000  0.581600
+  writemem_reg/CK (SAEDHVT14_FDP_V2_1) 0.000000   0.581600 r
+  library setup time                   0.006416   0.588016
+  data required time                              0.588016
+  -----------------------------------------------------------
+  data required time                              0.588016
+  data arrival time                               -0.587742
+  -----------------------------------------------------------
+  slack (MET)                                     0.000274
+
+
+  Startpoint: dataeno_reg
+              (rising edge-triggered flip-flop clocked by clock)
+  Endpoint: data[5] (output port clocked by clock)
+  Path Group: OUTPUTS
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  cpu8080            16000                 saed14rvt_base_tt0p8v25c
+
+  Point                                      Incr       Path
+  -------------------------------------------------------------
+  clock clock (rise edge)                0.000000   0.000000
+  clock network delay (ideal)            0.121600   0.121600
+  dataeno_reg/CK (SAEDHVT14_FDP_V2LP_2)  0.000000   0.121600 r
+  dataeno_reg/QN (SAEDHVT14_FDP_V2LP_2)  0.123434   0.245034 r
+  U3809/CKOUTB (SAEDHVT14_CLKSPLT_8)     0.042661   0.287695 f
+  U5238/X (SAEDHVT14_INV_S_1P5)          0.060095   0.347790 r
+  data_tri[5]/output (**TSGEN**)         0.000258   0.348048 r
+  data[5] (inout)                        0.000609   0.348657 r
+  data arrival time                                 0.348657
+
+  clock clock (rise edge)                0.760000   0.760000
+  clock network delay (ideal)            0.121600   0.881600
+  clock uncertainty                      -0.300000  0.581600
+  output external delay                  -0.228000  0.353600
+  data required time                                0.353600
+  -------------------------------------------------------------
+  data required time                                0.353600
+  data arrival time                                 -0.348657
+  -------------------------------------------------------------
+  slack (MET)                                       0.004943
+
+
+  Startpoint: opcode_reg[5]
+              (rising edge-triggered flip-flop clocked by clock)
+  Endpoint: popdes_reg[1]
+            (rising edge-triggered flip-flop clocked by clock)
+  Path Group: CLOCK
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  cpu8080            16000                 saed14rvt_base_tt0p8v25c
+
+  Point                                       Incr       Path
+  --------------------------------------------------------------
+  clock clock (rise edge)                 0.000000   0.000000
+  clock network delay (ideal)             0.121600   0.121600
+  opcode_reg[5]/CK (SAEDLVT14_FDPQ_V2_6)  0.000000   0.121600 r
+  opcode_reg[5]/Q (SAEDLVT14_FDPQ_V2_6)   0.041814   0.163414 f
+  U6060/X (SAEDLVT14_INV_S_20)            0.008772   0.172186 r
+  U2400/X (SAEDHVT14_INV_S_20)            0.010782   0.182968 f
+  U2437/X (SAEDHVT14_INV_S_16)            0.019662   0.202630 r
+  U4088/X (SAEDHVT14_OAI22_1)             0.038967   0.241597 f
+  popdes_reg[1]/D (SAEDHVT14_FDP_V2LP_2)  0.000173   0.241770 f
+  data arrival time                                  0.241770
+
+  clock clock (rise edge)                 0.000000   0.000000
+  clock network delay (ideal)             0.121600   0.121600
+  clock uncertainty                       0.300000   0.421600
+  popdes_reg[1]/CK (SAEDHVT14_FDP_V2LP_2) 0.000000   0.421600 r
+  library hold time                       0.056606   0.478206
+  data required time                                 0.478206
+  --------------------------------------------------------------
+  data required time                                 0.478206
+  data arrival time                                  -0.241770
+  --------------------------------------------------------------
+  slack (VIOLATED)                                   -0.236436
+
+
+  Startpoint: data[3] (input port clocked by clock)
+  Endpoint: rdatahold_reg[3]
+            (rising edge-triggered flip-flop clocked by clock)
+  Path Group: INPUTS
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  cpu8080            16000                 saed14rvt_base_tt0p8v25c
+
+  Point                                          Incr       Path
+  -----------------------------------------------------------------
+  clock clock (rise edge)                    0.000000   0.000000
+  clock network delay (ideal)                0.121600   0.121600
+  input external delay                       0.060800   0.182400 f
+  data[3] (inout)                            0.029797   0.212197 f
+  rdatahold_reg[3]/D (SAEDHVT14_FDP_V2LP_2)  0.000306   0.212504 f
+  data arrival time                                     0.212504
+
+  clock clock (rise edge)                    0.000000   0.000000
+  clock network delay (ideal)                0.121600   0.121600
+  clock uncertainty                          0.300000   0.421600
+  rdatahold_reg[3]/CK (SAEDHVT14_FDP_V2LP_2) 0.000000   0.421600 r
+  library hold time                          0.055404   0.477004
+  data required time                                    0.477004
+  -----------------------------------------------------------------
+  data required time                                    0.477004
+  data arrival time                                     -0.212504
+  -----------------------------------------------------------------
+  slack (VIOLATED)                                      -0.264500
+
+
+  Startpoint: addr_reg[0]
+              (rising edge-triggered flip-flop clocked by clock)
+  Endpoint: addr[0] (output port clocked by clock)
+  Path Group: OUTPUTS
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  cpu8080            16000                 saed14rvt_base_tt0p8v25c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clock (rise edge)              0.000000   0.000000
+  clock network delay (ideal)          0.121600   0.121600
+  addr_reg[0]/CK (SAEDHVT14_FDP_V2_1)  0.000000   0.121600 r
+  addr_reg[0]/Q (SAEDHVT14_FDP_V2_1)   0.137862   0.259462 f
+  addr[0] (out)                        0.000399   0.259861 f
+  data arrival time                               0.259861
+
+  clock clock (rise edge)              0.000000   0.000000
+  clock network delay (ideal)          0.121600   0.121600
+  clock uncertainty                    0.300000   0.421600
+  output external delay                -0.060800  0.360800
+  data required time                              0.360800
+  -----------------------------------------------------------
+  data required time                              0.360800
+  data arrival time                               -0.259861
+  -----------------------------------------------------------
+  slack (VIOLATED)                                -0.100939
+
+
+    Net: add_0_root_add_500_3/n40
+
+    max_transition     0.076000
+  - Transition Time    0.075930
+  ------------------------------
+    Slack              0.000070  (MET)
+
+
+    Net: n2046
+
+    max_fanout         55.000000
+  - Fanout             16.000000
+  ------------------------------
+    Slack              39.000000  (MET)
+
+
+    Net: n1642
+
+    max_capacitance    0.117600
+  - Capacitance        0.008957
+  ------------------------------
+    Slack              0.108643  (MET)
+
+
+    Net: datao[0]
+
+    Capacitance        0.008594
+  - min_capacitance    0.001000
+  ------------------------------
+    Slack              0.007594  (MET)
+
+
+Min pulse width constraints
+
+                       Required      Actual
+  Pin                pulse width   pulse width   Slack           Scenario
+--------------------------------------------------------------------------------
+  state_reg[3]/CK(high)
+                     0.619374      0.080000      -0.539374 (VIOLATED)
+
+ 
+****************************************
+Report : qor
+Design : cpu8080
+Version: V-2023.12-SP4
+Date   : Sat Jan 10 12:18:09 2026
+****************************************
+
+
+  Timing Path Group 'CLOCK'
+  -----------------------------------
+  Levels of Logic:          22.000000
+  Critical Path Length:      0.479558
+  Critical Path Slack:       0.000006
+  Critical Path Clk Period:  0.760000
+  Total Negative Slack:      0.000000
+  No. of Violating Paths:    0.000000
+  Worst Hold Violation:     -0.236436
+  Total Hold Violation:    -35.979111
+  No. of Hold Violations:  251.000000
+  -----------------------------------
+
+  Timing Path Group 'INPUTS'
+  -----------------------------------
+  Levels of Logic:           8.000000
+  Critical Path Length:      0.238142
+  Critical Path Slack:       0.000274
+  Critical Path Clk Period:  0.760000
+  Total Negative Slack:      0.000000
+  No. of Violating Paths:    0.000000
+  Worst Hold Violation:     -0.264500
+  Total Hold Violation:    -12.821858
+  No. of Hold Violations:   85.000000
+  -----------------------------------
+
+  Timing Path Group 'OUTPUTS'
+  -----------------------------------
+  Levels of Logic:           3.000000
+  Critical Path Length:      0.227057
+  Critical Path Slack:       0.004943
+  Critical Path Clk Period:  0.760000
+  Total Negative Slack:      0.000000
+  No. of Violating Paths:    0.000000
+  Worst Hold Violation:     -0.100939
+  Total Hold Violation:     -2.814335
+  No. of Hold Violations:   29.000000
+  -----------------------------------
+
+
+  Cell Count
+  -----------------------------------
+  Hierarchical Cell Count:         44
+  Hierarchical Port Count:        712
+  Leaf Cell Count:               3653
+  Buf/Inv Cell Count:            1105
+  Buf Cell Count:                 288
+  Inv Cell Count:                 858
+  CT Buf/Inv Cell Count:            0
+  Combinational Cell Count:      3385
+  Sequential Cell Count:          268
+  Macro Count:                      0
+  -----------------------------------
+
+
+  Area
+  -----------------------------------
+  Combinational Area:     2308.844383
+  Noncombinational Area:   294.149994
+  Buf/Inv Area:            677.632792
+  Total Buffer Area:       260.628002
+  Total Inverter Area:     481.429189
+  Macro/Black Box Area:      0.000000
+  Net Area:               1728.947164
+  -----------------------------------
+  Cell Area:              2602.994377
+  Design Area:            4331.941541
+
+
+  Design Rules
+  -----------------------------------
+  Total Number of Nets:          3946
+  Nets With Violations:             0
+  Max Trans Violations:             0
+  Max Cap Violations:               0
+  -----------------------------------
+
+
+  Hostname: synopsys.vit.ac.in
+
+  Compile CPU Statistics
+  -----------------------------------------
+  Resource Sharing:                5.227539
+  Logic Optimization:              181.788086
+  Mapping Optimization:            78.450806
+  -----------------------------------------
+  Overall Compile Time:            662.778564
+  Overall Compile Wall Clock Time: 1585.076416
+
+  --------------------------------------------------------------------
+
+  Design  WNS: 0.000000  TNS: 0.000000  Number of Violating Paths: 0
+
+
+  Design (Hold)  WNS: 0.264500  TNS: 43.789268  Number of Violating Paths: 296
+
+  --------------------------------------------------------------------
+
+
+ 
+****************************************
+Report : clock_gating
+Design : cpu8080
+Version: V-2023.12-SP4
+Date   : Sat Jan 10 12:18:12 2026
+****************************************
+
+Information: Identification of clock-gating cells has not been performed. Pre-existing clock-gating cells will not be reported. (PWR-947)
+
+
+                             Clock Gating Summary
+          ------------------------------------------------------------
+          |    Number of Clock gating elements    |       25         |
+          |                                       |                  |
+          |    Number of Gated registers          |   243 (100.00%)  |
+          |                                       |                  |
+          |    Number of Ungated registers        |     0 (0.00%)    |
+          |                                       |                  |
+          |    Total number of registers          |      243         |
+          ------------------------------------------------------------
+
+
+
+                             Clock Gating Report by Origin
+          +-------------------------------------------------+------------------+
+          |                                                 |    Actual (%)    |
+          |                                                 |    Count         |
+          +-------------------------------------------------+------------------+
+          |  Number of tool-inserted clock gating elements  |    25 (100.00%)  |
+          |                                                 |                  |
+          |  Number of pre-existing clock gating elements   |     0 (0.00%)    |
+          |                                                 |                  |
+          |  Number of gated registers                      |   243 (100.00%)  |
+          |                                                 |                  |
+          |  Number of tool-inserted gated registers        |   243 (100.00%)  |
+          |                                                 |                  |
+          |  Number of pre-existing gated registers         |     0 (0.00%)    |
+          |                                                 |                  |
+          |  Number of ungated registers                    |     0 (0.00%)    |
+          |                                                 |                  |
+          |  Number of registers                            |      243         |
+          +-------------------------------------------------+------------------+
+
+
+
+
+Design          Type    Object                  New Name
+--------------------------------------------------------------------------------
+cpu8080         cell    clk_gate_regfil_reg[0]  clk_gate_regfil_reg_0_
+cpu8080         cell    clk_gate_regfil_reg[1]  clk_gate_regfil_reg_1_
+cpu8080         cell    clk_gate_regfil_reg[2]  clk_gate_regfil_reg_2_
+cpu8080         cell    clk_gate_regfil_reg[3]  clk_gate_regfil_reg_3_
+cpu8080         cell    clk_gate_regfil_reg[4]  clk_gate_regfil_reg_4_
+cpu8080         cell    clk_gate_regfil_reg[5]  clk_gate_regfil_reg_5_
+cpu8080         cell    clk_gate_regfil_reg[6]  clk_gate_regfil_reg_6_
+cpu8080         cell    clk_gate_regfil_reg[7]  clk_gate_regfil_reg_7_
+cpu8080         cell    state_reg[3]            state_reg_3_
+cpu8080         cell    rdatahold2_reg[6]       rdatahold2_reg_6_
+cpu8080         cell    opcode_reg[3]           opcode_reg_3_
+cpu8080         cell    sp_reg[3]               sp_reg_3_
+cpu8080         cell    regd_reg[1]             regd_reg_1_
+cpu8080         cell    regd_reg[0]             regd_reg_0_
+cpu8080         cell    rdatahold_reg[1]        rdatahold_reg_1_
+cpu8080         cell    raddrhold_reg[8]        raddrhold_reg_8_
+cpu8080         cell    raddrhold_reg[7]        raddrhold_reg_7_
+cpu8080         cell    regfil_reg[6][0]        regfil_reg_6__0_
+cpu8080         cell    popdes_reg[1]           popdes_reg_1_
+cpu8080         cell    popdes_reg[0]           popdes_reg_0_
+cpu8080         cell    regfil_reg[7][0]        regfil_reg_7__0_
+cpu8080         cell    regfil_reg[6][3]        regfil_reg_6__3_
+cpu8080         cell    regfil_reg[6][6]        regfil_reg_6__6_
+cpu8080         cell    regfil_reg[7][3]        regfil_reg_7__3_
+cpu8080         cell    r778/U1_1_3             r778_U1_1_3
+cpu8080         cell    r778/U1_1_1             r778_U1_1_1
+cpu8080         cell    r778/U1_1_4             r778_U1_1_4
+cpu8080         cell    addr_reg[0]             addr_reg_0_
+cpu8080         cell    addr_reg[1]             addr_reg_1_
+cpu8080         cell    addr_reg[2]             addr_reg_2_
+cpu8080         cell    addr_reg[3]             addr_reg_3_
+cpu8080         cell    addr_reg[4]             addr_reg_4_
+cpu8080         cell    addr_reg[5]             addr_reg_5_
+cpu8080         cell    addr_reg[6]             addr_reg_6_
+cpu8080         cell    addr_reg[8]             addr_reg_8_
+cpu8080         cell    addr_reg[9]             addr_reg_9_
+cpu8080         cell    addr_reg[10]            addr_reg_10_
+cpu8080         cell    addr_reg[11]            addr_reg_11_
+cpu8080         cell    addr_reg[12]            addr_reg_12_
+cpu8080         cell    addr_reg[13]            addr_reg_13_
+cpu8080         cell    addr_reg[14]            addr_reg_14_
+cpu8080         cell    addr_reg[15]            addr_reg_15_
+cpu8080         cell    addr_reg[7]             addr_reg_7_
+cpu8080         cell    regfil_reg[6][1]        regfil_reg_6__1_
+cpu8080         cell    regfil_reg[6][2]        regfil_reg_6__2_
+cpu8080         cell    regfil_reg[2][6]        regfil_reg_2__6_
+cpu8080         cell    regfil_reg[4][2]        regfil_reg_4__2_
+cpu8080         cell    regfil_reg[2][7]        regfil_reg_2__7_
+cpu8080         cell    sp_reg[14]              sp_reg_14_
+cpu8080         cell    sp_reg[11]              sp_reg_11_
+cpu8080         cell    rdatahold_reg[5]        rdatahold_reg_5_
+cpu8080         cell    raddrhold_reg[6]        raddrhold_reg_6_
+cpu8080         cell    state_reg[0]            state_reg_0_
+cpu8080         cell    state_reg[1]            state_reg_1_
+cpu8080         cell    regfil_reg[4][6]        regfil_reg_4__6_
+cpu8080         cell    regfil_reg[4][5]        regfil_reg_4__5_
+cpu8080         cell    regfil_reg[0][0]        regfil_reg_0__0_
+cpu8080         cell    regfil_reg[4][4]        regfil_reg_4__4_
+cpu8080         cell    raddrhold_reg[14]       raddrhold_reg_14_
+cpu8080         cell    raddrhold_reg[11]       raddrhold_reg_11_
+cpu8080         cell    sp_reg[9]               sp_reg_9_
+cpu8080         cell    regfil_reg[4][3]        regfil_reg_4__3_
+cpu8080         cell    regfil_reg[3][1]        regfil_reg_3__1_
+cpu8080         cell    waddrhold_reg[15]       waddrhold_reg_15_
+cpu8080         cell    pc_reg[14]              pc_reg_14_
+cpu8080         cell    aluoprb_reg[0]          aluoprb_reg_0_
+cpu8080         cell    waddrhold_reg[12]       waddrhold_reg_12_
+cpu8080         cell    waddrhold_reg[1]        waddrhold_reg_1_
+cpu8080         cell    regfil_reg[5][5]        regfil_reg_5__5_
+cpu8080         cell    regfil_reg[4][7]        regfil_reg_4__7_
+cpu8080         cell    regfil_reg[6][4]        regfil_reg_6__4_
+cpu8080         cell    regfil_reg[0][4]        regfil_reg_0__4_
+cpu8080         cell    regfil_reg[5][4]        regfil_reg_5__4_
+cpu8080         cell    statesel_reg[5]         statesel_reg_5_
+cpu8080         cell    regfil_reg[3][3]        regfil_reg_3__3_
+cpu8080         cell    regfil_reg[2][0]        regfil_reg_2__0_
+cpu8080         cell    opcode_reg[6]           opcode_reg_6_
+cpu8080         cell    regfil_reg[1][0]        regfil_reg_1__0_
+cpu8080         cell    regfil_reg[1][7]        regfil_reg_1__7_
+cpu8080         cell    data_tri[7]             data_tri_7_
+cpu8080         cell    data_tri[6]             data_tri_6_
+cpu8080         cell    data_tri[5]             data_tri_5_
+cpu8080         cell    data_tri[4]             data_tri_4_
+cpu8080         cell    data_tri[3]             data_tri_3_
+cpu8080         cell    data_tri[2]             data_tri_2_
+cpu8080         cell    data_tri[1]             data_tri_1_
+cpu8080         cell    data_tri[0]             data_tri_0_
+cpu8080         cell    aluopra_reg[4]          aluopra_reg_4_
+cpu8080         cell    alusel_reg[0]           alusel_reg_0_
+cpu8080         cell    aluoprb_reg[6]          aluoprb_reg_6_
+cpu8080         cell    aluoprb_reg[5]          aluoprb_reg_5_
+cpu8080         cell    regfil_reg[1][4]        regfil_reg_1__4_
+cpu8080         cell    aluopra_reg[5]          aluopra_reg_5_
+cpu8080         cell    aluopra_reg[6]          aluopra_reg_6_
+cpu8080         cell    aluopra_reg[7]          aluopra_reg_7_
+cpu8080         cell    wdatahold_reg[4]        wdatahold_reg_4_
+cpu8080         cell    wdatahold_reg[1]        wdatahold_reg_1_
+cpu8080         cell    wdatahold_reg[3]        wdatahold_reg_3_
+cpu8080         cell    waddrhold_reg[14]       waddrhold_reg_14_
+cpu8080         cell    raddrhold_reg[13]       raddrhold_reg_13_
+cpu8080         cell    raddrhold_reg[12]       raddrhold_reg_12_
+cpu8080         cell    waddrhold_reg[9]        waddrhold_reg_9_
+cpu8080         cell    raddrhold_reg[9]        raddrhold_reg_9_
+cpu8080         cell    waddrhold_reg[8]        waddrhold_reg_8_
+cpu8080         cell    waddrhold_reg[6]        waddrhold_reg_6_
+cpu8080         cell    waddrhold_reg[5]        waddrhold_reg_5_
+cpu8080         cell    raddrhold_reg[5]        raddrhold_reg_5_
+cpu8080         cell    waddrhold_reg[4]        waddrhold_reg_4_
+cpu8080         cell    datao_reg[4]            datao_reg_4_
+cpu8080         cell    datao_reg[0]            datao_reg_0_
+cpu8080         cell    datao_reg[7]            datao_reg_7_
+cpu8080         cell    datao_reg[1]            datao_reg_1_
+cpu8080         cell    datao_reg[6]            datao_reg_6_
+cpu8080         cell    datao_reg[5]            datao_reg_5_
+cpu8080         cell    datao_reg[3]            datao_reg_3_
+cpu8080         cell    datao_reg[2]            datao_reg_2_
+cpu8080         cell    aluopra_reg[1]          aluopra_reg_1_
+cpu8080         cell    waddrhold_reg[13]       waddrhold_reg_13_
+cpu8080         cell    wdatahold_reg[0]        wdatahold_reg_0_
+cpu8080         cell    alusel_reg[2]           alusel_reg_2_
+cpu8080         cell    aluopra_reg[2]          aluopra_reg_2_
+cpu8080         cell    wdatahold2_reg[6]       wdatahold2_reg_6_
+cpu8080         cell    wdatahold2_reg[5]       wdatahold2_reg_5_
+cpu8080         cell    wdatahold_reg[5]        wdatahold_reg_5_
+cpu8080         cell    wdatahold2_reg[3]       wdatahold2_reg_3_
+cpu8080         cell    wdatahold2_reg[4]       wdatahold2_reg_4_
+cpu8080         cell    regfil_reg[7][1]        regfil_reg_7__1_
+cpu8080         cell    regfil_reg[1][2]        regfil_reg_1__2_
+cpu8080         cell    wdatahold_reg[6]        wdatahold_reg_6_
+cpu8080         cell    wdatahold2_reg[2]       wdatahold2_reg_2_
+cpu8080         cell    wdatahold_reg[2]        wdatahold_reg_2_
+cpu8080         cell    regfil_reg[2][2]        regfil_reg_2__2_
+cpu8080         cell    sp_reg[10]              sp_reg_10_
+cpu8080         cell    sp_reg[2]               sp_reg_2_
+cpu8080         cell    aluoprb_reg[1]          aluoprb_reg_1_
+cpu8080         cell    sp_reg[13]              sp_reg_13_
+cpu8080         cell    regfil_reg[6][7]        regfil_reg_6__7_
+cpu8080         cell    regfil_reg[0][7]        regfil_reg_0__7_
+cpu8080         cell    regfil_reg[5][7]        regfil_reg_5__7_
+cpu8080         cell    regfil_reg[1][3]        regfil_reg_1__3_
+cpu8080         cell    regfil_reg[1][6]        regfil_reg_1__6_
+cpu8080         cell    regfil_reg[4][0]        regfil_reg_4__0_
+cpu8080         cell    sp_reg[5]               sp_reg_5_
+cpu8080         cell    regfil_reg[3][4]        regfil_reg_3__4_
+cpu8080         cell    regfil_reg[7][7]        regfil_reg_7__7_
+cpu8080         cell    regfil_reg[3][0]        regfil_reg_3__0_
+cpu8080         cell    pc_reg[3]               pc_reg_3_
+cpu8080         cell    waddrhold_reg[2]        waddrhold_reg_2_
+cpu8080         cell    pc_reg[1]               pc_reg_1_
+cpu8080         cell    pc_reg[2]               pc_reg_2_
+cpu8080         cell    r778/U1_1_2             r778_U1_1_2
+cpu8080         cell    rdatahold_reg[0]        rdatahold_reg_0_
+cpu8080         cell    rdatahold_reg[4]        rdatahold_reg_4_
+cpu8080         cell    rdatahold_reg[2]        rdatahold_reg_2_
+cpu8080         cell    rdatahold_reg[7]        rdatahold_reg_7_
+cpu8080         cell    opcode_reg[7]           opcode_reg_7_
+cpu8080         cell    rdatahold2_reg[7]       rdatahold2_reg_7_
+cpu8080         cell    pc_reg[12]              pc_reg_12_
+cpu8080         cell    pc_reg[13]              pc_reg_13_
+cpu8080         cell    state_reg[4]            state_reg_4_
+cpu8080         cell    rdatahold2_reg[2]       rdatahold2_reg_2_
+cpu8080         cell    aluopra_reg[0]          aluopra_reg_0_
+cpu8080         cell    opcode_reg[5]           opcode_reg_5_
+cpu8080         cell    opcode_reg[1]           opcode_reg_1_
+cpu8080         cell    opcode_reg[0]           opcode_reg_0_
+cpu8080         cell    state_reg[5]            state_reg_5_
+cpu8080         cell    opcode_reg[4]           opcode_reg_4_
+cpu8080         cell    regfil_reg[5][3]        regfil_reg_5__3_
+cpu8080         cell    waddrhold_reg[11]       waddrhold_reg_11_
+cpu8080         cell    regfil_reg[5][1]        regfil_reg_5__1_
+cpu8080         cell    raddrhold_reg[15]       raddrhold_reg_15_
+cpu8080         cell    pc_reg[0]               pc_reg_0_
+cpu8080         cell    state_reg[2]            state_reg_2_
+cpu8080         cell    pc_reg[4]               pc_reg_4_
+cpu8080         cell    sp_reg[15]              sp_reg_15_
+cpu8080         cell    rdatahold2_reg[0]       rdatahold2_reg_0_
+cpu8080         cell    rdatahold2_reg[5]       rdatahold2_reg_5_
+cpu8080         cell    rdatahold2_reg[3]       rdatahold2_reg_3_
+cpu8080         cell    rdatahold2_reg[1]       rdatahold2_reg_1_
+cpu8080         cell    rdatahold2_reg[4]       rdatahold2_reg_4_
+cpu8080         cell    regfil_reg[0][2]        regfil_reg_0__2_
+cpu8080         cell    pc_reg[15]              pc_reg_15_
+cpu8080         cell    sp_reg[7]               sp_reg_7_
+cpu8080         cell    pc_reg[6]               pc_reg_6_
+cpu8080         cell    rdatahold_reg[6]        rdatahold_reg_6_
+cpu8080         cell    regfil_reg[7][5]        regfil_reg_7__5_
+cpu8080         cell    regfil_reg[0][3]        regfil_reg_0__3_
+cpu8080         cell    regfil_reg[3][2]        regfil_reg_3__2_
+cpu8080         cell    sp_reg[12]              sp_reg_12_
+cpu8080         cell    regfil_reg[1][5]        regfil_reg_1__5_
+cpu8080         cell    statesel_reg[2]         statesel_reg_2_
+cpu8080         cell    raddrhold_reg[3]        raddrhold_reg_3_
+cpu8080         cell    regfil_reg[0][1]        regfil_reg_0__1_
+cpu8080         cell    wdatahold2_reg[0]       wdatahold2_reg_0_
+cpu8080         cell    pc_reg[9]               pc_reg_9_
+cpu8080         cell    pc_reg[10]              pc_reg_10_
+cpu8080         cell    pc_reg[7]               pc_reg_7_
+cpu8080         cell    raddrhold_reg[1]        raddrhold_reg_1_
+cpu8080         cell    alusel_reg[1]           alusel_reg_1_
+cpu8080         cell    aluoprb_reg[7]          aluoprb_reg_7_
+cpu8080         cell    regfil_reg[1][1]        regfil_reg_1__1_
+cpu8080         cell    aluoprb_reg[3]          aluoprb_reg_3_
+cpu8080         cell    sp_reg[4]               sp_reg_4_
+cpu8080         cell    sp_reg[0]               sp_reg_0_
+cpu8080         cell    pc_reg[11]              pc_reg_11_
+cpu8080         cell    regfil_reg[4][1]        regfil_reg_4__1_
+cpu8080         cell    raddrhold_reg[10]       raddrhold_reg_10_
+cpu8080         cell    regfil_reg[5][6]        regfil_reg_5__6_
+cpu8080         cell    sp_reg[1]               sp_reg_1_
+cpu8080         cell    regfil_reg[2][1]        regfil_reg_2__1_
+cpu8080         cell    statesel_reg[1]         statesel_reg_1_
+cpu8080         cell    raddrhold_reg[4]        raddrhold_reg_4_
+cpu8080         cell    waddrhold_reg[10]       waddrhold_reg_10_
+cpu8080         cell    sp_reg[8]               sp_reg_8_
+cpu8080         cell    aluopra_reg[3]          aluopra_reg_3_
+cpu8080         cell    waddrhold_reg[3]        waddrhold_reg_3_
+cpu8080         cell    regfil_reg[3][5]        regfil_reg_3__5_
+cpu8080         cell    regd_reg[2]             regd_reg_2_
+cpu8080         cell    regfil_reg[0][6]        regfil_reg_0__6_
+cpu8080         cell    pc_reg[8]               pc_reg_8_
+cpu8080         cell    raddrhold_reg[2]        raddrhold_reg_2_
+cpu8080         cell    statesel_reg[4]         statesel_reg_4_
+cpu8080         cell    raddrhold_reg[0]        raddrhold_reg_0_
+cpu8080         cell    regfil_reg[3][6]        regfil_reg_3__6_
+cpu8080         cell    wdatahold2_reg[7]       wdatahold2_reg_7_
+cpu8080         cell    aluoprb_reg[2]          aluoprb_reg_2_
+cpu8080         cell    wdatahold_reg[7]        wdatahold_reg_7_
+cpu8080         cell    regfil_reg[5][2]        regfil_reg_5__2_
+cpu8080         cell    regfil_reg[3][7]        regfil_reg_3__7_
+cpu8080         cell    aluoprb_reg[4]          aluoprb_reg_4_
+cpu8080         cell    opcode_reg[2]           opcode_reg_2_
+cpu8080         cell    regfil_reg[2][3]        regfil_reg_2__3_
+cpu8080         cell    regfil_reg[7][2]        regfil_reg_7__2_
+cpu8080         cell    regfil_reg[5][0]        regfil_reg_5__0_
+cpu8080         cell    regfil_reg[2][4]        regfil_reg_2__4_
+cpu8080         cell    regfil_reg[7][6]        regfil_reg_7__6_
+cpu8080         cell    wdatahold2_reg[1]       wdatahold2_reg_1_
+cpu8080         cell    sp_reg[6]               sp_reg_6_
+cpu8080         cell    regfil_reg[2][5]        regfil_reg_2__5_
+cpu8080         cell    statesel_reg[0]         statesel_reg_0_
+cpu8080         cell    pc_reg[5]               pc_reg_5_
+cpu8080         cell    waddrhold_reg[0]        waddrhold_reg_0_
+cpu8080         cell    regfil_reg[0][5]        regfil_reg_0__5_
+cpu8080         cell    rdatahold_reg[3]        rdatahold_reg_3_
+cpu8080         cell    regfil_reg[6][5]        regfil_reg_6__5_
+cpu8080         cell    waddrhold_reg[7]        waddrhold_reg_7_
+cpu8080         cell    regfil_reg[7][4]        regfil_reg_7__4_
+cpu8080         cell    statesel_reg[3]         statesel_reg_3_
+cpu8080         net     r778/carry              r778_carry
+cpu8080         net     r778/carry[5]           r778_carry[5]
+cpu8080         net     r778/carry[4]           r778_carry[4]
+cpu8080         net     r778/carry[3]           r778_carry[3]
+cpu8080         net     r778/carry[2]           r778_carry[2]
+cpu8080         net     regfil[6][7]            regfil[7]
+cpu8080         net     regfil[6][6]            regfil[6]
+cpu8080         net     regfil[6][5]            regfil[5]
+cpu8080         net     regfil[6][4]            regfil[4]
+cpu8080         net     regfil[6][3]            regfil[3]
+cpu8080         net     regfil[6][2]            regfil[2]
+cpu8080         net     regfil[6][1]            regfil[1]
+cpu8080         net     regfil[6][0]            regfil[0]
+cpu8080         net     aluoprb[2]              aluoprb_2_
+cpu8080         net     opcode[6]               opcode_6_
+alu             cell    add_1_root_add_1637_2/U1_1
+                                                add_1_root_add_1637_2_U1_1
+alu             cell    add_1_root_add_1637_2/U1_2
+                                                add_1_root_add_1637_2_U1_2
+alu             cell    add_1_root_add_1637_2/U1_3
+                                                add_1_root_add_1637_2_U1_3
+alu             net     add_1_root_add_1637_2/carry
+                                                add_1_root_add_1637_2_carry
+alu             net     add_1_root_add_1637_2/carry[3]
+                                                add_1_root_add_1637_2_carry[3]
+alu             net     add_1_root_add_1637_2/carry[2]
+                                                add_1_root_add_1637_2_carry[2]
+alu             net     add_1_root_add_1637_2/carry[1]
+                                                add_1_root_add_1637_2_carry[1]
+cpu8080_DW01_dec_8
+                net     carry[1]                A[0]
+cpu8080_DW01_dec_8
+                net     carry[15]               carry_15_
+cpu8080_DW01_dec_8
+                net     carry[14]               carry_14_
+cpu8080_DW01_dec_8
+                net     carry[13]               carry_13_
+cpu8080_DW01_dec_8
+                net     carry[12]               carry_12_
+cpu8080_DW01_dec_8
+                net     carry[11]               carry_11_
+cpu8080_DW01_dec_8
+                net     carry[10]               carry_10_
+cpu8080_DW01_dec_8
+                net     carry[9]                carry_9_
+cpu8080_DW01_dec_8
+                net     carry[8]                carry_8_
+cpu8080_DW01_dec_8
+                net     carry[7]                carry_7_
+cpu8080_DW01_dec_8
+                net     carry[6]                carry_6_
+cpu8080_DW01_dec_8
+                net     carry[5]                carry_5_
+cpu8080_DW01_dec_8
+                net     carry[4]                carry_4_
+cpu8080_DW01_dec_8
+                net     carry[3]                carry_3_
+cpu8080_DW01_dec_8
+                net     carry[2]                carry_2_
+Writing verilog file '/home/userdata/25mvd0154/asic/task_1_logic_syn/netlist/netlist_760ps.v'.
+1

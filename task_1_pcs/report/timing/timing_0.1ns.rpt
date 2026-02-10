@@ -1,0 +1,143 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : cpu8080
+Version: V-2023.12-SP4
+Date   : Sun Jan 11 10:22:23 2026
+****************************************
+
+ * Some/all delay information is back-annotated.
+
+Operating Conditions: ss0p72v125c   Library: saed14rvt_ss0p72v125c
+Wire Load Model Mode: Inactive.
+
+  Startpoint: aluopra_reg[3]/CK
+              (internal path startpoint clocked by clock)
+  Endpoint: regfil_reg[4][6]
+            (rising edge-triggered flip-flop clocked by clock)
+  Path Group: CLOCK
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clock (rise edge)                                 0.00       0.00
+  clock network delay (ideal)                             0.02       0.02
+  input external delay                                    0.00       0.02 r
+  aluopra_reg[3]/CK (SAEDRVT14_LSRDPQ_2)                  0.00       0.02 r
+  aluopra_reg[3]/Q (SAEDRVT14_LSRDPQ_2)                   0.03       0.05 f
+  alu/opra[3] (alu)                                       0.00       0.05 f
+  alu/U572/X (SAEDRVT14_BUF_16)                           0.02 *     0.07 f
+  alu/U5/X (SAEDRVT14_INV_S_12)                           0.01 *     0.08 r
+  alu/U589/X (SAEDRVT14_INV_S_20)                         0.01 *     0.09 f
+  alu/U47/X (SAEDRVT14_NR2_MM_16)                         0.02 *     0.11 r
+  alu/U117/X (SAEDRVT14_OAI21_V1_8)                       0.02 *     0.13 f
+  alu/U590/X (SAEDRVT14_AOI21_8)                          0.01 *     0.14 r
+  alu/U2/X (SAEDRVT14_INV_S_5)                            0.01 *     0.15 f
+  alu/U367/X (SAEDRVT14_INV_S_20)                         0.01 *     0.16 r
+  alu/U513/X (SAEDRVT14_OAI21_V1_4)                       0.01 *     0.17 f
+  alu/U502/X (SAEDRVT14_EN2_0P5)                          0.02 *     0.19 r
+  alu/U125/X (SAEDRVT14_OR2_MM_3)                         0.02 *     0.21 r
+  alu/U126/X (SAEDRVT14_OAI21_V1_8)                       0.01 *     0.23 f
+  alu/U564/X (SAEDRVT14_INV_S_12)                         0.01 *     0.24 r
+  alu/U591/X (SAEDRVT14_AN3_8)                            0.03 *     0.27 r
+  alu/U592/X (SAEDRVT14_INV_S_20)                         0.01 *     0.28 f
+  alu/res[6] (alu)                                        0.00       0.28 f
+  U7688/X (SAEDRVT14_AN2_8)                               0.02 *     0.30 f
+  U7687/X (SAEDRVT14_INV_S_20)                            0.01 *     0.31 r
+  U7820/X (SAEDRVT14_ND2_MM_16)                           0.01 *     0.33 f
+  U7826/X (SAEDRVT14_INV_S_20)                            0.01 *     0.34 r
+  U3914/X (SAEDRVT14_INV_S_20)                            0.01 *     0.35 f
+  U7788/X (SAEDRVT14_INV_S_20)                            0.01 *     0.37 r
+  U2007/X (SAEDRVT14_INV_S_20)                            0.01 *     0.38 f
+  U7741/X (SAEDRVT14_INV_S_20)                            0.01 *     0.39 r
+  U3607/X (SAEDRVT14_ND2_MM_16)                           0.01 *     0.40 f
+  U1999/X (SAEDRVT14_OR3_1)                               0.02 *     0.43 f
+  regfil_reg[4][6]/D (SAEDRVT14_FDP_V2_2)                 0.00 *     0.43 f
+  data arrival time                                                  0.43
+
+  clock clock (rise edge)                                 0.10       0.10
+  clock network delay (ideal)                             0.02       0.12
+  clock uncertainty                                       0.00       0.11
+  regfil_reg[4][6]/CK (SAEDRVT14_FDP_V2_2)                0.00       0.11 r
+  library setup time                                     -0.01       0.11
+  data required time                                                 0.11
+  --------------------------------------------------------------------------
+  data required time                                                 0.11
+  data arrival time                                                 -0.43
+  --------------------------------------------------------------------------
+  slack (VIOLATED)                                                  -0.32
+
+
+  Startpoint: reset (input port clocked by clock)
+  Endpoint: clk_gate_aluopra_reg/latch
+            (gating element for clock clock)
+  Path Group: INPUTS
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clock (rise edge)                                 0.00       0.00
+  clock network delay (ideal)                             0.02       0.02
+  input external delay                                    0.03       0.05 r
+  reset (in)                                              0.01       0.06 r
+  U7551/X (SAEDRVT14_INV_S_12)                            0.01 *     0.07 f
+  U7734/X (SAEDRVT14_INV_S_20)                            0.01 *     0.08 r
+  U7550/X (SAEDRVT14_INV_S_20)                            0.02 *     0.10 f
+  U7812/X (SAEDRVT14_INV_S_20)                            0.01 *     0.11 r
+  U7853/X (SAEDRVT14_BUF_16)                              0.03 *     0.14 r
+  U4142/X (SAEDRVT14_OR2B_PMM_8)                          0.03 *     0.17 r
+  U6708/X (SAEDRVT14_INV_S_20)                            0.01 *     0.17 f
+  U7797/X (SAEDRVT14_INV_S_20)                            0.01 *     0.19 r
+  U4143/X (SAEDRVT14_ND3B_2)                              0.03 *     0.22 f
+  clk_gate_aluopra_reg/EN (SNPS_CLOCK_GATE_HIGH_cpu8080_15)
+                                                          0.00       0.22 f
+  clk_gate_aluopra_reg/latch/EN (SAEDRVT14_CKGTPLT_V5_1)
+                                                          0.00 *     0.22 f
+  data arrival time                                                  0.22
+
+  clock clock (rise edge)                                 0.10       0.10
+  clock network delay (ideal)                             0.02       0.12
+  clock uncertainty                                       0.00       0.11
+  clk_gate_aluopra_reg/latch/CK (SAEDRVT14_CKGTPLT_V5_1)
+                                                          0.00       0.11 r
+  clock gating setup time                                -0.01       0.10
+  data required time                                                 0.10
+  --------------------------------------------------------------------------
+  data required time                                                 0.10
+  data arrival time                                                 -0.22
+  --------------------------------------------------------------------------
+  slack (VIOLATED)                                                  -0.12
+
+
+  Startpoint: addr_reg[1]
+              (rising edge-triggered flip-flop clocked by clock)
+  Endpoint: addr[1] (output port clocked by clock)
+  Path Group: OUTPUTS
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clock (rise edge)                  0.00       0.00
+  clock network delay (ideal)              0.02       0.02
+  addr_reg[1]/CK (SAEDRVT14_FDP_V2_2)      0.00       0.02 r
+  addr_reg[1]/Q (SAEDRVT14_FDP_V2_2)       0.04       0.06 f
+  U3584/X (SAEDRVT14_BUF_16)               0.02 *     0.08 f
+  addr[1] (out)                            0.02 *     0.10 f
+  data arrival time                                   0.10
+
+  clock clock (rise edge)                  0.10       0.10
+  clock network delay (ideal)              0.02       0.12
+  clock uncertainty                        0.00       0.11
+  output external delay                   -0.03       0.08
+  data required time                                  0.08
+  -----------------------------------------------------------
+  data required time                                  0.08
+  data arrival time                                  -0.10
+  -----------------------------------------------------------
+  slack (VIOLATED)                                   -0.02
+
+
+1

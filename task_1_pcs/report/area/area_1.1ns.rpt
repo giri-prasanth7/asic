@@ -1,0 +1,36 @@
+Error: Too few ports on reference to 'alu' in 'cpu8080'. (LINK-4)
+Warning: Unable to resolve reference 'alu' in 'cpu8080'. (LINK-5)
+ 
+****************************************
+Report : area
+Design : cpu8080
+Version: V-2023.12-SP4
+Date   : Sun Jan 11 00:32:04 2026
+****************************************
+
+Information: Updating design information... (UID-85)
+Library(s) Used:
+
+    saed14rvt_tt0p6v125c (File: /home/synopsys/installs/LIBRARIES/SAED14nm_EDK/stdcell_rvt/db_nldm/saed14rvt_tt0p6v125c.db)
+
+Number of ports:                          185
+Number of nets:                          3564
+Number of cells:                         3420
+Number of combinational cells:           3092
+Number of sequential cells:               290
+Number of macros/black boxes:               0
+Number of buf/inv:                        992
+Number of references:                     205
+
+Combinational area:               1399.487997
+Buf/Inv area:                      437.517599
+Noncombinational area:             268.841995
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (No wire load specified)
+
+Total cell area:                  1668.329992
+Total area:                 undefined
+
+Information: This design contains unmapped logic. (RPT-7)
+Information: This design contains black box (unknown) components. (RPT-8)
+1

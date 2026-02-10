@@ -1,0 +1,51 @@
+****************************************
+Report : timing
+	-path_type full
+	-delay_type max
+	-max_paths 1
+	-sort_by slack
+Design : cpu8080
+Version: V-2023.12-SP4
+Date   : Tue Jan 20 11:43:04 2026
+****************************************
+
+
+  Startpoint: regfil_reg_6__1_
+               (rising edge-triggered flip-flop clocked by clock)
+  Endpoint: regfil_reg_5__1_
+               (rising edge-triggered flip-flop clocked by clock)
+  Path Group: CLOCK
+  Path Type: max
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock clock (rise edge)                             0.000000   0.000000
+  clock network delay (ideal)                         0.080000   0.080000
+  regfil_reg_6__1_/CK (SAEDHVT14_FDP_V2LP_2)          0.000000   0.080000 r
+  regfil_reg_6__1_/Q (SAEDHVT14_FDP_V2LP_2)           0.143298   0.223298 f
+  U4971/X (SAEDHVT14_AOI22_1P5)                       0.060227   0.283525 r
+  U5319/X (SAEDHVT14_ND2_5)                           0.020085   0.303610 f
+  U4807/X (SAEDLVT14_MUX2_MM_4)                       0.018769   0.322379 f
+  U4806/CKOUT (SAEDLVT14_CLKSPLT_8)                   0.013204   0.335582 f
+  U3330/X (SAEDLVT14_BUF_20)                          0.014113   0.349695 f
+  U3520/X (SAEDLVT14_OA2BB2_V1_4)                     0.017148   0.366844 r
+  U1930/X (SAEDLVT14_ND2_8)                           0.008535   0.375379 f
+  U4785/X (SAEDLVT14_OR4_2)                           0.022590   0.397968 f
+  regfil_reg_5__1_/D (SAEDHVT14_FDPQ_V2_8)            0.000173   0.398142 f
+  data arrival time                                              0.398142
+
+  clock clock (rise edge)                             0.500000   0.500000
+  clock network delay (ideal)                         0.080000   0.580000
+  clock reconvergence pessimism                       0.000000   0.580000
+  clock uncertainty                                   -0.300000  0.280000
+  regfil_reg_5__1_/CK (SAEDHVT14_FDPQ_V2_8)                      0.280000 r
+  library setup time                                  0.020885   0.300885
+  data required time                                             0.300885
+  ------------------------------------------------------------------------------
+  data required time                                             0.300885
+  data arrival time                                              -0.398142
+  ------------------------------------------------------------------------------
+  slack (VIOLATED)                                               -0.097257
+
+
+1

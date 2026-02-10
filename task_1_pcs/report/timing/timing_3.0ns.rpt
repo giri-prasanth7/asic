@@ -1,0 +1,153 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : cpu8080
+Version: V-2023.12-SP4
+Date   : Sat Jan 10 23:33:08 2026
+****************************************
+
+ * Some/all delay information is back-annotated.
+
+Operating Conditions: ss0p72v125c   Library: saed14rvt_ss0p72v125c
+Wire Load Model Mode: Inactive.
+
+  Startpoint: regfil_reg[3][0]
+              (rising edge-triggered flip-flop clocked by clock)
+  Endpoint: carry_reg (rising edge-triggered flip-flop clocked by clock)
+  Path Group: CLOCK
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clock (rise edge)                                 0.00       0.00
+  clock network delay (ideal)                             0.48       0.48
+  regfil_reg[3][0]/CK (SAEDRVT14_FDP_V2LP_2)              0.00       0.48 r
+  regfil_reg[3][0]/Q (SAEDRVT14_FDP_V2LP_2)               0.17       0.65 f
+  U4571/X (SAEDRVT14_AOINV_IW_4)                          0.09 *     0.74 r
+  U2942/X (SAEDRVT14_NR2_MM_0P5)                          0.06 *     0.81 f
+  U2943/X (SAEDRVT14_ND2_CDC_1)                           0.05 *     0.85 r
+  U2944/X (SAEDRVT14_OAI21_0P5)                           0.07 *     0.92 f
+  U2945/X (SAEDRVT14_NR2_MM_0P5)                          0.06 *     0.98 r
+  U2947/X (SAEDRVT14_OAI21_0P5)                           0.07 *     1.05 f
+  U2948/X (SAEDRVT14_NR2_MM_0P5)                          0.07 *     1.13 r
+  U3224/X (SAEDRVT14_OAI21_0P5)                           0.07 *     1.20 f
+  U3225/X (SAEDRVT14_NR2_MM_0P5)                          0.06 *     1.26 r
+  U3227/X (SAEDRVT14_OAI21_0P5)                           0.09 *     1.35 f
+  U3393/X (SAEDRVT14_NR2_MM_0P5)                          0.07 *     1.41 r
+  U3394/X (SAEDRVT14_OAI21_0P5)                           0.07 *     1.48 f
+  U3395/X (SAEDRVT14_NR2_MM_0P5)                          0.07 *     1.55 r
+  U3397/X (SAEDRVT14_OAI21_2)                             0.09 *     1.64 f
+  U3399/X (SAEDRVT14_ND2_CDC_1)                           0.06 *     1.70 r
+  U3400/X (SAEDRVT14_OAI21_0P5)                           0.07 *     1.78 f
+  U3401/X (SAEDRVT14_NR2_MM_0P5)                          0.08 *     1.85 r
+  U3403/X (SAEDRVT14_OAI21_0P5)                           0.09 *     1.94 f
+  U3404/X (SAEDRVT14_NR2_MM_0P5)                          0.07 *     2.01 r
+  U3785/X (SAEDRVT14_OAI21_0P5)                           0.07 *     2.09 f
+  U3787/X (SAEDRVT14_ND2_CDC_1)                           0.05 *     2.14 r
+  U3788/X (SAEDRVT14_OAI21_0P5)                           0.08 *     2.22 f
+  U3790/X (SAEDRVT14_ND2_CDC_1)                           0.06 *     2.28 r
+  U3791/X (SAEDRVT14_OAI21_0P5)                           0.08 *     2.35 f
+  U3793/X (SAEDRVT14_ND2_CDC_1)                           0.06 *     2.41 r
+  U3794/X (SAEDRVT14_OAI21_0P5)                           0.09 *     2.51 f
+  U3796/X (SAEDRVT14_ND2_CDC_1)                           0.07 *     2.57 r
+  U3797/X (SAEDRVT14_OAI21_2)                             0.09 *     2.66 f
+  U3798/X (SAEDRVT14_ND2_CDC_1)                           0.07 *     2.73 r
+  U3842/X (SAEDRVT14_OAI21_0P5)                           0.11 *     2.84 f
+  U3843/X (SAEDRVT14_OAI21_0P5)                           0.09 *     2.93 r
+  U3847/X (SAEDRVT14_AN4_1)                               0.06 *     2.98 r
+  U3848/X (SAEDRVT14_OAI21_0P5)                           0.04 *     3.03 f
+  U3855/X (SAEDRVT14_AOI21_3)                             0.09 *     3.11 r
+  U3856/X (SAEDRVT14_OAI22_0P5)                           0.10 *     3.21 f
+  U3857/X (SAEDRVT14_AOI21_0P5)                           0.09 *     3.31 r
+  U3858/X (SAEDRVT14_OAI21_2)                             0.13 *     3.43 f
+  carry_reg/D (SAEDRVT14_FDP_V2LP_2)                      0.00 *     3.44 f
+  data arrival time                                                  3.44
+
+  clock clock (rise edge)                                 3.00       3.00
+  clock network delay (ideal)                             0.48       3.48
+  clock uncertainty                                      -0.06       3.42
+  carry_reg/CK (SAEDRVT14_FDP_V2LP_2)                     0.00       3.42 r
+  library setup time                                      0.02       3.44
+  data required time                                                 3.44
+  --------------------------------------------------------------------------
+  data required time                                                 3.44
+  data arrival time                                                 -3.44
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: reset (input port clocked by clock)
+  Endpoint: clk_gate_regfil_reg[3]/latch
+            (gating element for clock clock)
+  Path Group: INPUTS
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clock (rise edge)                                 0.00       0.00
+  clock network delay (ideal)                             0.48       0.48
+  input external delay                                    0.90       1.38 f
+  reset (in)                                              0.04       1.42 f
+  U3696/X (SAEDRVT14_NR2_1P5)                             0.14 *     1.56 r
+  U4826/X (SAEDRVT14_AOINV_IW_2)                          0.14 *     1.70 f
+  U3881/X (SAEDRVT14_NR2_4)                               0.14 *     1.84 r
+  U4898/X (SAEDRVT14_AOINV_IW_2)                          0.13 *     1.97 f
+  U3941/X (SAEDRVT14_OAI22_1)                             0.12 *     2.10 r
+  U3942/X (SAEDRVT14_AOI21_0P5)                           0.08 *     2.18 f
+  U3943/X (SAEDRVT14_AO21B_0P5)                           0.09 *     2.27 r
+  U2231/X (SAEDRVT14_BUF_U_0P5)                           0.09 *     2.36 r
+  U3947/X (SAEDRVT14_AOI21_0P5)                           0.04 *     2.39 f
+  U3948/X (SAEDRVT14_OAI21_0P5)                           0.05 *     2.44 r
+  clk_gate_regfil_reg[3]/EN (SNPS_CLOCK_GATE_HIGH_cpu8080_34)
+                                                          0.00       2.44 r
+  clk_gate_regfil_reg[3]/latch/EN (SAEDRVT14_CKGTPLT_V5_1)
+                                                          0.00 *     2.44 r
+  data arrival time                                                  2.44
+
+  clock clock (rise edge)                                 3.00       3.00
+  clock network delay (ideal)                             0.48       3.48
+  clock uncertainty                                      -0.06       3.42
+  clk_gate_regfil_reg[3]/latch/CK (SAEDRVT14_CKGTPLT_V5_1)
+                                                          0.00       3.42 r
+  clock gating setup time                                -0.02       3.40
+  data required time                                                 3.40
+  --------------------------------------------------------------------------
+  data required time                                                 3.40
+  data arrival time                                                 -2.44
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.96
+
+
+  Startpoint: dataeno_reg
+              (rising edge-triggered flip-flop clocked by clock)
+  Endpoint: data[7] (output port clocked by clock)
+  Path Group: OUTPUTS
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clock (rise edge)                                 0.00       0.00
+  clock network delay (ideal)                             0.48       0.48
+  dataeno_reg/CK (SAEDRVT14_FDP_V2LP_0P5)                 0.00       0.48 r
+  dataeno_reg/Q (SAEDRVT14_FDP_V2LP_0P5)                  0.11       0.59 r
+  U3730/X (SAEDRVT14_AOINV_IW_4)                          0.06 *     0.65 f
+  data_tri[7]/output (**TSGEN**)                          0.02 *     0.67 f
+  data[7] (inout)                                         0.03 *     0.70 f
+  data arrival time                                                  0.70
+
+  clock clock (rise edge)                                 3.00       3.00
+  clock network delay (ideal)                             0.48       3.48
+  clock uncertainty                                      -0.06       3.42
+  output external delay                                  -0.90       2.52
+  data required time                                                 2.52
+  --------------------------------------------------------------------------
+  data required time                                                 2.52
+  data arrival time                                                 -0.70
+  --------------------------------------------------------------------------
+  slack (MET)                                                        1.82
+
+
+1

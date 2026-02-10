@@ -1,0 +1,149 @@
+LS_COLORS=rs=0:di=38;5;33:ln=38;5;51:mh=00:pi=40;38;5;11:so=38;5;13:do=38;5;5:bd=48;5;232;38;5;11:cd=48;5;232;38;5;3:or=48;5;232;38;5;9:mi=01;05;37;41:su=48;5;196;38;5;15:sg=48;5;11;38;5;16:ca=48;5;196;38;5;226:tw=48;5;10;38;5;16:ow=48;5;10;38;5;21:st=48;5;21;38;5;15:ex=38;5;40:*.tar=38;5;9:*.tgz=38;5;9:*.arc=38;5;9:*.arj=38;5;9:*.taz=38;5;9:*.lha=38;5;9:*.lz4=38;5;9:*.lzh=38;5;9:*.lzma=38;5;9:*.tlz=38;5;9:*.txz=38;5;9:*.tzo=38;5;9:*.t7z=38;5;9:*.zip=38;5;9:*.z=38;5;9:*.dz=38;5;9:*.gz=38;5;9:*.lrz=38;5;9:*.lz=38;5;9:*.lzo=38;5;9:*.xz=38;5;9:*.zst=38;5;9:*.tzst=38;5;9:*.bz2=38;5;9:*.bz=38;5;9:*.tbz=38;5;9:*.tbz2=38;5;9:*.tz=38;5;9:*.deb=38;5;9:*.rpm=38;5;9:*.jar=38;5;9:*.war=38;5;9:*.ear=38;5;9:*.sar=38;5;9:*.rar=38;5;9:*.alz=38;5;9:*.ace=38;5;9:*.zoo=38;5;9:*.cpio=38;5;9:*.7z=38;5;9:*.rz=38;5;9:*.cab=38;5;9:*.wim=38;5;9:*.swm=38;5;9:*.dwm=38;5;9:*.esd=38;5;9:*.jpg=38;5;13:*.jpeg=38;5;13:*.mjpg=38;5;13:*.mjpeg=38;5;13:*.gif=38;5;13:*.bmp=38;5;13:*.pbm=38;5;13:*.pgm=38;5;13:*.ppm=38;5;13:*.tga=38;5;13:*.xbm=38;5;13:*.xpm=38;5;13:*.tif=38;5;13:*.tiff=38;5;13:*.png=38;5;13:*.svg=38;5;13:*.svgz=38;5;13:*.mng=38;5;13:*.pcx=38;5;13:*.mov=38;5;13:*.mpg=38;5;13:*.mpeg=38;5;13:*.m2v=38;5;13:*.mkv=38;5;13:*.webm=38;5;13:*.ogm=38;5;13:*.mp4=38;5;13:*.m4v=38;5;13:*.mp4v=38;5;13:*.vob=38;5;13:*.qt=38;5;13:*.nuv=38;5;13:*.wmv=38;5;13:*.asf=38;5;13:*.rm=38;5;13:*.rmvb=38;5;13:*.flc=38;5;13:*.avi=38;5;13:*.fli=38;5;13:*.flv=38;5;13:*.gl=38;5;13:*.dl=38;5;13:*.xcf=38;5;13:*.xwd=38;5;13:*.yuv=38;5;13:*.cgm=38;5;13:*.emf=38;5;13:*.ogv=38;5;13:*.ogx=38;5;13:*.aac=38;5;45:*.au=38;5;45:*.flac=38;5;45:*.m4a=38;5;45:*.mid=38;5;45:*.midi=38;5;45:*.mka=38;5;45:*.mp3=38;5;45:*.mpc=38;5;45:*.ogg=38;5;45:*.ra=38;5;45:*.wav=38;5;45:*.oga=38;5;45:*.opus=38;5;45:*.spx=38;5;45:*.xspf=38;5;45:
+LD_LIBRARY_PATH=/home/synopsys/installs/fm/V-2023.12-SP4/linux64/fm/shlib:/home/synopsys/installs/fm/V-2023.12-SP4/linux64/fm/shlib/qt:/home/synopsys/installs/fm/V-2023.12-SP4/linux64/fm/shlib/export:/home/synopsys/installs/vcs/V-2023.12-SP2/gnu/gcc-7.3.0_64-shared/lib64:/home/synopsys/installs/vcs/V-2023.12-SP2/gnu/gcc-7.3.0_64-shared/lib:/lib64:/usr/lib64:/home/synopsys/installs/fm/V-2023.12-SP4/linux64/fm/shlib/missing:.
+SSH_CONNECTION=10.50.176.83 55986 10.10.5.247 22
+MODULES_RUN_QUARANTINE=LD_LIBRARY_PATH LD_PRELOAD
+LANG=en_US.UTF-8
+SILVER_HOME=/home/synopsys/installs/SilverLinuxDist_V-2024.03-1
+HISTCONTROL=ignoredups
+DISPLAY=localhost:17.0
+HOSTNAME=synopsys.vit.ac.in
+OLDPWD=/home/userdata/25mvd0154
+SNPSLMD_LICENSE_FILE=27021@14.139.1.126
+FISHTAIL_HOME=/home/synopsys/installs/tcm/V-2023.12-SP4a
+VG_GNU_PACKAGE=/home/synopsys/installs/vcs/V-2023.12-SP2/gnu
+S_COLORS=auto
+EMAN_HOME=/home/synopsys/installs/execman/V-2023.12-SP1-1/VMS
+which_declare=declare -f
+FMSHELL=/home/synopsys/installs/fm/V-2023.12-SP4/bin/fm_shell
+XDG_SESSION_ID=593830
+MODULES_CMD=/usr/share/Modules/libexec/modulecmd.tcl
+USER=25mvd0154
+SELINUX_ROLE_REQUESTED=
+VCPS_HOME=/home/synopsys/installs/vcps/V-2023.12-SP1-1
+PWD=/home/userdata/25mvd0154/asic/task_2_formality
+SSH_ASKPASS=/usr/libexec/openssh/gnome-ssh-askpass
+HOME=/home/userdata/25mvd0154
+SSH_CLIENT=10.50.176.83 55986 22
+SELINUX_LEVEL_REQUESTED=
+XDG_DATA_DIRS=/home/userdata/25mvd0154/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share
+LOADEDMODULES=
+NOVAS_HOME=/home/synopsys/installs/verdi/V-2023.12-SP2
+SSH_TTY=/dev/pts/65
+VC_STATIC_HOME=/home/synopsys/installs/vc_static/V-2023.12-SP2-1
+MAIL=/var/spool/mail/25mvd0154
+SYNOPSYS=/home/synopsys/installs/fm/V-2023.12-SP4
+SHELL=/bin/bash
+TERM=xterm-256color
+XMODIFIERS=@im=ibus
+SELINUX_USE_CURRENT_RANGE=
+DFTVIEW_DISPLAY=GTKWave
+VERDI_HOME=/home/synopsys/installs/verdi/V-2023.12-SP2
+SHLVL=2
+WEAVER_HOME=/home/synopsys/installs/TestWeaverLinuxDist_V-2024.03-1
+MANPATH=/home/synopsys/installs/vcs/V-2023.12-SP2/gnu/gcc-7.3.0_64-shared/man:/home/synopsys/installs/vcs/V-2023.12-SP2/gnu/binutils-2.30_64/man::
+MODULEPATH=/etc/scl/modulefiles:/usr/share/Modules/modulefiles:/etc/modulefiles:/usr/share/modulefiles
+GDK_BACKEND=x11
+LOGNAME=25mvd0154
+DBUS_SESSION_BUS_ADDRESS=unix:abstract=/tmp/dbus-AdWJvuHE38,guid=395e625adc1d2143d328368e696f2f5a
+XDG_RUNTIME_DIR=/run/user/2280
+MODULEPATH_modshare=/usr/share/Modules/modulefiles:2:/etc/modulefiles:2:/usr/share/modulefiles:2
+PATH=/home/synopsys/installs/vcs/V-2023.12-SP2/gnu/gcc-7.3.0_64-shared/bin:/home/synopsys/installs/vcs/V-2023.12-SP2/gnu/binutils-2.30_64/bin:/home/synopsys/installs/ale/V-2023.12-SP4/bin:/home/synopsys/installs/cck/V-2023.12-SP2-1/bin:/home/synopsys/installs/certitude/V-2023.12-SP2/bin:/home/synopsys/installs/cf/V-2023.12-SP2-1/bin:/home/synopsys/installs/coretools/V-2024.06/bin:/home/synopsys/installs/customcompiler/V-2023.12-SP2-2/bin:/home/synopsys/installs/dftview/V-2023.12-SP4/bin:/home/synopsys/installs/embedit/V-2024.06/bin:/home/synopsys/installs/esp/V-2023.12-SP4/bin:/home/synopsys/installs/euclide/linux.gtk.x86_64/eclipse/bin:/home/synopsys/installs/execman/V-2023.12-SP1-1/bin:/home/synopsys/installs/finesim/V-2023.12-SP2/bin:/home/synopsys/installs/fm/V-2023.12-SP4/bin:/home/synopsys/installs/fpga/V-2023.09-SP1/bin:/home/synopsys/installs/fusioncompiler/V-2023.12-SP4/bin:/home/synopsys/installs/hsim/V-2023.12-SP2/hsimplus/bin:/home/synopsys/installs/hspice/V-2023.12-SP2/hspice/bin:/home/synopsys/installs/icc/V-2023.12-SP4/bin:/home/synopsys/installs/icc2/V-2023.12-SP4/bin:/home/synopsys/installs/icvalidator/V-2023.12-SP4/bin:/home/synopsys/installs/identify/V-2023.09-SP1/bin:/home/synopsys/installs/idq/V-2023.12-SP4/bin:/home/synopsys/installs/blitz/L-2018.06/bin:/home/synopsys/installs/laker/L-2023.09/bin:/home/synopsys/installs/lc/V-2023.12-SP4/bin:/home/synopsys/installs/mw/V-2023.12-SP4/bin:/home/synopsys/installs/nt/V-2023.12-SP4/bin:/home/synopsys/installs/pprtl/V-2023.12-SP4/bin:/home/synopsys/installs/prime/V-2023.12-SP4/bin:/home/synopsys/installs/primeclosure/V-2023.12-SP4/bin:/home/synopsys/installs/primelib/V-2023.12-SP4/bin:/home/synopsys/installs/primesim/V-2023.12-SP4/bin:/home/synopsys/installs/primesim/V-2023.12-SP2-1/bin:/home/synopsys/installs/primesim_ava/V-2023.12-SP2-1/bin:/home/synopsys/installs/primesim_di/V-2023.12-SP2-1/bin:/home/synopsys/installs/primesim_dr/V-2023.12-SP2-1/bin:/home/synopsys/installs/primesim_emir/V-2023.12-SP2-1/bin:/home/synopsys/installs/primewave/V-2023.12-SP2-2/bin:/home/synopsys/installs/primewavereliability/V-2023.12-SP2-2/bin:/home/synopsys/installs/rtla/V-2023.12-SP4/bin:/home/synopsys/installs/siliconsmart/V-2023.12-SP4/bin:/home/synopsys/installs/spyglass/V-2023.12-SP2-1/bin:/home/synopsys/installs/starrc/U-2022.12-SP5-2/bin:/home/synopsys/installs/syn/V-2023.12-SP4/bin:/home/synopsys/installs/tcm/V-2023.12-SP4a/bin:/home/synopsys/installs/testmax/V-2023.12-SP4/bin:/home/synopsys/installs/tweaker/V-2023.12-SP4/bin:/home/synopsys/installs/txs/V-2023.12-SP4/bin:/home/synopsys/installs/vcap/V-2023.12-SP4/bin:/home/synopsys/installs/vc_formal/V-2023.12-SP2-1/bin:/home/synopsys/installs/vcps/V-2023.12-SP1-1/bin:/home/synopsys/installs/vcs/V-2023.12-SP2/bin:/home/synopsys/installs/vc_static/V-2023.12-SP2-1/bin:/home/synopsys/installs/verdi/V-2023.12-SP2/bin:/home/synopsys/installs/vtran/V-2023.12-SP4/bin:/home/synopsys/installs/vui/V-2023.12-SP4/bin:/home/synopsys/installs/wv/V-2023.12-SP2/bin:/home/synopsys/installs/xa/V-2023.12-SP2/bin:/home/synopsys/installs/blitz/L-2018.06/bin:/home/synopsys/installs/saber64/V-2024.03-2/ai_bin:/home/synopsys/installs/SilverLinuxDist_V-2024.03-1/bin:/home/synopsys/installs/TestWeaverLinuxDist_V-2024.03-1/bin:/home/synopsys/installs/singularity-3.10.2/bin:/home/synopsys/installs/saber64/V-2024.03-2/ai_bin:/home/synopsys/installs/vgen/V-2023.12-SP4/bin/:/home/synopsys/installs/idq/V-2023.12-SP4/linux64/iddq/bin:/home/synopsys/installs/cmlp/T-2022.03/bin:/usr/share/Modules/bin:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin
+VCS_HOME=/home/synopsys/installs/vcs/V-2023.12-SP2
+MODULESHOME=/usr/share/Modules
+HISTSIZE=1000
+LESSOPEN=||/usr/bin/lesspipe.sh %s
+BASH_FUNC_which%%=() {  ( alias;
+ eval ${which_declare} ) | /usr/bin/which --tty-only --read-alias --read-functions --show-tilde --show-dot $@
+}
+BASH_FUNC_module%%=() {  _module_raw "$@" 2>&1
+}
+BASH_FUNC__module_raw%%=() {  unset _mlshdbg;
+ if [ "${MODULES_SILENT_SHELL_DEBUG:-0}" = '1' ]; then
+ case "$-" in 
+ *v*x*)
+ set +vx;
+ _mlshdbg='vx'
+ ;;
+ *v*)
+ set +v;
+ _mlshdbg='v'
+ ;;
+ *x*)
+ set +x;
+ _mlshdbg='x'
+ ;;
+ *)
+ _mlshdbg=''
+ ;;
+ esac;
+ fi;
+ unset _mlre _mlIFS;
+ if [ -n "${IFS+x}" ]; then
+ _mlIFS=$IFS;
+ fi;
+ IFS=' ';
+ for _mlv in ${MODULES_RUN_QUARANTINE:-};
+ do
+ if [ "${_mlv}" = "${_mlv##*[!A-Za-z0-9_]}" -a "${_mlv}" = "${_mlv#[0-9]}" ]; then
+ if [ -n "`eval 'echo ${'$_mlv'+x}'`" ]; then
+ _mlre="${_mlre:-}${_mlv}_modquar='`eval 'echo ${'$_mlv'}'`' ";
+ fi;
+ _mlrv="MODULES_RUNENV_${_mlv}";
+ _mlre="${_mlre:-}${_mlv}='`eval 'echo ${'$_mlrv':-}'`' ";
+ fi;
+ done;
+ if [ -n "${_mlre:-}" ]; then
+ eval `eval ${_mlre} /usr/bin/tclsh /usr/share/Modules/libexec/modulecmd.tcl bash '"$@"'`;
+ else
+ eval `/usr/bin/tclsh /usr/share/Modules/libexec/modulecmd.tcl bash "$@"`;
+ fi;
+ _mlstatus=$?;
+ if [ -n "${_mlIFS+x}" ]; then
+ IFS=$_mlIFS;
+ else
+ unset IFS;
+ fi;
+ unset _mlre _mlv _mlrv _mlIFS;
+ if [ -n "${_mlshdbg:-}" ]; then
+ set -$_mlshdbg;
+ fi;
+ unset _mlshdbg;
+ return $_mlstatus
+}
+BASH_FUNC_switchml%%=() {  typeset swfound=1;
+ if [ "${MODULES_USE_COMPAT_VERSION:-0}" = '1' ]; then
+ typeset swname='main';
+ if [ -e /usr/share/Modules/libexec/modulecmd.tcl ]; then
+ typeset swfound=0;
+ unset MODULES_USE_COMPAT_VERSION;
+ fi;
+ else
+ typeset swname='compatibility';
+ if [ -e /usr/share/Modules/libexec/modulecmd-compat ]; then
+ typeset swfound=0;
+ MODULES_USE_COMPAT_VERSION=1;
+ export MODULES_USE_COMPAT_VERSION;
+ fi;
+ fi;
+ if [ $swfound -eq 0 ]; then
+ echo "Switching to Modules $swname version";
+ source /usr/share/Modules/init/bash;
+ else
+ echo "Cannot switch to Modules $swname version, command not found";
+ return 1;
+ fi
+}
+BASH_FUNC_scl%%=() {  if [ "$1" = "load" -o "$1" = "unload" ]; then
+ eval "module $@";
+ else
+ /usr/bin/scl "$@";
+ fi
+}
+BASH_FUNC_ml%%=() {  module ml "$@"
+}
+_=/home/synopsys/installs/fm/V-2023.12-SP4/linux64/fm/bin/fm_shell_exec
+GLIBCXX_FORCE_NEW=1
+GLIBCPP_FORCE_NEW=1
+FLEXLM_BORROWFILE=/home/userdata/25mvd0154/.synopsys.vit.ac.in-borrow.txt
+FM_WORK_PATH=/home/userdata/25mvd0154/asic/task_2_formality
+FLEXLM_DIAGNOSTICS=3
